@@ -1,0 +1,666 @@
+[
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-06",
+  "row_num": 626968,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_06.txt",
+  "source_byte_range": "55800063-55800151",
+  "source_line_name_blanked": "006008614                       19910630IN22#########35-39 17GS1210-14 1801A042266810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-06",
+  "row_num": 1008989,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_06.txt",
+  "source_byte_range": "89799932-89800020",
+  "source_line_name_blanked": "001027417                       19910630VATA#########35-39 07GS041-2   0621T015677815F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-06",
+  "row_num": 1111509,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_06.txt",
+  "source_byte_range": "98924212-98924300",
+  "source_line_name_blanked": "005734736                       19910630VATA19438012530-34 10VN095-9   0610P033304838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1982-09",
+  "row_num": 231113,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1982_09.txt",
+  "source_byte_range": "20568968-20569056",
+  "source_line_name_blanked": "004409907                       19820930AF34#########25-29 04WG065-9   5413B017368838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1982-09",
+  "row_num": 605791,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1982_09.txt",
+  "source_byte_range": "53915310-53915398",
+  "source_line_name_blanked": "005610785                       19820930DD07#########20-24 09GS041-2   0356C011490815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1982-09",
+  "row_num": 647949,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1982_09.txt",
+  "source_byte_range": "57667372-57667460",
+  "source_line_name_blanked": "001790904                       19820930DD16#########30-34 13AD003-4   1710P0146458**Q2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-03",
+  "row_num": 323497,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_03.txt",
+  "source_byte_range": "28791144-28791232",
+  "source_line_name_blanked": "003942966                       19830331ARFC#########20-24 04GS031-2   0322C010645815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-03",
+  "row_num": 415657,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_03.txt",
+  "source_byte_range": "36993384-36993472",
+  "source_line_name_blanked": "005847128                       19830331ARSA#########30-34 08GS0815-19 0318C023227810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-03",
+  "row_num": 766051,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_03.txt",
+  "source_byte_range": "68178450-68178538",
+  "source_line_name_blanked": "009611690                       19830331NV23#########35-39 04GS0510-14 0332T014707810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-06",
+  "row_num": 197480,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_06.txt",
+  "source_byte_range": "17575631-17575719",
+  "source_line_name_blanked": "008061771                       20110630ARAT#########50-54 13GS1325-29 0801P110468210F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-06",
+  "row_num": 428856,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_06.txt",
+  "source_byte_range": "38168095-38168183",
+  "source_line_name_blanked": "005983910                       20110630ARXR#########55-59 04GS071-2   0318C052061815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-06",
+  "row_num": 695346,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_06.txt",
+  "source_byte_range": "61885705-61885793",
+  "source_line_name_blanked": "009855496                       20110630NV27#########45-49 13NH0425-29 0340A160891210F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2013-12",
+  "row_num": 160388,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2013_12.txt",
+  "source_byte_range": "14274443-14274531",
+  "source_line_name_blanked": "005325995                       20131213AF3D#########55-59 04GS0910-14 0301A053773210F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2013-12",
+  "row_num": 446204,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2013_12.txt",
+  "source_byte_range": "39712067-39712155",
+  "source_line_name_blanked": "004523959                       20131213DD07#########55-59 04GS1120-24 0301A061234810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2013-12",
+  "row_num": 594541,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2013_12.txt",
+  "source_byte_range": "52914060-52914148",
+  "source_line_name_blanked": "000807580                       20131213NV24#########60-64 13GS1430-34 0801P163275810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1977-12",
+  "row_num": 125524,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_12.txt",
+  "source_byte_range": "11171547-11171635",
+  "source_line_name_blanked": "008628575                       19771213AG9311001000135-39 13GS1510-14 0510P036171110F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1977-12",
+  "row_num": 511900,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_12.txt",
+  "source_byte_range": "45559011-45559099",
+  "source_line_name_blanked": "006102464                       19771213IA0011001000125-29 14FR081-2   1082A0123368**F2"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1977-12",
+  "row_num": 531136,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_12.txt",
+  "source_byte_range": "47271015-47271103",
+  "source_line_name_blanked": "002208869                       19771213IN06#########35-39 **GS1110-14 0341A021912810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-03",
+  "row_num": 409654,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_03.txt",
+  "source_byte_range": "36459117-36459205",
+  "source_line_name_blanked": "004486482                       19910331HE3824013003130-34 12GS051-2   1411T016973815F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-03",
+  "row_num": 457585,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_03.txt",
+  "source_byte_range": "40724976-40725064",
+  "source_line_name_blanked": "005544478                       19910331HE4048721030945-49 07GS0725-29 0962T025930810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1991-03",
+  "row_num": 1165256,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_03.txt",
+  "source_byte_range": "103707695-103707783",
+  "source_line_name_blanked": "010618692                       19910331VATA32012000360-64 15VP1510-14 0668P080138838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1994-12",
+  "row_num": 66839,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1994_12.txt",
+  "source_byte_range": "5948582-5948670",
+  "source_line_name_blanked": "009542875                       19941213AF09#########50-54 08GS0710-14 0204T027321810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1994-12",
+  "row_num": 233213,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1994_12.txt",
+  "source_byte_range": "20755868-20755956",
+  "source_line_name_blanked": "000802187                       19941213ARED#########45-49 04GS09< 1   0301A027789820F2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1994-12",
+  "row_num": 627580,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1994_12.txt",
+  "source_byte_range": "55854531-55854619",
+  "source_line_name_blanked": "000697785                       19941213NV19#########40-44 04WL1015-19 8852B036794610F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1994-03",
+  "row_num": 170109,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_03.txt",
+  "source_byte_range": "15139612-15139700",
+  "source_line_name_blanked": "003765070                       19940331DJ0111001000150-54 15ES0025-29 0905P111839250F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1994-03",
+  "row_num": 590904,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_03.txt",
+  "source_byte_range": "52590367-52590455",
+  "source_line_name_blanked": "007940601                       19940331IN10#########50-54 03WG0630-34 5703B028550810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1994-03",
+  "row_num": 636446,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_03.txt",
+  "source_byte_range": "56643605-56643693",
+  "source_line_name_blanked": "008839224                       19940331NN62#########30-34 13GS135-9   0861P054872810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-09",
+  "row_num": 418300,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_09.txt",
+  "source_byte_range": "37228611-37228699",
+  "source_line_name_blanked": "007273240                       19990930DD07#########35-39 13GS1115-19 1102P043955810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-09",
+  "row_num": 604270,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_09.txt",
+  "source_byte_range": "53779941-53780029",
+  "source_line_name_blanked": "010449230                       19990930NV24#########45-49 07WG105-9   3610B039507815G2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-09",
+  "row_num": 672058,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_09.txt",
+  "source_byte_range": "59813073-59813161",
+  "source_line_name_blanked": "002801255                       19990930NV70#########40-44 13GS0910-14 1020T037430810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1986-03",
+  "row_num": 218882,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1986_03.txt",
+  "source_byte_range": "19480409-19480497",
+  "source_line_name_blanked": "005431073                       19860331AF0T#########60-64 08GS1120-24 2130A026381110F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1986-03",
+  "row_num": 780846,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1986_03.txt",
+  "source_byte_range": "69495205-69495293",
+  "source_line_name_blanked": "006357699                       19860331NV19#########40-44 04WG0910-14 4607B025148810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1986-03",
+  "row_num": 1023472,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1986_03.txt",
+  "source_byte_range": "91088919-91089007",
+  "source_line_name_blanked": "009281721                       19860331NV70#########20-24 07WG105-9   3808B021726810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1976-03",
+  "row_num": 47120,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1976_03.txt",
+  "source_byte_range": "4193591-4193679",
+  "source_line_name_blanked": "002589557                       19760331AF0F#########30-34 04GS0410-14 0322C009306810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1976-03",
+  "row_num": 230182,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1976_03.txt",
+  "source_byte_range": "20486109-20486197",
+  "source_line_name_blanked": "005259316                       19760331AF0T#########50-54 11GS1230-34 0221A024554110F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1976-03",
+  "row_num": 937289,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1976_03.txt",
+  "source_byte_range": "83418632-83418720",
+  "source_line_name_blanked": "001176931                       19760331NV70#########45-49 **GS1125-29 0081O018423110F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-06",
+  "row_num": 60361,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+  "source_byte_range": "5372040-5372128",
+  "source_line_name_blanked": "006162933                       19990630AF0R#########20-24 04WG02< 1   3502B022999842F2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-06",
+  "row_num": 118091,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+  "source_byte_range": "10510010-10510098",
+  "source_line_name_blanked": "004257532                       19990630AF1M#########55-59 13GS1215-19 0501A056046810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-06",
+  "row_num": 204761,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+  "source_byte_range": "18223640-18223728",
+  "source_line_name_blanked": "010564075                       19990630ARCE#########75+   04GS0410-14 0318C032274810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-06",
+  "row_num": 1,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+  "source_byte_range": "0-88",
+  "source_line_name_blanked": "005042512                       19990630AF**#########30-34 04GS0710-14 0318C030601820F2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1999-06",
+  "row_num": 692568,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+  "source_byte_range": "61638463-61638551",
+  "source_line_name_blanked": "010834319                       19990630NV74#########60-64 04GS1120-24 2010A049196810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1997-09",
+  "row_num": 190908,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1997_09.txt",
+  "source_byte_range": "16990723-16990811",
+  "source_line_name_blanked": "003387781                       19970930ARCE#########45-49 07GS055-9   0817T022506810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1997-09",
+  "row_num": 259345,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1997_09.txt",
+  "source_byte_range": "23081616-23081704",
+  "source_line_name_blanked": "001814996                       19970930ARMC#########45-49 13GS051-2   0318C020459815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1997-09",
+  "row_num": 650419,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1997_09.txt",
+  "source_byte_range": "57887202-57887290",
+  "source_line_name_blanked": "009099605                       19970930NV24#########35-39 06WG1010-14 4204B032453810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1975-03",
+  "row_num": 486688,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1975_03.txt",
+  "source_byte_range": "43315143-43315231",
+  "source_line_name_blanked": "007844110                       19750331AR00#########40-44 12WG0715-19 4607B010483810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1975-03",
+  "row_num": 617625,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1975_03.txt",
+  "source_byte_range": "54968536-54968624",
+  "source_line_name_blanked": "003155772                       19750331DD04#########35-39 01GS053-4   0359C009066810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1975-03",
+  "row_num": 892579,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1975_03.txt",
+  "source_byte_range": "79439442-79439530",
+  "source_line_name_blanked": "006582471                       19750331NV25#########65-69 09GS125-9   0393T020923810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-06",
+  "row_num": 12279,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+  "source_byte_range": "1092742-1092830",
+  "source_line_name_blanked": "007616487                       19830630AFNG#########35-39 13GS043-4   2005C011949838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-06",
+  "row_num": 369550,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+  "source_byte_range": "32889861-32889949",
+  "source_line_name_blanked": "000767603                       19830630ARHS#########50-54 03WG025-9   7304B014248815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-06",
+  "row_num": 854998,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+  "source_byte_range": "76094733-76094821",
+  "source_line_name_blanked": "007721074                       19830630NV24#########45-49 06WD0810-14 2614B031928810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-06",
+  "row_num": 1,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+  "source_byte_range": "0-88",
+  "source_line_name_blanked": "000257864                       19830630AF**#########35-39 07GS0720-24 0303T019871810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-06",
+  "row_num": 1005742,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+  "source_byte_range": "89510949-89511037",
+  "source_line_name_blanked": "010999662                       19830630NV78#########50-54 04GS045-9   0085O012745815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-12",
+  "row_num": 229939,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_12.txt",
+  "source_byte_range": "20464482-20464570",
+  "source_line_name_blanked": "003466979                       19831213AF1X#########45-49 04GS031-2   2091C011000815P2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-12",
+  "row_num": 295583,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_12.txt",
+  "source_byte_range": "26306798-26306886",
+  "source_line_name_blanked": "010869137                       19831213ARCE#########50-54 17GS1215-19 0810P035248810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1983-12",
+  "row_num": 601181,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1983_12.txt",
+  "source_byte_range": "53505020-53505108",
+  "source_line_name_blanked": "004830642                       19831213DD05#########60-64 04GS1325-29 1654A037258130F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1992-06",
+  "row_num": 499577,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_06.txt",
+  "source_byte_range": "44462264-44462352",
+  "source_line_name_blanked": "004411013                       19920630HE4017167003135-39 07GS0820-24 0993A029116810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1992-06",
+  "row_num": 524344,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_06.txt",
+  "source_byte_range": "46666527-46666615",
+  "source_line_name_blanked": "009312073                       19920630HE4037277015545-49 13GS1115-19 0105A037828110F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1992-06",
+  "row_num": 1034132,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_06.txt",
+  "source_byte_range": "92037659-92037747",
+  "source_line_name_blanked": "001590233                       19920630VATA47162015730-34 15AD021-2   0680P027237848I2"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1989-03",
+  "row_num": 351764,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+  "source_byte_range": "31306907-31306995",
+  "source_line_name_blanked": "003563207                       19890331HE34#########55-59 06GS0625-29 0318C021637830F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1989-03",
+  "row_num": 602179,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+  "source_byte_range": "53593842-53593930",
+  "source_line_name_blanked": "004373306                       19890331NU0024136003145-49 17GG1510-14 1306P068588138F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1989-03",
+  "row_num": 745730,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+  "source_byte_range": "66369881-66369969",
+  "source_line_name_blanked": "001332762                       19890331TR07#########25-29 13GS091-2   0512P026231815F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1989-03",
+  "row_num": 1,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+  "source_byte_range": "0-88",
+  "source_line_name_blanked": "000990825                       19890331AA0011001000140-44 15ES0010-14 0905P076400350F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1989-03",
+  "row_num": 1124213,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+  "source_byte_range": "100054868-100054956",
+  "source_line_name_blanked": "010999641                       19890331VA80#########55-59 06GS045-9   0679C017350838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2002-03",
+  "row_num": 157400,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2002_03.txt",
+  "source_byte_range": "14008511-14008599",
+  "source_line_name_blanked": "003710387                       20020331ARAT#########45-49 14GS1330-34 0801P083902810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2002-03",
+  "row_num": 433253,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2002_03.txt",
+  "source_byte_range": "38559428-38559516",
+  "source_line_name_blanked": "003465919                       20020331DD26#########35-39 13GS1310-14 1811A080398832F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2002-03",
+  "row_num": 534291,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2002_03.txt",
+  "source_byte_range": "47551810-47551898",
+  "source_line_name_blanked": "004017423                       20020331NV23#########45-49 04GS1120-24 1670A056075810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1979-06",
+  "row_num": 216174,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_06.txt",
+  "source_byte_range": "19239397-19239485",
+  "source_line_name_blanked": "007153717                       19790630DJ0211001000115-19 06GS03< 1   0305C0083668**F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1979-06",
+  "row_num": 682671,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_06.txt",
+  "source_byte_range": "60757630-60757718",
+  "source_line_name_blanked": "008111880                       19790630NU0011001000150-54 15GG131-2   0905P027453840F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1979-06",
+  "row_num": 984162,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_06.txt",
+  "source_byte_range": "87590329-87590417",
+  "source_line_name_blanked": "001759557                       19790630VA8012201002535-39 06AD0010-14 0610P0185758**P2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2006-06",
+  "row_num": 140701,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2006_06.txt",
+  "source_byte_range": "12522300-12522388",
+  "source_line_name_blanked": "009818480                       20060630AF1M#########50-54 10GS091-2   0319C044387838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2006-06",
+  "row_num": 620321,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2006_06.txt",
+  "source_byte_range": "55208480-55208568",
+  "source_line_name_blanked": "003648106                       20060630NV39#########45-49 13DP0325-29 0855P102000810F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2006-06",
+  "row_num": 622150,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2006_06.txt",
+  "source_byte_range": "55371261-55371349",
+  "source_line_name_blanked": "006599875                       20060630NV39#########55-59 09DT0220-24 0856T049380810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1990-06",
+  "row_num": 203885,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+  "source_byte_range": "18145676-18145764",
+  "source_line_name_blanked": "008999845                       19900630DJ0111001000125-29 13GS091-2   0303T025529834F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1990-06",
+  "row_num": 648621,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+  "source_byte_range": "57727180-57727268",
+  "source_line_name_blanked": "003990825                       19900630NN7248000020135-39 17GS135-9   0801P051121810F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1990-06",
+  "row_num": 1077041,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+  "source_byte_range": "95856560-95856648",
+  "source_line_name_blanked": "006324469                       19900630VATA53223005325-29 13GS111-2   0631P031883838F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1990-06",
+  "row_num": 1,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+  "source_byte_range": "0-88",
+  "source_line_name_blanked": "000990825                       19900630AA0011001000140-44 15ES0015-19 0905P081400350F1"
+ },
+ {
+  "family": "status_nondod",
+  "snapshot": "1990-06",
+  "row_num": 1174606,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+  "source_byte_range": "104539845-104539933",
+  "source_line_name_blanked": "010999641                       19900630VATA#########60-64 06GS045-9   0679C020487838F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-09",
+  "row_num": 395751,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_09.txt",
+  "source_byte_range": "35221750-35221838",
+  "source_line_name_blanked": "001915538                       20110930ARXB#########30-34 04GS063-4   0085O037233610F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-09",
+  "row_num": 401577,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_09.txt",
+  "source_byte_range": "35740264-35740352",
+  "source_line_name_blanked": "005866982                       20110930ARXD#########50-54 13GS1320-24 1102P087278210F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "2011-09",
+  "row_num": 488893,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_2011_09.txt",
+  "source_byte_range": "43511388-43511476",
+  "source_line_name_blanked": "006479801                       20110930DD07#########30-34 13GS07< 1   1102P039575815F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1993-09",
+  "row_num": 255150,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1993_09.txt",
+  "source_byte_range": "22708261-22708349",
+  "source_line_name_blanked": "006480143                       19930930ARE5#########35-39 04GS055-9   0303C020784840F2"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1993-09",
+  "row_num": 342587,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1993_09.txt",
+  "source_byte_range": "30490154-30490242",
+  "source_line_name_blanked": "004359527                       19930930ARNG#########45-49 07GM1420-24 2181T056627138F1"
+ },
+ {
+  "family": "status_dod",
+  "snapshot": "1993-09",
+  "row_num": 836136,
+  "source_url": "https://archive.org/download/opm-federal-employment-data/data/1973-09-to-2014-06/dod/status/Status_DoD_1993_09.txt",
+  "source_byte_range": "74416015-74416103",
+  "source_line_name_blanked": "000793922                       19930930NV27#########60-64 04WG0720-24 5703B026734810F1"
+ }
+]

@@ -1,0 +1,76 @@
+# Fixed-width layouts for the BuzzFeed/FOIA release of OPM CPDF extracts
+# https://archive.org/details/opm-federal-employment-data
+#
+# Positions are 1-based inclusive. Verified against the data (all 654 files in the four families,
+# head/middle/tail slices, by four independent checks) — NOT taken from the PDF, which is wrong for status:
+#   * Status: the FOIA PDF lists YEARS SINCE DEGREE RANGE (60-65) but the files do not contain it.
+#     Records are 87 chars (+CRLF = 89 bytes); the PDF's 93 is wrong.
+#   * Dynamics: 85 chars. Rows in 1982-1987 files (and a couple later) are right-trimmed to 62..84
+#     chars because trailing blank fields lost their spaces; the parser right-pads to 85.
+# Column positions do not change across years. What changes by era is the *vocabulary* (see `eras`
+# on a field) and the missing-value markers. `pattern` is a regex a stripped value must match; it
+# includes the sentinels seen in the source (blank, '*', '#').
+# Values are stored raw (no stripping) in the parquet; patterns are tested on the stripped value.
+
+record_layouts:
+  status:
+    line_length: 87
+    fields:
+      pseudo_id:        {pos: [1, 9],   pattern: '^\d{9}$'}
+      name:             {pos: [10, 32]}                      # redacted for DoD; real names non-DoD
+      file_date:        {pos: [33, 40], pattern: '^\d{8}$'}  # yyyymmdd; ALL December files carry day 13
+      agency:           {pos: [41, 44], pattern: '^[A-Z]{2}([A-Z0-9*]{2})?$'}
+      duty_station:     {pos: [45, 53], pattern: '^([A-Z0-9*#]{9}|)$'}  # ~all '#########' (masked)
+      age_range:        {pos: [54, 59], pattern: '^(\d{2}-\d{2}|\d{2}\+|UNSP|\*+|#+)$'}
+      education_level:  {pos: [60, 61], pattern: '^(\d{2}|\*\*|)$'}
+      pay_plan:         {pos: [62, 63], pattern: '^([A-Z0-9]{2}|\*\*|)$'}
+      grade:            {pos: [64, 65], pattern: '^([0-9A-Z]{1,2}|\*\*|)$'}
+      los_level:        {pos: [66, 71], pattern: '^(<\s*\d+|\d+-\d+|\d+\+|UNSP|\*+|)$'}
+      occupation:       {pos: [72, 75], pattern: '^(\d{4}|\*{4}|)$'}
+      occ_category:     {pos: [76, 76], pattern: '^[A-Z*]?$'}
+      adj_basic_pay:    {pos: [77, 82], pattern: '^(\d{6}|[*#]{6}|)$'}   # blank<=1990, '******' from 1991
+      supervisory:      {pos: [83, 83], pattern: '^[0-9A-Z*]?$'}
+      appointment_type: {pos: [84, 85], pattern: '^([0-9A-Z]{2}|\*\*|)$'}
+      work_schedule:    {pos: [86, 86], pattern: '^[0-9A-Z*]?$'}
+      nsftp_ind:        {pos: [87, 87], pattern: '^[12]$'}           # 1=NSFTP, 2=other
+  dynamic:
+    line_length: 85
+    fields:
+      pseudo_id:        {pos: [1, 9],   pattern: '^\d{9}$'}
+      name:             {pos: [10, 32]}
+      agency:           {pos: [33, 36], pattern: '^[A-Z]{2}([A-Z0-9*]{2})?$'}
+      acc_sep_ind:      {pos: [37, 38]
+        , eras: [{until: '1988-09', pattern: '^[AS]$'},
+                 {from: '1988-12', until: '1989-09', pattern: '^([AS]|A[A-E]|S[A-L])$'},   # transition: single-letter rows persist
+                 {from: '1989-12', pattern: '^(A[A-E]|S[A-L])$'}]}
+      effective_date:   {pos: [39, 46], pattern: '^\d{8}$'}
+      age_range:        {pos: [47, 52], pattern: '^(\d{2}-\d{2}|\d{2}\+|UNSP|\*+|#+)$'}
+      pay_plan:         {pos: [53, 54], pattern: '^([A-Z0-9]{2}|\*\*|)$'}
+      grade:            {pos: [55, 56], pattern: '^([0-9A-Z]{1,2}|\*\*|)$'}
+      los_level:        {pos: [57, 62], pattern: '^(<\s*\d+|\d+-\d+|\d+\+|UNSP|\*+|)$'}
+      duty_station:     {pos: [63, 71], pattern: '^([A-Z0-9*#]{9}|)$'}
+      occupation:       {pos: [72, 75], pattern: '^(\d{4}|\*{4}|)$'}
+      occ_category:     {pos: [76, 76], pattern: '^[A-Z*]?$'}
+      adj_basic_pay:    {pos: [77, 82], pattern: '^(\d{6}|[*#]{6}|)$'}  # blank<=1992-03, '******' from 1991-03
+      appointment_type: {pos: [83, 84], pattern: '^([0-9A-Z]{2}|\*\*|)$'}
+      work_schedule:    {pos: [85, 85], pattern: '^[0-9A-Z*]?$'}
+
+# The four file families. `snapshot` comes from the FILE NAME (never from file_date, which is wrong
+# for December). Dynamic files hold actions effective in the named quarter plus late-reported older ones.
+families:
+  status_dod:
+    layout: status
+    source_dir: data/1973-09-to-2014-06/dod/status/
+    name_regex: '^Status_DoD_(?P<year>\d{4})_(?P<month>\d{2})\.txt$'
+  status_nondod:
+    layout: status
+    source_dir: data/1973-09-to-2014-06/non-dod/status/
+    name_regex: '^Status_Non_DoD_(?P<year>\d{4})_(?P<month>\d{2})\.txt$'
+  dynamic_dod:
+    layout: dynamic
+    source_dir: data/1973-09-to-2014-06/dod/dynamic/
+    name_regex: '^(?P<mon>MAR|JUN|SEP|DEC)(?P<year>\d{4})\.DOD\.FO05M\d\.TXT$'
+  dynamic_nondod:
+    layout: dynamic
+    source_dir: data/1973-09-to-2014-06/non-dod/dynamic/
+    name_regex: '^(?P<mon>MAR|JUN|SEP|DEC)(?P<year>\d{4})\.NONDOD\.FO05M\d\.TXT$'

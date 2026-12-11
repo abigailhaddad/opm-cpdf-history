@@ -1,0 +1,8 @@
+pandas
+pyarrow
+pyyaml
+huggingface_hub
+duckdb
+matplotlib
+jupyter
+pytest

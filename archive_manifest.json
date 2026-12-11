@@ -1,0 +1,2947 @@
+[
+{
+"name": "data/1973-09-to-2014-06/SCTFILE.TXT",
+"size": 19205820,
+"md5": "88c1ec6239ebdaecbcd46b4dad489fbc"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1982.DOD.FO05M4.TXT",
+"size": 7028246,
+"md5": "2c81e7f2354b5713b89ecd21334fae17"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1983.DOD.FO05M4.TXT",
+"size": 6812781,
+"md5": "568ebab4e838993e9f0614715217b80f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1984.DOD.FO05M4.TXT",
+"size": 7126284,
+"md5": "db6be49beecd604c0fdbb23fd7673154"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1985.DOD.FO05M4.TXT",
+"size": 6898589,
+"md5": "844a1f7c916bcc225d5fc12548e0d12e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1986.DOD.FO05M4.TXT",
+"size": 5563991,
+"md5": "7d4830fed8b9571f9ffb564e167256c0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1987.DOD.FO05M4.TXT",
+"size": 6617740,
+"md5": "963226082126d6af91a7dd60677f90ba"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1988.DOD.FO05M4.TXT",
+"size": 6301149,
+"md5": "79e807214f2ad450d7047ff6cb91d686"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1989.DOD.FO05M4.TXT",
+"size": 6055983,
+"md5": "7981dcd95b3610dec474bb91105e456f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1990.DOD.FO05M4.TXT",
+"size": 5025642,
+"md5": "6c3ff4f7c147cafc3ab2cc4dac8b7f5b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1991.DOD.FO05M4.TXT",
+"size": 8398719,
+"md5": "1b205b161cda54ad9cc0ad54bcce8a7f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1992.DOD.FO05M4.TXT",
+"size": 4378623,
+"md5": "d4e2866898989f78dfc9f75fc8081522"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1993.DOD.FO05M4.TXT",
+"size": 4563063,
+"md5": "3d423b64146113942bd9d19a92779452"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1994.DOD.FO05M4.TXT",
+"size": 3495399,
+"md5": "2541547bbad346c2939e7a51bb1adbeb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1995.DOD.FO05M4.TXT",
+"size": 3063966,
+"md5": "0f97f31628ddcc329a59aadb0970f88d"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1996.DOD.FO05M4.TXT",
+"size": 3098679,
+"md5": "37cfe8d6e8504f1322ac6ce9074c01c7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1997.DOD.FO05M4.TXT",
+"size": 2846814,
+"md5": "d92dab0a022e565f5966a4764d8f95b5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1998.DOD.FO05M4.TXT",
+"size": 2890140,
+"md5": "c938821a79cd98f87de68873f3e8fbb3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC1999.DOD.FO05M4.TXT",
+"size": 2621919,
+"md5": "7aba5b7735dee29dc3fe4360032958c6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2000.DOD.FO05M4.TXT",
+"size": 2917545,
+"md5": "88f1dc9d8dd2c60a5892a4b832400c00"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2001.DOD.FO05M4.TXT",
+"size": 2819061,
+"md5": "c530a88b608305d6ee4c0bf8cdf6f7d1"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2002.DOD.FO05M4.TXT",
+"size": 2844813,
+"md5": "97ef2e024c9214f284358e7358abaa36"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2003.DOD.FO05M4.TXT",
+"size": 2712138,
+"md5": "6419fb974daf7491d6d47aee931d1505"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2004.DOD.FO05M4.TXT",
+"size": 3152880,
+"md5": "303e01c1b5bcd98d59ff6a51449d4fdb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2005.DOD.FO05M4.TXT",
+"size": 3061791,
+"md5": "428c24b030a9425946018cb328accbb2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2006.DOD.FO05M4.TXT",
+"size": 2823933,
+"md5": "fdfcdb7d1e875f115a27c4d58513c411"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2007.DOD.FO05M4.TXT",
+"size": 3289992,
+"md5": "b6ebc459d5362ee00f98bfa0ff4a59ee"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2008.DOD.FO05M4.TXT",
+"size": 3291819,
+"md5": "8a9ad4eb57675ad8d2d345aea719eefd"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2009.DOD.FO05M4.TXT",
+"size": 3493224,
+"md5": "c088ecd1caafcc1939b9f4bb0d50d8df"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2010.DOD.FO05M4.TXT",
+"size": 3959283,
+"md5": "521feadcd0890ec7c1a1ebf45105e824"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2011.DOD.FO05M4.TXT",
+"size": 3318266,
+"md5": "a43970754fc2ef6c564bdbc5bb4726ed"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2012.DOD.FO05M4.TXT",
+"size": 3398655,
+"md5": "33695da2ab4390275e2612e16b3994b8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/DEC2013.DOD.FO05M4.TXT",
+"size": 2484459,
+"md5": "0c55d270d6af05b30df149a61858ecdd"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1982.DOD.FO05M4.TXT",
+"size": 8230686,
+"md5": "f6f94e9702308f7cefa5a9472b4c1f7f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1983.DOD.FO05M4.TXT",
+"size": 8400414,
+"md5": "ddca675a2f20e6e643699d84a4cc49fa"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1984.DOD.FO05M4.TXT",
+"size": 10058966,
+"md5": "8c9661c91c207566fc0ae1e613c2e44c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1985.DOD.FO05M4.TXT",
+"size": 10795381,
+"md5": "3c703d66a565fd9df2215c3dc6c7b3d8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1986.DOD.FO05M4.TXT",
+"size": 7389744,
+"md5": "004c18da8337d231b3d047d6541e0d23"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1987.DOD.FO05M4.TXT",
+"size": 9790123,
+"md5": "ea9171f08b451412fd82dd05ed535a67"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1988.DOD.FO05M4.TXT",
+"size": 91785,
+"md5": "4c7e8d1b5a29039b495252fc36422639"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1989.DOD.FO05M4.TXT",
+"size": 7846182,
+"md5": "d5c5c51c1bdb799874c158ea56803670"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1990.DOD.FO05M4.TXT",
+"size": 5479869,
+"md5": "f39d1036b77c169eeee3102d20e940a8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1991.DOD.FO05M4.TXT",
+"size": 6575634,
+"md5": "737432ec7abb829dc8e6784b61e20ef0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1992.DOD.FO05M4.TXT",
+"size": 5832828,
+"md5": "69e7a4c2a42ca95deb9b17201cc8ae03"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1993.DOD.FO05M4.TXT",
+"size": 6994017,
+"md5": "da8f08a2dd0c864281794eaecc47dcde"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1994.DOD.FO05M4.TXT",
+"size": 5583225,
+"md5": "ddfa3f6a6ecf89b8c12827f6d1241b3c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1995.DOD.FO05M4.TXT",
+"size": 4897143,
+"md5": "dd87c47a88e2e1a36d17e4a63fb325f2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1996.DOD.FO05M4.TXT",
+"size": 5086107,
+"md5": "a489ba831503b9645a7104624b431da7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1997.DOD.FO05M4.TXT",
+"size": 4656414,
+"md5": "2a5179f10700472051016b859ad36407"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1998.DOD.FO05M4.TXT",
+"size": 4137720,
+"md5": "2329815ec5d256caccc97edb310de44b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN1999.DOD.FO05M4.TXT",
+"size": 4398111,
+"md5": "ee34db82bfe7dd514c53dea7af751f71"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2000.DOD.FO05M4.TXT",
+"size": 4586118,
+"md5": "2ffe3e75d2cae5ffb4e136dc97d7ede3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2001.DOD.FO05M4.TXT",
+"size": 4529133,
+"md5": "e23b505617249053229b131219ff0eb7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2002.DOD.FO05M4.TXT",
+"size": 4398285,
+"md5": "447f140a77bee074025669dd902dd518"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2003.DOD.FO05M4.TXT",
+"size": 4073601,
+"md5": "9a81525c45616620d040f004ced80a15"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2004.DOD.FO05M4.TXT",
+"size": 4598820,
+"md5": "7bf1676705e1ae9d63a9878a753f473b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2005.DOD.FO05M4.TXT",
+"size": 4503120,
+"md5": "40b51c90ab0ab3d67531b9eb353f034f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2006.DOD.FO05M4.TXT",
+"size": 4327641,
+"md5": "6c9d1e1cf5915652e02a2e00d98a2509"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2007.DOD.FO05M4.TXT",
+"size": 4185831,
+"md5": "e1c939daf0f4b7b12849fd8110f6003b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2008.DOD.FO05M4.TXT",
+"size": 4746459,
+"md5": "220a7fcdc569b38342400bc6ccb4c6e6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2009.DOD.FO05M4.TXT",
+"size": 4770210,
+"md5": "a3d2019e3ec57f5528b3cb02f2c145ff"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2010.DOD.FO05M4.TXT",
+"size": 4405332,
+"md5": "29cbac9abb5911e5e84c9a5cc3ea4332"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2011.DOD.FO05M4.TXT",
+"size": 3590575,
+"md5": "1fdc3550fa5aeca8286a2907e7300f50"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2012.DOD.FO05M4.TXT",
+"size": 3754485,
+"md5": "e37519986028a61d36f1a24305b09d32"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2013.DOD.FO05M4.TXT",
+"size": 2605998,
+"md5": "8f1c95ceb4fd85e67a1983eabe3165f0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/JUN2014.DOD.FO05M4.TXT",
+"size": 3473040,
+"md5": "126092f1d9c71a3521680f3fbad92f10"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1982.DOD.FO05M4.TXT",
+"size": 5626118,
+"md5": "b79a27e4d1a24a2fe14f08a29b745db0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1983.DOD.FO05M4.TXT",
+"size": 5306507,
+"md5": "9f5fd1b742479936b2e047a647f26ee9"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1984.DOD.FO05M4.TXT",
+"size": 5871414,
+"md5": "e69a206e8fbc221221e42bd0dba90267"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1985.DOD.FO05M4.TXT",
+"size": 7159558,
+"md5": "e773ac85de7d7ae66359458047db735c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1986.DOD.FO05M4.TXT",
+"size": 6711984,
+"md5": "f31e89fb8ff5576fb97ac0e2427c94b5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1987.DOD.FO05M4.TXT",
+"size": 6095305,
+"md5": "b0f5ec073b3744b12f6d3e7e2a2b8db3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1988.DOD.FO05M4.TXT",
+"size": 70296,
+"md5": "77b7997d068feb4d7350bc28fbb3e177"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1989.DOD.FO05M4.TXT",
+"size": 5929746,
+"md5": "163e156b2d6fcbf609a1c760f86aa323"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1990.DOD.FO05M4.TXT",
+"size": 3774843,
+"md5": "06bc29ec8a8a03ace2dae41eedd9b018"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1991.DOD.FO05M4.TXT",
+"size": 6134457,
+"md5": "1a8eb7bf9a77360f29deb6ca43933e55"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1992.DOD.FO05M4.TXT",
+"size": 4437087,
+"md5": "ac3ff8096a50ae97e2712a698f5c58e5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1993.DOD.FO05M4.TXT",
+"size": 4575852,
+"md5": "1f0dcf62478e1cd9cb3ddc2ec42f1fb7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1994.DOD.FO05M4.TXT",
+"size": 3838092,
+"md5": "9b70be7200b706f929aa8835910217e4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1995.DOD.FO05M4.TXT",
+"size": 3871587,
+"md5": "32ebf6d09a566e7391011a3c57505dd4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1996.DOD.FO05M4.TXT",
+"size": 3264153,
+"md5": "559aa513fecca8b3e4a3a22c2b423e6d"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1997.DOD.FO05M4.TXT",
+"size": 3358113,
+"md5": "fa3a841b9215367c7c41af983e6813e6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1998.DOD.FO05M4.TXT",
+"size": 3165321,
+"md5": "68a76d87df7882960504f27a6e24bf54"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR1999.DOD.FO05M4.TXT",
+"size": 3104421,
+"md5": "14f744c9064675a34c53aa3a236c4a79"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2000.DOD.FO05M4.TXT",
+"size": 2789655,
+"md5": "dab8a18c17d37e29dc5b30c28656a0ae"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2001.DOD.FO05M4.TXT",
+"size": 2781390,
+"md5": "6073bf2cdec5c0bb8f19dad4cc938f3a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2002.DOD.FO05M4.TXT",
+"size": 2831937,
+"md5": "ae044f8feaa97b72b0e5fce24281bd64"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2003.DOD.FO05M4.TXT",
+"size": 3254757,
+"md5": "427dd313702877e5d893815507f254e1"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2004.DOD.FO05M4.TXT",
+"size": 3054309,
+"md5": "58917e7aaa9fbe486e2ddf118c4263f7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2005.DOD.FO05M4.TXT",
+"size": 3333405,
+"md5": "ab1ac414e8866d4493ad500988d1bebb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2006.DOD.FO05M4.TXT",
+"size": 3377862,
+"md5": "cee3ce2e5ea18a76a7c089f015d761e6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2007.DOD.FO05M4.TXT",
+"size": 3294951,
+"md5": "252bfdee5cf567aea11eff794442158b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2008.DOD.FO05M4.TXT",
+"size": 4130586,
+"md5": "340e75a4d0b3ea46ffb94b8beabb042a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2009.DOD.FO05M4.TXT",
+"size": 3705156,
+"md5": "71ad82d5efc15c06b60fcb4985797ebb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2010.DOD.FO05M4.TXT",
+"size": 3806511,
+"md5": "ba0e62aaf9255035a604ead12621d622"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2011.DOD.FO05M4.TXT",
+"size": 3817381,
+"md5": "941a5c177e196307399c5bad9645e867"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2012.DOD.FO05M4.TXT",
+"size": 2836461,
+"md5": "2389ac23b2eebafd3e7d989a8e6a0b59"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2013.DOD.FO05M4.TXT",
+"size": 2882832,
+"md5": "ca28d6cf2af0bb682762fd9e33f20c8c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/MAR2014.DOD.FO05M4.TXT",
+"size": 2696739,
+"md5": "9ed1fa15f1f2b2721034c9be2e418bd4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1982.DOD.FO05M4.TXT",
+"size": 10393697,
+"md5": "20d1e87096c29ebd1e8e6f278a8d9e4b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1983.DOD.FO05M4.TXT",
+"size": 10658905,
+"md5": "759c51c999b77d66be4f1b1012acb466"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1984.DOD.FO05M4.TXT",
+"size": 12059202,
+"md5": "2b3a5ad2379eafc193ecfe755d5c3118"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1985.DOD.FO05M4.TXT",
+"size": 11972018,
+"md5": "0c4292519bda56dcdbb64f91129fded6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1986.DOD.FO05M4.TXT",
+"size": 9514448,
+"md5": "83dc9d8f001aa2a2438576c8b42431eb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1987.DOD.FO05M4.TXT",
+"size": 11255525,
+"md5": "6104b094d28e64b26f81f312670d172b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1988.DOD.FO05M4.TXT",
+"size": 111099,
+"md5": "c48fc6917f69abdde9ce61360357cb74"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1989.DOD.FO05M4.TXT",
+"size": 9212604,
+"md5": "947e051812dc8763051acc3b72aaaf2b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1990.DOD.FO05M4.TXT",
+"size": 7181328,
+"md5": "846a4bb3d76b8680662bd7d491891739"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1991.DOD.FO05M4.TXT",
+"size": 8337123,
+"md5": "d78c21e4a2d35538e5c65152a3a4347f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1992.DOD.FO05M4.TXT",
+"size": 7698282,
+"md5": "d3d055a4efbb8fb65af3a980e6e1e610"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1993.DOD.FO05M4.TXT",
+"size": 7609803,
+"md5": "9dd8b5e281ab2d3d7ac1c065cdad31b9"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1994.DOD.FO05M4.TXT",
+"size": 6709092,
+"md5": "a2b01a8eed7f00150bdfcb6d3b110088"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1995.DOD.FO05M4.TXT",
+"size": 6502467,
+"md5": "05dd427f8fbe92404dd8754d17bb2bb3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1996.DOD.FO05M4.TXT",
+"size": 6168648,
+"md5": "3b689ef9ce92f33b2cbe53e058389d54"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1997.DOD.FO05M4.TXT",
+"size": 5653086,
+"md5": "d312438df0607959c31a4b5ed4e6b82f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1998.DOD.FO05M4.TXT",
+"size": 5057919,
+"md5": "4d2ae5f3fa307b67b141ebe2eefc3e4d"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP1999.DOD.FO05M4.TXT",
+"size": 5989602,
+"md5": "2b657c6ed9813bbf9650439c8424cdda"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2000.DOD.FO05M4.TXT",
+"size": 5568696,
+"md5": "93ce6a6374ce603b097c729cc77e6a3b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2001.DOD.FO05M4.TXT",
+"size": 5144658,
+"md5": "478a2bcc40b495eab7358444c974b78c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2002.DOD.FO05M4.TXT",
+"size": 4985796,
+"md5": "944fdb1eacf05964b1250c2e07f6f385"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2003.DOD.FO05M4.TXT",
+"size": 4694172,
+"md5": "272fbc24d8b2ac1b191ad134ff5e7520"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2004.DOD.FO05M4.TXT",
+"size": 5031471,
+"md5": "d7f7a7467f31b612e6a3216929580d14"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2005.DOD.FO05M4.TXT",
+"size": 4666854,
+"md5": "02d86a8b30d5e674fc87ed706ca109f2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2006.DOD.FO05M4.TXT",
+"size": 4323378,
+"md5": "58cb0f9d0a4a68a4e31cf38fc51999d8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2007.DOD.FO05M4.TXT",
+"size": 4751331,
+"md5": "404742323a94d525249442136be1458f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2008.DOD.FO05M4.TXT",
+"size": 5543379,
+"md5": "57a2ed045064bc16ba8aa910022d060c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2009.DOD.FO05M4.TXT",
+"size": 5536506,
+"md5": "b4a4a9943136412520d1ce64f4cdff55"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2010.DOD.FO05M4.TXT",
+"size": 5197029,
+"md5": "b7d0e2fa6775b1a8ba878e9044e5b1da"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2011.DOD.FO05M4.TXT",
+"size": 5937655,
+"md5": "64947ca52e2e255bec880ef5a7328867"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2012.DOD.FO05M4.TXT",
+"size": 4253691,
+"md5": "66d2ff683ba002da88bfbd0548d44214"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/dynamic/SEP2013.DOD.FO05M4.TXT",
+"size": 2808621,
+"md5": "f4f44f5ad70a95e653169245531be025"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1973_09.txt",
+"size": 88483444,
+"md5": "348ae0118c2ed98a4b739d07f1bd1944"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1973_12.txt",
+"size": 89240923,
+"md5": "29aeb92f3d5a1b47208edd91cbcc2d8f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1974_03.txt",
+"size": 90249293,
+"md5": "b5836ba2e1ceeb68bcc6063cc3cb8ed3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1974_06.txt",
+"size": 93478124,
+"md5": "deaa07128a7c0784de3f52fad0d10bb9"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1974_09.txt",
+"size": 90108940,
+"md5": "38dcf41197191ae3566fb6fe885414f0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1974_12.txt",
+"size": 89038715,
+"md5": "411993e8481cfb158c2862f7f50410da"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1975_03.txt",
+"size": 88693306,
+"md5": "1bf9495970e2672cb33b8587fc19354e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1975_06.txt",
+"size": 89189036,
+"md5": "4f221024047adc75d045049381eb4ec3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1975_09.txt",
+"size": 87552949,
+"md5": "8cf030b8d926a0a969f1fe27b81edb49"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1975_12.txt",
+"size": 87463148,
+"md5": "0ce41c83c15844df4dea27d8d9c331e2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1976_03.txt",
+"size": 86576352,
+"md5": "5d443d12fdb84a530727c312091fd718"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1976_06.txt",
+"size": 87357950,
+"md5": "03c61c132073a49a4392122c482ecabf"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1976_09.txt",
+"size": 87450510,
+"md5": "e9441c9fe4ca879b7cc106a110d70d51"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1976_12.txt",
+"size": 87262186,
+"md5": "04ef3ed188a45bae32c5b84f9b82c3c5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1977_03.txt",
+"size": 87145863,
+"md5": "49ed5fc48b337e854749acb92caf754f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1977_06.txt",
+"size": 87841843,
+"md5": "bf2e974a890f52b6921fbb0086aad829"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1977_09.txt",
+"size": 85822344,
+"md5": "c2d5786fb5d90adcaaf5e016d4c6b114"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1977_12.txt",
+"size": 85822255,
+"md5": "889cfafeba11b29f637b699e98987655"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1978_03.txt",
+"size": 83625290,
+"md5": "9c49ab8f1cadb027a6dfe58fd2cd35d4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1978_06.txt",
+"size": 85064687,
+"md5": "e83c3144e531c6225c6128b48f485679"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1978_09.txt",
+"size": 83503627,
+"md5": "f1ea376f914e5a8968b7799352b4d8ee"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1978_12.txt",
+"size": 83719363,
+"md5": "5c67017664169effe1249f5cd896cc89"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1979_03.txt",
+"size": 83617725,
+"md5": "e57583687d2cd82e57f40c5a42d743f1"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1979_06.txt",
+"size": 84438928,
+"md5": "f1dff335a37ea9ddc328f97b76ef9242"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1979_09.txt",
+"size": 82572331,
+"md5": "84f03a68de89543f89545602dab10682"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1979_12.txt",
+"size": 82920054,
+"md5": "894e8b01609f7c32ac56749a4f7b21b1"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1980_03.txt",
+"size": 82804354,
+"md5": "1b8cd1c42275587dbf41eb791db9411c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1980_06.txt",
+"size": 84508704,
+"md5": "994bad9afbfd4b676d676250375981ad"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1980_09.txt",
+"size": 82365228,
+"md5": "2f9d25748296ccdca292db4d9b92d2f8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1980_12.txt",
+"size": 83528992,
+"md5": "a9e38519916954ee358c9012f82d23c8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1981_03.txt",
+"size": 83321266,
+"md5": "53c936c85bef4c3d5c5d4bf460738a1a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1981_06.txt",
+"size": 86340680,
+"md5": "73c75047f0db2a9eea1b899c7d113165"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1981_09.txt",
+"size": 84643005,
+"md5": "1dc091f96e61c246a370872f1f1b1178"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1981_12.txt",
+"size": 87237622,
+"md5": "c6610532da157ccbe546441ce15b483a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1982_03.txt",
+"size": 88471251,
+"md5": "87cb41e42329beee269f01e4f7f713fa"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1982_06.txt",
+"size": 90765048,
+"md5": "cedd77f86b93e4035db3464d12bc49ea"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1982_09.txt",
+"size": 85755149,
+"md5": "f986c6177a0f704272ab7fa6cd66ec16"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1982_12.txt",
+"size": 88345672,
+"md5": "0827d2e5654a970c924c77250b72a6ee"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1983_03.txt",
+"size": 88241364,
+"md5": "1955eab9c47f516cdbd47ad86cb62d6a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1983_06.txt",
+"size": 89511038,
+"md5": "7fb519e8ffd6ba56ca6919b2ddb58550"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1983_09.txt",
+"size": 87842644,
+"md5": "aff0d2b8b11dea10715079f86552d1ba"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1983_12.txt",
+"size": 88702117,
+"md5": "50b8eb0fac9ec92b3dcb7ea928dd92e5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1984_03.txt",
+"size": 88508186,
+"md5": "33bf608390ece9794f8f936d8d3b9505"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1984_06.txt",
+"size": 91085003,
+"md5": "86c7a13399359fd19cb8e8a58733418d"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1984_09.txt",
+"size": 88801174,
+"md5": "28f3e753d4a2783130a811628137012c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1984_12.txt",
+"size": 90729537,
+"md5": "24584c0f3e4a1d6443ca2b2300286a57"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1985_03.txt",
+"size": 92324506,
+"md5": "080d569f06179c70cb03875699200afb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1985_06.txt",
+"size": 94948226,
+"md5": "c32e74d233016d64c64aa4e4ce0b107b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1985_09.txt",
+"size": 93940301,
+"md5": "4db9c31fc84ddd38b9fad083dd7a5b56"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1985_12.txt",
+"size": 94734804,
+"md5": "0db40e45897fdfe08f6e1ed5226c49b6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1986_03.txt",
+"size": 93757228,
+"md5": "d9419dfba389ecd003172649f6e4620b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1986_06.txt",
+"size": 93103612,
+"md5": "949907039b8b69a6da5def06abce8527"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1986_09.txt",
+"size": 92330558,
+"md5": "bd94e19c84731ed9655ac71b69bad79e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1986_12.txt",
+"size": 91524485,
+"md5": "a6f22a2c1a12d73680afc38db23db67f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1987_03.txt",
+"size": 91454086,
+"md5": "cb7229e05cff3339dc81424e84e3a026"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1987_06.txt",
+"size": 93714419,
+"md5": "7d41e4b4c0796859a8b841e75af9a394"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1987_09.txt",
+"size": 93322997,
+"md5": "08c3a60d80b2c702f15df9499fccbe48"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1987_12.txt",
+"size": 93592222,
+"md5": "dd386fe142ac2dea6ab976256c865389"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1988_03.txt",
+"size": 91796558,
+"md5": "3c3c21da92e1eb5abe5aae5f23a63df0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1988_06.txt",
+"size": 90617664,
+"md5": "5879d455fd9a6016e3eedf8ddf0dda77"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1988_09.txt",
+"size": 90118552,
+"md5": "8576f338057a9f6391ea8dbf9bf608a3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1988_12.txt",
+"size": 90842211,
+"md5": "2645486bb8e9c5e44e00b55a25ab7eff"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1989_03.txt",
+"size": 91495115,
+"md5": "2ec8eaa71cfb2d4878caf75584afec22"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1989_06.txt",
+"size": 92420359,
+"md5": "366bf0de86c6514ee80746e6178a42dc"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1989_09.txt",
+"size": 92208183,
+"md5": "294c0088f2282b3d4a210abe1f88e372"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1989_12.txt",
+"size": 92460409,
+"md5": "6b99206a66387826703525ccc4ef5ba8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1990_03.txt",
+"size": 91292284,
+"md5": "fcb0086d27096c764577957878f5832c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1990_06.txt",
+"size": 90841499,
+"md5": "11739c8fef3891ca454c0941e6329800"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1990_09.txt",
+"size": 88596741,
+"md5": "729985d6adf6f3cfb333e762b3373adf"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1990_12.txt",
+"size": 87221068,
+"md5": "7d8b435a10bee387333635a3e50c736c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1991_03.txt",
+"size": 86047603,
+"md5": "2ec7217c0c2f3d299d1b26248e091167"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1991_06.txt",
+"size": 88171855,
+"md5": "efcefedf5d4757f31d3ae4c17c707775"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1991_09.txt",
+"size": 87036838,
+"md5": "f548aaa3a402ea92d0fafacab1c250d6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1991_12.txt",
+"size": 86950508,
+"md5": "ca43122c354560bfe7787bd893123401"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1992_03.txt",
+"size": 86995631,
+"md5": "33f3195ba51a6da12b2cd0fac953f1b4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1992_06.txt",
+"size": 87673188,
+"md5": "31b860779c96ed229b6230771f714344"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1992_09.txt",
+"size": 85468213,
+"md5": "9f9a43addbabaf85617c4030498ae256"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1992_12.txt",
+"size": 84718299,
+"md5": "b4f0909abd8b4b5710ab59a8f7edcc31"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1993_03.txt",
+"size": 83591203,
+"md5": "23ad2cacec78198aeef2ea9e02fa86b8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1993_06.txt",
+"size": 82628045,
+"md5": "c59f9f7d0d80511361bbe1a096435b51"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1993_09.txt",
+"size": 80340033,
+"md5": "05624c36776058b80b3bf5ad934542db"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1993_12.txt",
+"size": 79793751,
+"md5": "f1a5027f84eb311151b41388e4f0b6fa"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1994_03.txt",
+"size": 79106760,
+"md5": "82307fbdf8381c00679781c77cd27049"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1994_06.txt",
+"size": 78644850,
+"md5": "16038b17fa169213202c8cd3e5918d81"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1994_09.txt",
+"size": 76838684,
+"md5": "7b51b55867ebb8a8355ca2d37a31bf4a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1994_12.txt",
+"size": 75505998,
+"md5": "9ca862fa3aef99c412ad0086d4803ec0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1995_03.txt",
+"size": 74318649,
+"md5": "1100058f6374768800a07b291813c18b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1995_06.txt",
+"size": 74656938,
+"md5": "5f5252d63e00d4036ae2786975941729"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1995_09.txt",
+"size": 72679269,
+"md5": "240ffa953f9853a89c77a298c0712a42"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1995_12.txt",
+"size": 71643843,
+"md5": "10c177a10648096736510f9fb1ce95f3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1996_03.txt",
+"size": 70938874,
+"md5": "3fcd54dd03c8ab7239d3655c88fd1ea7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1996_06.txt",
+"size": 71644911,
+"md5": "b8b5418ef610b6eba9ccd8b1e98be319"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1996_09.txt",
+"size": 69607701,
+"md5": "329f6c856432d0cafa40378487423c0e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1996_12.txt",
+"size": 67992084,
+"md5": "fb096ced61516ee456abc9746668dddb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1997_03.txt",
+"size": 67067463,
+"md5": "e1b87b09bddec07d902f1394c5339013"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1997_06.txt",
+"size": 67086064,
+"md5": "4791e430aec7bbeb3f7dc97941199ad7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1997_09.txt",
+"size": 65792004,
+"md5": "66d5c16e2ba3689bd2a9b1c7397b6f9e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1997_12.txt",
+"size": 64557396,
+"md5": "fd41fbe37dc3ed6a7db78379eef1853d"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1998_03.txt",
+"size": 63771615,
+"md5": "b407a9d436d8c337b42cf3714e22e87f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1998_06.txt",
+"size": 63960206,
+"md5": "c0124aee1190d11d2867abb406a5d865"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1998_09.txt",
+"size": 63226668,
+"md5": "8862c5f2f57fd307c5a4e71d58af3dfb"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1998_12.txt",
+"size": 62191420,
+"md5": "b9c145890a1c3e95047d81bdd5871112"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1999_03.txt",
+"size": 61460196,
+"md5": "48c1285f655a2b49b56747928c0afa61"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1999_06.txt",
+"size": 61638552,
+"md5": "57b1a2b34492eab1eddb526b4c4d2193"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1999_09.txt",
+"size": 60910532,
+"md5": "9f6de96c638cc64ea3d7b2c0f0697ce4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_1999_12.txt",
+"size": 60088439,
+"md5": "79efabf10913cd0839ae6cc5f2ecefa4"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2000_03.txt",
+"size": 59699420,
+"md5": "495b876fe5702f14404d31e651ac1e7e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2000_06.txt",
+"size": 60204762,
+"md5": "389e36ba5fa922c071fd5cd3c7447102"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2000_09.txt",
+"size": 59814853,
+"md5": "9c6e1cb828bd2898164e668a4a9f7ae0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2000_12.txt",
+"size": 59060756,
+"md5": "59a1832792d4aab64a6510545e38cfaa"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2001_03.txt",
+"size": 58758868,
+"md5": "ed23af1690f53f0946ea37671cf66aec"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2001_06.txt",
+"size": 59337190,
+"md5": "7337e3178552afa8c08604402b7d2a81"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2001_09.txt",
+"size": 58832293,
+"md5": "e383dd5932c7c7912ea3e4e37c89a6d9"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2001_12.txt",
+"size": 58758690,
+"md5": "1d5d58352887f8efe3fcf9369e271113"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2002_03.txt",
+"size": 58679302,
+"md5": "f87c9072a6c64148cd145d171e006475"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2002_06.txt",
+"size": 59784237,
+"md5": "fb04e22304ceed98dea4287ad66a4a52"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2002_09.txt",
+"size": 58762517,
+"md5": "4c25e978b1c736d234a64b519c7ec4a8"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2002_12.txt",
+"size": 59126972,
+"md5": "984da5380e52f7449945004772b33f1c"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2003_03.txt",
+"size": 58294110,
+"md5": "44b0d555e4c82ee4a86107393a22a898"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2003_06.txt",
+"size": 58796515,
+"md5": "f855f37002f08b0aa021aebf38af2573"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2003_09.txt",
+"size": 58231543,
+"md5": "323f0a9b267e3f4344f5347f0624c1c2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2003_12.txt",
+"size": 58199948,
+"md5": "5fdd2e9616e1bd24e5f9e3c46f8b14f7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2004_03.txt",
+"size": 58294288,
+"md5": "b492da287da51de727c77fefc130a507"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2004_06.txt",
+"size": 59331316,
+"md5": "f37775daed9cc42f36627403aa5567b5"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2004_09.txt",
+"size": 58063422,
+"md5": "7540431696d74f7758bcf2613d14e521"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2004_12.txt",
+"size": 58680548,
+"md5": "c45a7b08c672d13328e3393ca3a779b7"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2005_03.txt",
+"size": 58607212,
+"md5": "d08a0e1223ed325458f3f64121eb3e17"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2005_06.txt",
+"size": 59679573,
+"md5": "f5e654cd43c407adceb2ffbb4f1853d2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2005_09.txt",
+"size": 59123679,
+"md5": "eb50e95d2b2811b6efd85a7f31cd820a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2005_12.txt",
+"size": 59451911,
+"md5": "c4231536a928793f5bd238e048514313"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2006_03.txt",
+"size": 59356147,
+"md5": "db5470402b3475de48944771d3f8f2b2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2006_06.txt",
+"size": 59380088,
+"md5": "2a19bdf323af6b2c739a118885aad76e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2006_09.txt",
+"size": 59492050,
+"md5": "711e4d827f11acc828060a23dcd69b80"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2006_12.txt",
+"size": 59545895,
+"md5": "b6b2e94ccb345c33072bfe9a4c841091"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2007_03.txt",
+"size": 58966594,
+"md5": "795be679fc238b91c602c1ebc9fe87fa"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2007_06.txt",
+"size": 59015900,
+"md5": "c38ee2cf12533b749562191f7f62af92"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2007_09.txt",
+"size": 59165331,
+"md5": "aa2bc7ffcabed2deff40f4d4c56f88d0"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2007_12.txt",
+"size": 59623325,
+"md5": "0ea946cd9bed3b9b011ee2fe90b6e598"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2008_03.txt",
+"size": 59623414,
+"md5": "12a67e2775e1989ef0606bb0581eeb93"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2008_06.txt",
+"size": 60506650,
+"md5": "37f358ac065330f85e1c2ea784037230"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2008_09.txt",
+"size": 61192929,
+"md5": "cdc44262d9b9df470d32d96c44139e43"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2008_12.txt",
+"size": 61806584,
+"md5": "4061e91b1cb1d61af4c72425fbd9fe06"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2009_03.txt",
+"size": 62292791,
+"md5": "6b4826c754030e34d67231754e8bc5dd"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2009_06.txt",
+"size": 63843883,
+"md5": "6b7a5c3f7beebce16c98e39aafcb2569"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2009_09.txt",
+"size": 64743050,
+"md5": "d845056db0a1e9b033a33c7938d8d702"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2009_12.txt",
+"size": 65871481,
+"md5": "57286f80f8a2952e691bd9c531041bf1"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2010_03.txt",
+"size": 66161532,
+"md5": "a52a801e3af4c0f118286d40dd749846"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2010_06.txt",
+"size": 67191707,
+"md5": "be8fb1053517d1b0711d979c330f267a"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2010_09.txt",
+"size": 68022611,
+"md5": "6bf27c8d51ea273fd42c06229cf7140e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2010_12.txt",
+"size": 68673646,
+"md5": "58b2258df806d9a2c39539bd89853081"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2011_03.txt",
+"size": 68907983,
+"md5": "fe30d3643aad7b4ddde70e2a882c62e2"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2011_06.txt",
+"size": 68893921,
+"md5": "bf325c319e23fcb31709f5c5a78baf3f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2011_09.txt",
+"size": 68907716,
+"md5": "e593e5fd5cb849fa10b07486d51be06e"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2011_12.txt",
+"size": 68592300,
+"md5": "9409b2970eca8267d1253c191cbb9520"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2012_03.txt",
+"size": 68056698,
+"md5": "d1bb356e61120f4f5707d6bf159b2334"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2012_06.txt",
+"size": 67500804,
+"md5": "d3baa1949ba05a6aa374dc5a54ee727b"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2012_09.txt",
+"size": 67606892,
+"md5": "7f4b8e00b09ecce542ec907b5a7d6883"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2012_12.txt",
+"size": 67776437,
+"md5": "e97275b16fec959d70e503dec41538a6"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2013_03.txt",
+"size": 66884301,
+"md5": "60190269cfe2cdb98a32db15c8cd7f8f"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2013_06.txt",
+"size": 65432533,
+"md5": "492cebb55cda6721e6c7286142318301"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2013_09.txt",
+"size": 65174344,
+"md5": "d2a55fc516a80fc7e5beba726bdef551"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2013_12.txt",
+"size": 64760049,
+"md5": "cdcbb54530d8184f91f6afe1bbb8a593"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2014_03.txt",
+"size": 64108747,
+"md5": "2e68360d0a594a4a249124b6493c7fb3"
+},
+{
+"name": "data/1973-09-to-2014-06/dod/status/Status_DoD_2014_06.txt",
+"size": 63694274,
+"md5": "1745b9d218bbb81dcbb9c854c3a0fbe7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1982.NONDOD.FO05M3.TXT",
+"size": 6723558,
+"md5": "10f82b9e3fd4a247cc0d6bd5b510cf11"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1983.NONDOD.FO05M3.TXT",
+"size": 8299107,
+"md5": "fea9ea6d2fd6f2848d99fae3a623a69a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1984.NONDOD.FO05M3.TXT",
+"size": 7713220,
+"md5": "b141515ea005bdeb0e3cae32258f8759"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1985.NONDOD.FO05M3.TXT",
+"size": 8188184,
+"md5": "15cec6aeda756fd1a6a8493c37f446b4"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1986.NONDOD.FO05M3.TXT",
+"size": 6933172,
+"md5": "70f126e7a719ad461ce77ba201477f1b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1987.NONDOD.FO05M3.TXT",
+"size": 8411759,
+"md5": "7ac42aa0099b0f7b4324541a2271af98"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1988.NONDOD.FO05M3.TXT",
+"size": 8501466,
+"md5": "71fe0c9d48b9d753c69e8c75c2757304"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1989.NONDOD.FO05M3.TXT",
+"size": 9002238,
+"md5": "2c8088f0f3f315467fba003bced47cc2"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1990.NONDOD.FO05M3.TXT",
+"size": 7808163,
+"md5": "d2cbe8358dce49ef2cdba03498e35e30"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1991.NONDOD.FO05M3.TXT",
+"size": 6586596,
+"md5": "57dc5983811336d5e626c438766927ec"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1992.NONDOD.FO05M3.TXT",
+"size": 5923830,
+"md5": "ecc451c61fea61a38c548191d6d7ec09"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1993.NONDOD.FO05M3.TXT",
+"size": 5379732,
+"md5": "aa50d07ca86f43966af1517a25858580"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1994.NONDOD.FO05M3.TXT",
+"size": 5603844,
+"md5": "9a220db743ac01bc25f866b436378494"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1995.NONDOD.FO05M3.TXT",
+"size": 4800921,
+"md5": "be478943ddde1e5db84cf9d1c9aab394"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1996.NONDOD.FO05M3.TXT",
+"size": 4390716,
+"md5": "384b8b30d98aa4ba4d0d9c704296bba4"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1997.NONDOD.FO05M3.TXT",
+"size": 4957956,
+"md5": "ab406bc2c9e7af997313642ac962821f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1998.NONDOD.FO05M3.TXT",
+"size": 4941339,
+"md5": "13be8261eee8a42196e0c8729e43f31e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC1999.NONDOD.FO05M3.TXT",
+"size": 4940556,
+"md5": "23f9b72114991653e4227bde22fa2540"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2000.NONDOD.FO05M3.TXT",
+"size": 5408964,
+"md5": "fd4a3c5406dabb70d7556310fb592b9a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2001.NONDOD.FO05M3.TXT",
+"size": 5226873,
+"md5": "ee938926f0ed341239d14b6d636343da"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2002.NONDOD.FO05M3.TXT",
+"size": 7669833,
+"md5": "76d2a472c2dbb51e66330710cdc5c70a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2003.NONDOD.FO05M3.TXT",
+"size": 5282292,
+"md5": "be9426a5b87907a705a847d44abd4bdc"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2004.NONDOD.FO05M3.TXT",
+"size": 5786109,
+"md5": "14227b54ffc2471782117c32eb44a4b0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2005.NONDOD.FO05M3.TXT",
+"size": 5701284,
+"md5": "4ec2dcce14958b7e53058d2cd7e6a3ce"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2006.NONDOD.FO05M3.TXT",
+"size": 5325444,
+"md5": "62ce27485111b5172f6a64e9f7e1daba"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2007.NONDOD.FO05M3.TXT",
+"size": 5541291,
+"md5": "c50406aa88135b980100f32a304992f6"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2008.NONDOD.FO05M3.TXT",
+"size": 5489874,
+"md5": "7179d2a5720e3c7965304b4d746ac3ea"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2009.NONDOD.FO05M3.TXT",
+"size": 5291601,
+"md5": "222d756592c93cae6d157b3fc091bc87"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2010.NONDOD.FO05M3.TXT",
+"size": 6035364,
+"md5": "dbf9496a384c8d0110d7525031b4796f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2011.NONDOD.FO05M3.TXT",
+"size": 5827607,
+"md5": "fcf44800aa5ca041bbf3db540349be28"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2012.NONDOD.FO05M3.TXT",
+"size": 5742783,
+"md5": "4f45925acf593cada239cac903e9271b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/DEC2013.NONDOD.FO05M3.TXT",
+"size": 4726449,
+"md5": "05bc747320ba8241e7e839290913f67f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1982.NONDOD.FO05M3.TXT",
+"size": 10177445,
+"md5": "950d0a7c86a784f933ec3fb2f63faabf"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1983.NONDOD.FO05M3.TXT",
+"size": 10477468,
+"md5": "ae809ec2e138be1c081b38eb5983d89f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1984.NONDOD.FO05M3.TXT",
+"size": 11608399,
+"md5": "faefc6e0d12febed54bbd1140e71f44b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1985.NONDOD.FO05M3.TXT",
+"size": 11865753,
+"md5": "072f36307185b063259f3885aefa8b28"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1986.NONDOD.FO05M3.TXT",
+"size": 10153335,
+"md5": "630f59c45694b8fb30c41d82bbf3335c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1987.NONDOD.FO05M3.TXT",
+"size": 12085793,
+"md5": "bf53dcaf36992bae1133c059317d0ef7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1988.NONDOD.FO05M3.TXT",
+"size": 35061,
+"md5": "8f2caadc24ab1a67367673aca6098454"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1989.NONDOD.FO05M3.TXT",
+"size": 10912758,
+"md5": "4e5f15ad3c647dac2b0121206e33241d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1990.NONDOD.FO05M3.TXT",
+"size": 11574306,
+"md5": "fc72c9dc7aa113e9b7ff456562f5c872"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1991.NONDOD.FO05M3.TXT",
+"size": 11159490,
+"md5": "7b80ec29ca296d75fbecf4487e10e6ba"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1992.NONDOD.FO05M3.TXT",
+"size": 9120645,
+"md5": "d840b5bdc069bc48bd9a3e1c0eba12ef"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1993.NONDOD.FO05M3.TXT",
+"size": 8773863,
+"md5": "6b906f0e7986f4463c89418959cb6f4e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1994.NONDOD.FO05M3.TXT",
+"size": 9111858,
+"md5": "357709d93d6695fb4598960c1f403125"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1995.NONDOD.FO05M3.TXT",
+"size": 21524496,
+"md5": "0a647fb62f0a7e75fa7f4af65bbfc58f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1996.NONDOD.FO05M3.TXT",
+"size": 7199772,
+"md5": "f9a4eb6245633aa1158a44b4530a89ae"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1997.NONDOD.FO05M3.TXT",
+"size": 7458771,
+"md5": "679ccfd20af2775cb4a0e45f83302781"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1998.NONDOD.FO05M3.TXT",
+"size": 7404657,
+"md5": "6c796ad2dc18ec6a3a0f5fa741bcd67d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN1999.NONDOD.FO05M3.TXT",
+"size": 7009764,
+"md5": "9de25d4abd0b09d06ccd29ffdf60e79e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2000.NONDOD.FO05M3.TXT",
+"size": 7378209,
+"md5": "aeeeb7874879b20057beeadbca87672e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2001.NONDOD.FO05M3.TXT",
+"size": 7945623,
+"md5": "c012a19d4d076a43172f71a5c3fad70a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2002.NONDOD.FO05M3.TXT",
+"size": 8489982,
+"md5": "6837d387f91191fdf4e4354f9f335d35"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2003.NONDOD.FO05M3.TXT",
+"size": 8220456,
+"md5": "d0c17879dbe4979f8fb7a8cff77ce78d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2004.NONDOD.FO05M3.TXT",
+"size": 7843485,
+"md5": "56929869bcc5ffd42e3f329b1ed72d8f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2005.NONDOD.FO05M3.TXT",
+"size": 7823388,
+"md5": "d2cbcae35c56f9ec664d1476459b47ba"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2006.NONDOD.FO05M3.TXT",
+"size": 8224023,
+"md5": "a829d7dcdf775b9565c3f7d86c4e8949"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2007.NONDOD.FO05M3.TXT",
+"size": 9643689,
+"md5": "6a3495a645b8fd7a7014a6bd73db3724"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2008.NONDOD.FO05M3.TXT",
+"size": 8977704,
+"md5": "ce412c5f59dd1c802812d492d67660bc"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2009.NONDOD.FO05M3.TXT",
+"size": 8503989,
+"md5": "f8fc3bc24130d8aaa42bc2b26842b7b5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2010.NONDOD.FO05M3.TXT",
+"size": 8603430,
+"md5": "d745400a6f0c3f2c29b4298bf4dde80b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2011.NONDOD.FO05M3.TXT",
+"size": 7387518,
+"md5": "37ab698a9461b5f91015f54df1bba163"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2012.NONDOD.FO05M3.TXT",
+"size": 7465643,
+"md5": "890ada334e980e1ab177a0f46676655d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2013.NONDOD.FO05M3.TXT",
+"size": 6920502,
+"md5": "6a348b36fe2379144a0b0802221c250d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/JUN2014.NONDOD.FO05M3.TXT",
+"size": 7755004,
+"md5": "8fc11222693aee8ad2595969b1ae69a0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1982.NONDOD.FO05M3.TXT",
+"size": 6236886,
+"md5": "2c241b311841e215f497aadc36ead1b2"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1983.NONDOD.FO05M3.TXT",
+"size": 6505973,
+"md5": "75ba31265983b9ec97968a763674e7ee"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1984.NONDOD.FO05M3.TXT",
+"size": 7288031,
+"md5": "aae38b16be009744db4d9d42890a4845"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1985.NONDOD.FO05M3.TXT",
+"size": 9168696,
+"md5": "3bb23d7a82bd014e417fddae3f3da270"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1986.NONDOD.FO05M3.TXT",
+"size": 9085668,
+"md5": "de6a3cc6dda7a7145089885065f0f69e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1987.NONDOD.FO05M3.TXT",
+"size": 8659665,
+"md5": "fa3de2372084ed28659a78d896c1547a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1988.NONDOD.FO05M3.TXT",
+"size": 66729,
+"md5": "1bb362ce6abb9cb9afdb860a1b1fe14d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1989.NONDOD.FO05M3.TXT",
+"size": 8247948,
+"md5": "d20547f9f53abf40ee2c860442241267"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1990.NONDOD.FO05M3.TXT",
+"size": 8477802,
+"md5": "ff1ae8fa556836826341dc9a66a602f8"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1991.NONDOD.FO05M3.TXT",
+"size": 8379927,
+"md5": "628b44a4db0d67d494a23c7054f732f1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1992.NONDOD.FO05M3.TXT",
+"size": 6297930,
+"md5": "862560a8438b9c9936df4428781055c0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1993.NONDOD.FO05M3.TXT",
+"size": 6054678,
+"md5": "2195db8a74b9fd770b09062f63bb239f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1994.NONDOD.FO05M3.TXT",
+"size": 5527980,
+"md5": "de46e7b83e58af8875dd72cbf23f1651"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1995.NONDOD.FO05M3.TXT",
+"size": 6599733,
+"md5": "b030b0fa2042e9214cf72cfa709e0940"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1996.NONDOD.FO05M3.TXT",
+"size": 5308392,
+"md5": "458fb11e044eb2f37005fb60f36a3b22"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1997.NONDOD.FO05M3.TXT",
+"size": 6631140,
+"md5": "31b84f45ed42031bc4d89e6becbabd9d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1998.NONDOD.FO05M3.TXT",
+"size": 6196488,
+"md5": "dfb99f76ddb83b46d5e798aacfcaae7e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR1999.NONDOD.FO05M3.TXT",
+"size": 5805336,
+"md5": "d8b334da31f601f6c22c731935f5456b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2000.NONDOD.FO05M3.TXT",
+"size": 5738955,
+"md5": "ea69fc38df8bcd69671a4714b29ba726"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2001.NONDOD.FO05M3.TXT",
+"size": 5875110,
+"md5": "4a5db51b452b05f93e8086e1e4ba32d6"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2002.NONDOD.FO05M3.TXT",
+"size": 5846922,
+"md5": "1d822e5af02191a9d88a8aaccb520b1d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2003.NONDOD.FO05M3.TXT",
+"size": 33699189,
+"md5": "a213f55c6bf59dbb6ece6186ced062ff"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2004.NONDOD.FO05M3.TXT",
+"size": 5582007,
+"md5": "9065a8a08e96cce69ae4db2aeccee544"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2005.NONDOD.FO05M3.TXT",
+"size": 6239118,
+"md5": "6e31d962e62e88eb490ebf46f97b38dd"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2006.NONDOD.FO05M3.TXT",
+"size": 5881113,
+"md5": "8b9f03688ee7ead3c229fb4b9c5c2784"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2007.NONDOD.FO05M3.TXT",
+"size": 6212670,
+"md5": "96226e38dc80012131554ea3564f1b93"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2008.NONDOD.FO05M3.TXT",
+"size": 7394739,
+"md5": "27239d65e2dc4dd835fd1dc4f3fe4a73"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2009.NONDOD.FO05M3.TXT",
+"size": 6495768,
+"md5": "1a24627f76a41fbde6b377a4ddd6c928"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2010.NONDOD.FO05M3.TXT",
+"size": 6027621,
+"md5": "f1255e9f372f3bd552b4b0cb5c408eb7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2011.NONDOD.FO05M3.TXT",
+"size": 5600537,
+"md5": "04afd9d9fd69c92b18bf6a0fef9e6d37"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2012.NONDOD.FO05M3.TXT",
+"size": 4808924,
+"md5": "0be01b758db4c7e45364ca80bd0cab2e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2013.NONDOD.FO05M3.TXT",
+"size": 5154750,
+"md5": "c17322799005e95e4db2e9f6ec3fef77"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/MAR2014.NONDOD.FO05M3.TXT",
+"size": 5010937,
+"md5": "5a05793b9cc220dbe7cf32b2872ce72a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1982.NONDOD.FO05M3.TXT",
+"size": 9881833,
+"md5": "d011baf42241fb8480953e0555cf5e3d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1983.NONDOD.FO05M3.TXT",
+"size": 10219454,
+"md5": "50af6d6f7cb78b26c9bc26f87b8c3243"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1984.NONDOD.FO05M3.TXT",
+"size": 11250028,
+"md5": "314b70045756d062ae73648cab8fc31a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1985.NONDOD.FO05M3.TXT",
+"size": 12339309,
+"md5": "39b0bdefe9a6ab91e67a5a1549c559ab"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1986.NONDOD.FO05M3.TXT",
+"size": 11242815,
+"md5": "791cf83acbf7487742c91dc2fb4e853c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1987.NONDOD.FO05M3.TXT",
+"size": 12959898,
+"md5": "03ec5d1f51f480245c4da78ef99c24a3"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1988.NONDOD.FO05M3.TXT",
+"size": 42108,
+"md5": "554713cd299b13b9bde82e6b2efb31ed"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1989.NONDOD.FO05M3.TXT",
+"size": 11236398,
+"md5": "7be75b693a26a5897a209cde5f9037df"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1990.NONDOD.FO05M3.TXT",
+"size": 11788761,
+"md5": "a745904bcf8ed0b2162849ebd696a864"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1991.NONDOD.FO05M3.TXT",
+"size": 10388583,
+"md5": "2558f28d413630fe0252ed65824eed3f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1992.NONDOD.FO05M3.TXT",
+"size": 8653629,
+"md5": "a6d0c7aafe4e9ce19da248f599293299"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1993.NONDOD.FO05M3.TXT",
+"size": 7803639,
+"md5": "174e6f8ec508161cc699d6f735633c41"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1994.NONDOD.FO05M3.TXT",
+"size": 7580745,
+"md5": "042bbc3599db89e48fdb91951a904174"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1995.NONDOD.FO05M3.TXT",
+"size": 8297016,
+"md5": "711d003c9f2bbe4f8f8751b012f6d492"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1996.NONDOD.FO05M3.TXT",
+"size": 7167582,
+"md5": "77418c027c1d33af7fc0567828cf96c7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1997.NONDOD.FO05M3.TXT",
+"size": 7676358,
+"md5": "87b609c28e5832b0ece4b1cfadfbbcac"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1998.NONDOD.FO05M3.TXT",
+"size": 7404396,
+"md5": "f158467bd4d67eadf8446bf7e199654c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP1999.NONDOD.FO05M3.TXT",
+"size": 7390824,
+"md5": "c657e7aa0e8fe94805245c8c21c9e7a9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2000.NONDOD.FO05M3.TXT",
+"size": 7637469,
+"md5": "48cdb6fcc4138fffcf7b1374d9b6ba40"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2001.NONDOD.FO05M3.TXT",
+"size": 7657653,
+"md5": "f44f584dd282107f8da7dd342dfa0879"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2002.NONDOD.FO05M3.TXT",
+"size": 9775146,
+"md5": "c8bc587ed7897e6cebfd691d17396b54"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2003.NONDOD.FO05M3.TXT",
+"size": 6769470,
+"md5": "9bf69a3f630a5bfb1087ded63198dd22"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2004.NONDOD.FO05M3.TXT",
+"size": 7295559,
+"md5": "2135d10060d229e9f035c85246fbc71a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2005.NONDOD.FO05M3.TXT",
+"size": 7219347,
+"md5": "8b35c6089e3f7af1b605c7965437d7c1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2006.NONDOD.FO05M3.TXT",
+"size": 7563867,
+"md5": "e965830e54c2f6d0a405311314497445"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2007.NONDOD.FO05M3.TXT",
+"size": 8076210,
+"md5": "93e39db0e086548b0d2aed4372a2ccd5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2008.NONDOD.FO05M3.TXT",
+"size": 8887833,
+"md5": "a0b34bc6616e38450a624cec5dd2e090"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2009.NONDOD.FO05M3.TXT",
+"size": 8235681,
+"md5": "9079ad84f6a420076cb5a443fb201f22"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2010.NONDOD.FO05M3.TXT",
+"size": 9101157,
+"md5": "05d1ba2391f819ca2f4181a3e05e266a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2011.NONDOD.FO05M3.TXT",
+"size": 7519234,
+"md5": "d3bcfc1d72c61dfded93f5e240c7ddba"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2012.NONDOD.FO05M3.TXT",
+"size": 6966525,
+"md5": "01b736da152197e2dcd8fcd109ea92a6"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/dynamic/SEP2013.NONDOD.FO05M3.TXT",
+"size": 5757833,
+"md5": "1a457c33fd48f61820fc16d55110ed86"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1973_09.txt",
+"size": 89159399,
+"md5": "a39d6e1c5142b56e188d8632713a3a05"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1973_12.txt",
+"size": 88808383,
+"md5": "33e39b5f311dfe6f9b41eff4740b2a3a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1974_03.txt",
+"size": 90901396,
+"md5": "2f9b4ade330324f3cd8a6e0da0a51c4c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1974_06.txt",
+"size": 93756516,
+"md5": "f63e4bd348f68a4cbe6dc793f26a1f5c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1974_09.txt",
+"size": 92662172,
+"md5": "ce61bfa9cdc97a81d37ae68d14c3c510"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1974_12.txt",
+"size": 92307596,
+"md5": "66eb766409803739b9186c8e880e6c55"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1975_03.txt",
+"size": 93744768,
+"md5": "81f418b3db3ce64330f64d2d47f718f7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1975_06.txt",
+"size": 96535096,
+"md5": "a92411380aeb22d07d4b958e26a771ca"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1975_09.txt",
+"size": 95650080,
+"md5": "dc1972378f08d3b664ec20113f8d00dc"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1975_12.txt",
+"size": 95392781,
+"md5": "7076485b292500ec48811d000cf88637"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1976_03.txt",
+"size": 97045244,
+"md5": "2c349add4825d9f5e9ab3cd5979cf893"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1976_06.txt",
+"size": 99556557,
+"md5": "a1fbae212ed56cc54ea2fc965d8d3b86"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1976_09.txt",
+"size": 99357731,
+"md5": "b30160f2e6892903d945bbacac5d21fa"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1976_12.txt",
+"size": 97587877,
+"md5": "4913a1a5e7c79b58809a982dc0ca1529"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_03.txt",
+"size": 99900097,
+"md5": "899ccc42cecbf7692add7e1ba91820cd"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_06.txt",
+"size": 102599022,
+"md5": "9238ff550c086167e8517ce8235d694b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_09.txt",
+"size": 100699851,
+"md5": "6e31feec6dbc37a78d9c7a878da9f02c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1977_12.txt",
+"size": 99765529,
+"md5": "2bdd0e6e65a7a89d57e5e3874d60bc38"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1978_03.txt",
+"size": 101043124,
+"md5": "b01bcfea1fd644944d82bbc41c909f27"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1978_06.txt",
+"size": 104614872,
+"md5": "0caa10aba2ab555de8a2aa5a2046b837"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1978_09.txt",
+"size": 101715608,
+"md5": "99bda5ec1c2e6efcd14965fc0804a3c9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1978_12.txt",
+"size": 100846968,
+"md5": "7f692f46c321c70c715ab02d2e87deec"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_03.txt",
+"size": 101432588,
+"md5": "b9b6a4d7a06b8e4b31abf4501bd1a17f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_06.txt",
+"size": 103802569,
+"md5": "3d3a11eb581f13631bc39c9da58f8c38"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_09.txt",
+"size": 101401705,
+"md5": "e2af4bc645abf1d923a725248edd3595"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1979_12.txt",
+"size": 101772034,
+"md5": "24229bdc88d6fc97cb5aed68c423dd19"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1980_03.txt",
+"size": 104616652,
+"md5": "a574fc1af18e13e8115dab12cc35c4cf"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1980_06.txt",
+"size": 107409116,
+"md5": "05c83e07b3d35ac2c86ab79988622be0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1980_09.txt",
+"size": 102888628,
+"md5": "332780028feb10d86e7a3cc45f59477c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1980_12.txt",
+"size": 103708674,
+"md5": "0c26f80f403189784e6cb4fcd75ddc13"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1981_03.txt",
+"size": 104105703,
+"md5": "04a6ed91090a1fd25461d8962c7ea28c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1981_06.txt",
+"size": 103706983,
+"md5": "173a7338890b779cd9807a45117a2c15"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1981_09.txt",
+"size": 99354349,
+"md5": "4606fae2374ba1c7b59b3d9b5f0e6770"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1981_12.txt",
+"size": 98209809,
+"md5": "b4db9fb6098ad9e3eb355dcb1e1d3cd9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1982_03.txt",
+"size": 97634246,
+"md5": "b95d065d48e12fb0f810432e603fe3e2"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1982_06.txt",
+"size": 100290095,
+"md5": "74608798153d4cff7d76b2e245a71595"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1982_09.txt",
+"size": 98435424,
+"md5": "7f75ab832dbaaf3db011cb7c8ae95af5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1982_12.txt",
+"size": 95470834,
+"md5": "6df1cbd093640bd8cfccece762f28647"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1983_03.txt",
+"size": 95051288,
+"md5": "8006d0b2aa66e1c50c5af81a86733b6c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1983_06.txt",
+"size": 96731875,
+"md5": "2dd2b94cfc96d9b650398886c4eabd4d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1983_09.txt",
+"size": 95230356,
+"md5": "77b567411615bc4784bac128fb1524a6"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1983_12.txt",
+"size": 93944840,
+"md5": "349a70bf0e1ca8cc5f54f38ced82fe68"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1984_03.txt",
+"size": 94566950,
+"md5": "182414285f6e21b29bda7b266f9da5d5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1984_06.txt",
+"size": 96284561,
+"md5": "1af67927aa9bf50d01a1f5acc5328b28"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1984_09.txt",
+"size": 95300399,
+"md5": "5da22f8b6d98850e8afc8127493c257d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1984_12.txt",
+"size": 95098191,
+"md5": "153ca9f2e3094cf9ca0dd27d9b9fb366"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1985_03.txt",
+"size": 95582529,
+"md5": "598621a5cde3d74a45de8d744d48da4f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1985_06.txt",
+"size": 96594548,
+"md5": "df161b776e50a3ba7860c0101384c752"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1985_09.txt",
+"size": 94846321,
+"md5": "bd1d5d49e2fd36e96b8bab60df3bf24a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1985_12.txt",
+"size": 93876310,
+"md5": "8fbccd1194469777780b3e6a77f256a1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1986_03.txt",
+"size": 94506252,
+"md5": "d1be996f5e3e84d44832fd70a2c27cf9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1986_06.txt",
+"size": 94474390,
+"md5": "f937877e5d31114ae8c2a826755fa037"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1986_09.txt",
+"size": 93669029,
+"md5": "0f654dbf7767d57f63b381a140fa4468"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1986_12.txt",
+"size": 94131918,
+"md5": "7a6c38ef2cc09895c4ff419845662bd1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1987_03.txt",
+"size": 96321674,
+"md5": "72197aecbeb5de2d3e78f1cd9426f099"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1987_06.txt",
+"size": 99218713,
+"md5": "5f069fa3ea9cd37ca357f411afa47bdb"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1987_09.txt",
+"size": 98336901,
+"md5": "49e9d588c5643f5c2e4061ea37030cd5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1987_12.txt",
+"size": 97476271,
+"md5": "5629b420fbc7cdb8fff99b849449d2a1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1988_03.txt",
+"size": 98744254,
+"md5": "b6da4a165badd365b8149c1bae84f9c7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1988_06.txt",
+"size": 100728064,
+"md5": "d56741577e9ba3d2c0ebf90fac7ea742"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1988_09.txt",
+"size": 99936053,
+"md5": "ef81c2596d15ef4f9c5c87d350f545dc"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1988_12.txt",
+"size": 98872859,
+"md5": "5390ba320d48f3032cdb2a95966da810"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_03.txt",
+"size": 100054957,
+"md5": "5921a2d700f0bf8139191cd5a358bf1d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_06.txt",
+"size": 101199853,
+"md5": "fd91c144df1f694164c558ad7af8e01d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_09.txt",
+"size": 100095630,
+"md5": "35057ee575c2af888316775a6f4f7d1f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1989_12.txt",
+"size": 99456432,
+"md5": "a2408a1db74a8a24b8cdfa4af20ac18d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_03.txt",
+"size": 101667192,
+"md5": "96c15a7c63cecacbe9d554695892bb4f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_06.txt",
+"size": 104539934,
+"md5": "33c8ac738b7f8f60526682b9243846c1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_09.txt",
+"size": 103585765,
+"md5": "96a81ced0d137d308a629c76e3341d11"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1990_12.txt",
+"size": 101855783,
+"md5": "d062614fcd5ca5ec7036e51f9fb02dfa"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_03.txt",
+"size": 104333276,
+"md5": "b117e580e1f220d9f8c7d0ba5e7581ab"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_06.txt",
+"size": 108826797,
+"md5": "2505d580f57eb205e0da211c68f68eeb"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_09.txt",
+"size": 107833290,
+"md5": "bcb002cfef2c69d0ea63fd95f192d759"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1991_12.txt",
+"size": 106648433,
+"md5": "18ee6d2df908c6d32a22344ee5261ee0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_03.txt",
+"size": 107519387,
+"md5": "8ba1855377250d20b3d0ca65cd367e1a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_06.txt",
+"size": 109686715,
+"md5": "1478a8ee91d395407bf8d01b247acda9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_09.txt",
+"size": 108688046,
+"md5": "1b005fa9702bb52699bd4dcc9302b8a7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1992_12.txt",
+"size": 106780064,
+"md5": "e4323deb8ec0d535e1eb152dad26561c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1993_03.txt",
+"size": 107871738,
+"md5": "0e45d4334fb242ba2eaa61cb0e037ca5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1993_06.txt",
+"size": 109262274,
+"md5": "ecc069c78c2ba163824de68b11aebf52"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1993_09.txt",
+"size": 107461359,
+"md5": "cbc9e6a9fb13f7c38e8743ec917fbbf6"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1993_12.txt",
+"size": 105414715,
+"md5": "5f6de3414ba313c6035db37c924a2b06"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_03.txt",
+"size": 106495798,
+"md5": "66930a4774d296d6bbd616d1ac80e896"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_06.txt",
+"size": 106177356,
+"md5": "001ab72b70968506c6d29b0c4a92b920"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_09.txt",
+"size": 104694171,
+"md5": "3c758ee26a5d7bb1d22d888e10ae50ed"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1994_12.txt",
+"size": 102264916,
+"md5": "1d312dcf251799dd29f70d0513a76a59"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1995_03.txt",
+"size": 102984036,
+"md5": "ab5fd99b34e1db871d1b8246f5f7654d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1995_06.txt",
+"size": 104322685,
+"md5": "8dd3d31ae3cf7a93194701218634344c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1995_09.txt",
+"size": 101530221,
+"md5": "ff1c4913ea6f4be7450997bb4165a03b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1995_12.txt",
+"size": 99439166,
+"md5": "8df405873e42c41f1dd1d84431a9db23"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1996_03.txt",
+"size": 99555667,
+"md5": "27fc07797190e29049ea2e9bbf01fd1a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1996_06.txt",
+"size": 100112451,
+"md5": "a403cb5d9626c4d90824ad629154c54c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1996_09.txt",
+"size": 98427859,
+"md5": "648a6c1af367556db51795a3868ac82d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1996_12.txt",
+"size": 96885934,
+"md5": "da3ec58c56ace86e244437c6f45f3483"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1997_03.txt",
+"size": 97310286,
+"md5": "a4f1b88180f6d612e96844b81d818653"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1997_06.txt",
+"size": 98497813,
+"md5": "2430a4f6b5e2149d6e94712c8fb23deb"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1997_09.txt",
+"size": 96823367,
+"md5": "92ad4181913b0a7ef388d065f97b4542"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1997_12.txt",
+"size": 95321670,
+"md5": "8790bb611ba42e69d492135d21418800"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1998_03.txt",
+"size": 96907561,
+"md5": "15b7ba85bcade8d15079f44a2c9b3569"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1998_06.txt",
+"size": 98629533,
+"md5": "fc985296425fd76b1d1478e60ccf8210"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1998_09.txt",
+"size": 97068206,
+"md5": "5cad0e054036fcb448cd918774f034ff"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1998_12.txt",
+"size": 96132371,
+"md5": "bb2ec08423ac28ef4794d7eaeabe563f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1999_03.txt",
+"size": 97203842,
+"md5": "a6ef7483230429705b0ac42fba5b3d6d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1999_06.txt",
+"size": 98376239,
+"md5": "7d93dd2135736a2bb1eb557a8791813e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1999_09.txt",
+"size": 95926425,
+"md5": "4879d4b3127250185b6c7a87babb63e0"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_1999_12.txt",
+"size": 94679980,
+"md5": "314c2adc7264271c9e983b62084196f2"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2000_03.txt",
+"size": 96212827,
+"md5": "fd711dfb80991800d0db2125a53d17b7"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2000_06.txt",
+"size": 97564292,
+"md5": "661426cf6cf76a761cb63a4a94b334b3"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2000_09.txt",
+"size": 96048889,
+"md5": "6d63281c06fa6fdb8922fc2072148442"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2000_12.txt",
+"size": 94549328,
+"md5": "c6033351a0b4bbc1255d585af52df239"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2001_03.txt",
+"size": 96363860,
+"md5": "551e839bd0ee084069ee77318c36a2db"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2001_06.txt",
+"size": 98996213,
+"md5": "671bbede4318e2aa857d81b736d4025f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2001_09.txt",
+"size": 97883802,
+"md5": "011c9caf0e58d9267942ec8ef450cb5c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2001_12.txt",
+"size": 96687909,
+"md5": "4d7ec2f75d4f1b178d4bbe9a70050561"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2002_03.txt",
+"size": 98423053,
+"md5": "36ff6bdbb8db82a35158ccb65fdfb9c4"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2002_06.txt",
+"size": 100653126,
+"md5": "bc6d03f08ccbcab204dba2f077477610"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2002_09.txt",
+"size": 102013847,
+"md5": "4f1c1007343ec7d3a04eeb03bd0049a5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2002_12.txt",
+"size": 103826866,
+"md5": "542adedc2338f137366299cd3279dda8"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2003_03.txt",
+"size": 105433227,
+"md5": "291cd73a2d6922a0f187015bea986a3b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2003_06.txt",
+"size": 106650302,
+"md5": "00f1ac6f45f6bb6c75dafeab66f61bba"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2003_09.txt",
+"size": 105072510,
+"md5": "1632209a1f1287ddf8987e36f39cec7a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2003_12.txt",
+"size": 103913107,
+"md5": "21fa6b4c417b460c2ad7dcb7f2f24a91"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2004_03.txt",
+"size": 105062275,
+"md5": "4edbc0cf8ad44a22e04df56e3e21f117"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2004_06.txt",
+"size": 106812905,
+"md5": "000799c24eddd559cd9474668e5a46ef"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2004_09.txt",
+"size": 105883033,
+"md5": "9ccdaf90648dfb303c4f3281f533d52c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2004_12.txt",
+"size": 104691323,
+"md5": "2abb1cef874992bf1cfcf32a07358fe4"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2005_03.txt",
+"size": 105563612,
+"md5": "41720a40ff37f9c84666d8496dc4e37f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2005_06.txt",
+"size": 106592719,
+"md5": "20c87d2077b35bcad23c66c8ac4d16be"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2005_09.txt",
+"size": 105200047,
+"md5": "c9de11900356e743eeab0ffa7c2df5cf"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2005_12.txt",
+"size": 104028985,
+"md5": "927f8fc941481fffa90323a3bbe74659"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2006_03.txt",
+"size": 104805866,
+"md5": "742e98c4477902a34b219f6b618fc43f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2006_06.txt",
+"size": 106631701,
+"md5": "ced36e47156cc684ba50c5cc678659ec"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2006_09.txt",
+"size": 105409375,
+"md5": "69c083365411ad57d71072133c2e17ac"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2006_12.txt",
+"size": 104715798,
+"md5": "7777aa4e41aadbd4dd6d0965dbfd22df"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2007_03.txt",
+"size": 105235736,
+"md5": "96af4c0eab90a117cbdad86668d7e9bc"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2007_06.txt",
+"size": 107287097,
+"md5": "8baa2af328d8c7a0370570395e384854"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2007_09.txt",
+"size": 106588625,
+"md5": "99c5e06e74721b9a5267f18ab36f72ac"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2007_12.txt",
+"size": 106516535,
+"md5": "b5034bba4e5306c312d54a88f5d126a3"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2008_03.txt",
+"size": 108185196,
+"md5": "b474ba234a51630732b6df1e21e2220d"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2008_06.txt",
+"size": 111178978,
+"md5": "0566e4f35f3750c7e6168c74b867631b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2008_09.txt",
+"size": 111362140,
+"md5": "c929572feda61b0d843b329301af2b75"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2008_12.txt",
+"size": 111321200,
+"md5": "9cf4e33ddb258c610c14f7c93fccbbf5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2009_03.txt",
+"size": 113084290,
+"md5": "278f1d899be63d2a931db780dd69d902"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2009_06.txt",
+"size": 116259721,
+"md5": "3da11463d973720995636b5ae40f758f"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2009_09.txt",
+"size": 116655237,
+"md5": "19328a492a37974674f194dbeedc4fa1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2009_12.txt",
+"size": 116096940,
+"md5": "fecb33f39e122aeb06d1fbef27d8e654"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2010_03.txt",
+"size": 117576120,
+"md5": "76cb5d56af3a4c104c1e38c65916c89b"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2010_06.txt",
+"size": 120505021,
+"md5": "46de56665ce62b80d8739cec8424ac29"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2010_09.txt",
+"size": 120053079,
+"md5": "64ab912b825af079efd6d8897889437e"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2010_12.txt",
+"size": 119247273,
+"md5": "bd726d2acb34d220d084ba80cf3f3033"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2011_03.txt",
+"size": 120133891,
+"md5": "51e07f425203f90596fe68b6e419800c"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2011_06.txt",
+"size": 121343045,
+"md5": "91c2845872aa1907fd895a73d5f07662"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2011_09.txt",
+"size": 120688005,
+"md5": "ed2b9e508cad48c3a7b6dfa99dc87ac2"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2011_12.txt",
+"size": 118388245,
+"md5": "045587b741d1c875b86ddf95f9766328"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2012_03.txt",
+"size": 119045243,
+"md5": "556ff7659ebac74d8f7ace87f5fab2f5"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2012_06.txt",
+"size": 120797119,
+"md5": "b8003919c3a61dfef4815ca24f676c42"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2012_09.txt",
+"size": 120202777,
+"md5": "224f1b659222555d8b39ef775b19d22a"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2012_12.txt",
+"size": 118795242,
+"md5": "5317dde35bd3fbb1e4e142a693eefca9"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2013_03.txt",
+"size": 119159608,
+"md5": "daacfa4d90e428a7cf2b491e0f010e23"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2013_06.txt",
+"size": 119684263,
+"md5": "b64561ea8071b086c53b5fe10ff8e651"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2013_09.txt",
+"size": 118811974,
+"md5": "6988e34456972cbb855349cb7a764aa1"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2013_12.txt",
+"size": 117357180,
+"md5": "7e6e51fa32ce2d92c9edfb6037e9e0fa"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2014_03.txt",
+"size": 117276635,
+"md5": "2a8cd6b0d1dbcc1c2fcc3af36ea5cc87"
+},
+{
+"name": "data/1973-09-to-2014-06/non-dod/status/Status_Non_DoD_2014_06.txt",
+"size": 118463628,
+"md5": "6bba0a5c54571522cd7df48ebc002229"
+}
+]
