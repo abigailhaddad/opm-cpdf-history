@@ -60,6 +60,16 @@ def q(sql):   # run SQL, return a DataFrame; retries when Hugging Face answers 4
             if '429' not in str(e) or attempt == 5: raise
             time.sleep(20 * (attempt + 1))
 
+CORRECTED = ['agency', 'pay_plan', 'grade', 'work_schedule', 'adj_basic_pay']   # fields where a flagged value is not real data
+def status_clean(fam, pattern='*'):
+    # A SQL subquery over status files with the corrected fields: any value that manifest/known_defects.parquet flags
+    # (for the fields in CORRECTED) is replaced by NULL. The raw parquet is not altered; compare with the raw columns any time.
+    flags = ", ".join(f"bool_or(field = '{f}') as f_{f}" for f in CORRECTED)
+    repl = ", ".join(f"case when coalesce(d.f_{f}, false) then null else s.{f} end as {f}" for f in CORRECTED)
+    return (f"(select s.* replace ({repl}) from read_parquet('{HUB}/data/{fam}/{pattern}.parquet') s "
+            f"left join (select snapshot, row_num, {flags} from read_parquet('{HUB}/manifest/known_defects.parquet') "
+            f"where fam = '{fam}' group by 1, 2) d using (snapshot, row_num))")
+
 # Which snapshots exist in each of the four families? (one small manifest file, one row per source file)
 q(f\"\"\"
 select family, min(snapshot) as first, max(snapshot) as last, count(*) as n_files, sum(rows) as n_rows
@@ -143,7 +153,7 @@ code("""
 YEAR = 2005
 top = q(f\"\"\"
 select substr(agency, 1, 2) as dept, count(*) as n_rows
-from read_parquet('{HUB}/data/status_nondod/{YEAR}-09.parquet') group by 1 order by 2 desc limit 12\"\"\")
+from {status_clean('status_nondod', f'{YEAR}-09')} where agency is not null group by 1 order by 2 desc limit 12\"\"\")
 ag = sct[sct.table_id == 'AG'].set_index('code').name
 top['name'] = top.dept.map(ag).fillna((top.dept + '00').map(ag)).fillna('(not in code table)')   # departments: 2-letter code; independent agencies: XX00
 top[['dept', 'name', 'n_rows']]
@@ -158,6 +168,8 @@ md("""
 - `adj_basic_pay` is whole **nominal** dollars. Adjust for inflation before comparing years.
 - Missing pay is coded differently by era (blank, `000000`, `******`, `######`). The query keeps only six-digit values
   other than `000000`, and the table afterwards says how many rows that removed.
+- The query reads the **corrected** fields (`status_clean` in section 2): where `manifest/known_defects.parquet` flags a
+  pay plan, grade or pay value as corrupt, it is treated as missing instead of being read as real. The raw files are unchanged.
 """)
 code("""
 PLAN, GRADE = 'GS', '12'
@@ -166,7 +178,7 @@ select snapshot,
        count(*) filter (where pay_plan = '{PLAN}' and grade = '{GRADE}') as n_rows,
        count(*) filter (where pay_plan = '{PLAN}' and grade = '{GRADE}' and regexp_full_match(adj_basic_pay, '[0-9]{{6}}') and adj_basic_pay <> '000000') as n_with_pay,
        median(try_cast(adj_basic_pay as int)) filter (where pay_plan = '{PLAN}' and grade = '{GRADE}' and regexp_full_match(adj_basic_pay, '[0-9]{{6}}') and adj_basic_pay <> '000000') as median_pay
-from read_parquet('{HUB}/data/status_nondod/*-09.parquet') group by 1 order by 1\"\"\")
+from {status_clean('status_nondod', '*-09')} group by 1 order by 1\"\"\")
 pay['year'] = pay.snapshot.str[:4].astype(int); pay['share_dropped'] = 1 - pay.n_with_pay / pay.n_rows
 ax = pay.set_index('year').median_pay.plot(figsize=(9, 4), marker='o')
 ax.set_ylabel('median basic pay, nominal $'); ax.set_title(f'{PLAN}-{GRADE}, non-DoD, September snapshots'); plt.tight_layout()
@@ -311,7 +323,31 @@ depending on the year, and fully masked in the rest. Check the share for the yea
 **f. Codes missing from OPM's code table.** Some values in the data have no translation (for example some non-numeric grades).
 They are kept as raw codes. `manifest/stats.jsonl` lists, per file, the values that did not fit the expected pattern.
 
-**g. Coverage.** The extract excludes the intelligence agencies, the Postal Service, the Foreign Service, the legislative and
+**g. Known defects, and the corrected fields.** `manifest/known_defects.parquet` has one row per source row with a known
+defect (what the value was, which defect, and a note). Rows in the data are never altered; the notebook's `status_clean()`
+helper turns flagged values in `agency`, `pay_plan`, `grade`, `work_schedule` and `adj_basic_pay` into NULL, and the queries in
+sections 4 and 5 use it. Education codes with a missing leading zero are flagged but **not** changed, because the fix is a guess.
+Counts by defect:
+""")
+code("""
+q(f\"\"\"
+select fam, defect, field, count(*) as n_rows, min(snapshot) as first_snapshot, max(snapshot) as last_snapshot
+from read_parquet('{HUB}/manifest/known_defects.parquet') group by all order by 1, 2\"\"\")
+""")
+md("""
+In the raw data, the pay plan and grade of the flagged `numeric_pay_plan` rows hold a copy of the agency code (for example
+agency `IB00`, pay plan `00`, grade `IB`). The same rows through `status_clean()`, for one snapshot:
+""")
+code("""
+q(f\"\"\"
+select r.agency as raw_agency, r.pay_plan as raw_pay_plan, r.grade as raw_grade,
+       c.pay_plan as corrected_pay_plan, c.grade as corrected_grade, count(*) as n_rows
+from read_parquet('{HUB}/data/status_nondod/1978-06.parquet') r
+join {status_clean('status_nondod', '1978-06')} c using (row_num)
+where r.pay_plan <> coalesce(c.pay_plan, '') or r.grade <> coalesce(c.grade, '') group by all order by n_rows desc\"\"\")
+""")
+md("""
+**h. Coverage.** The extract excludes the intelligence agencies, the Postal Service, the Foreign Service, the legislative and
 judicial branches and others (README). It is not total federal employment.
 """)
 nb.cells = C; nb.metadata["kernelspec"] = {"display_name": "Python 3", "language": "python", "name": "python3"}

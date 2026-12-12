@@ -9,10 +9,11 @@ TABLE = ROOT / "manifest" / "known_defects.parquet"
 Q = lambda sql: duckdb.sql(sql.replace("T", f"read_parquet('{TABLE}')", 1)).fetchall()
 
 EXPECTED = {   # (family, defect): rows
-    ("status_dod", "bad_grade"): 1, ("status_dod", "numeric_pay_plan"): 1, ("status_dod", "stray_pipes"): 5,
+    ("status_dod", "bad_grade"): 1, ("status_dod", "grade_overwritten"): 1, ("status_dod", "numeric_pay_plan"): 1,
+    ("status_dod", "numeric_work_schedule"): 1, ("status_dod", "stray_pipes"): 5,
     ("status_nondod", "bad_agency"): 4, ("status_nondod", "bad_grade"): 1, ("status_nondod", "corrupt_byte"): 1408,
-    ("status_nondod", "malformed_pay"): 16, ("status_nondod", "numeric_pay_plan"): 201,
-    ("status_nondod", "single_digit_education"): 101,
+    ("status_nondod", "grade_overwritten"): 172, ("status_nondod", "malformed_pay"): 16,
+    ("status_nondod", "numeric_pay_plan"): 201, ("status_nondod", "single_digit_education"): 101,
 }
 
 def test_columns():
@@ -40,8 +41,22 @@ def test_four_malformed_pay_rows_are_033_blank_blank_0():
     assert {r[0] for r in Q("select snapshot from T where defect='malformed_pay'")} == {"1991-06"}
 
 def test_numeric_pay_plan_overwrite_split():
-    n_over = Q("select count(*) from T where defect='numeric_pay_plan' and note like 'agency code written over%'")[0][0]
-    assert n_over == 173 and sum(v for (f, d), v in EXPECTED.items() if d == "numeric_pay_plan") == 202
+    """173 of 202 numeric pay plans have agency == grade || pay_plan: those fields hold a copy of the agency code.
+    The agency itself is real (sampled 36 rows: same agency in the neighbouring quarter in 33; 3 changed jobs)."""
+    n_over = Q("select count(*) from T where defect='numeric_pay_plan' and note like 'pay plan and grade fields hold a copy%'")[0][0]
+    assert n_over == 173
+    assert Q("select count(*) from T where defect='grade_overwritten'")[0][0] == 173
+    # the pay_plan and grade flags point at the same rows
+    a = set(Q("select fam, snapshot, row_num from T where defect='grade_overwritten'"))
+    b = set(Q("select fam, snapshot, row_num from T where defect='numeric_pay_plan' and note like 'pay plan and grade fields hold a copy%'"))
+    assert a == b and len(a) == 173
+
+def test_six_bad_agency_or_grade_rows():
+    """Raw bytes checked 2026-12-12 (archive.org range reads): the six rows that fit no pattern."""
+    got = sorted(Q("select fam, snapshot, row_num, raw_value from T where defect in ('bad_agency','bad_grade')"))
+    assert got == sorted([("status_dod", "1974-09", 561939, "0-"), ("status_nondod", "1973-09", 1001791, "04GS"),
+                          ("status_nondod", "1973-12", 997847, "04GS"), ("status_nondod", "1974-03", 1021364, "04GS"),
+                          ("status_nondod", "1974-09", 1041148, "00AD"), ("status_nondod", "1975-06", 770139, "/1")])
 
 def test_defect_scopes():
     assert {r[0] for r in Q("select snapshot from T where defect='single_digit_education'")} <= {f"{y}-{m:02d}" for y in range(1974, 1978) for m in (3, 6, 9, 12)}
