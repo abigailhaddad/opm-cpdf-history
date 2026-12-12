@@ -7,6 +7,7 @@ fixed-width extracts that OPM released to BuzzFeed News under FOIA.
 - **Source:** [archive.org/details/opm-federal-employment-data](https://archive.org/details/opm-federal-employment-data), the BuzzFeed News upload ([write-up](https://www.buzzfeed.com/jsvine/sharing-hundreds-of-millions-of-federal-payroll-records)). The record layouts come from OPM's FOIA response letters in that item's `docs/` folder.
 - **Usage examples:** [`examples.ipynb`](examples.ipynb).
 - **Code table:** `codes/sct.parquet` is OPM's Standard Code Table (`SCTFILE.TXT`) in long form, for decoding agencies, pay plans, grades, occupations and so on.
+- **Known defects:** `manifest/known_defects.parquet` has one row per flagged source row (family, snapshot, row_num, field, raw value, defect, note). Rows in the data are not altered; rebuild with `scripts/build_defects.py`.
 - **Per-file stats:** `manifest/stats.jsonl` (rows, source md5, short rows, per-field pattern mismatches).
 - **Proof:** `proof/status_spotcheck.json` lists random rows with the source URL, byte range and original line (names blanked).
 
