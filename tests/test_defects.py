@@ -14,6 +14,11 @@ EXPECTED = {   # (family, defect): rows
     ("status_nondod", "bad_agency"): 4, ("status_nondod", "bad_grade"): 1, ("status_nondod", "corrupt_byte"): 1408,
     ("status_nondod", "grade_overwritten"): 172, ("status_nondod", "malformed_pay"): 16,
     ("status_nondod", "numeric_pay_plan"): 201, ("status_nondod", "single_digit_education"): 101,
+    # added after the 2026-12 audit
+    ("status_dod", "pay_099999"): 1031, ("status_nondod", "pay_099999"): 1372,
+    ("status_dod", "pay_over_300k_low_grade"): 52, ("status_nondod", "pay_over_300k_low_grade"): 89,
+    ("status_dod", "pay_scale_break"): 11635, ("status_nondod", "pay_scale_break"): 42387,
+    ("status_nondod", "name_byte_9b"): 31,
 }
 
 def test_columns():
@@ -62,3 +67,17 @@ def test_defect_scopes():
     assert {r[0] for r in Q("select snapshot from T where defect='single_digit_education'")} <= {f"{y}-{m:02d}" for y in range(1974, 1978) for m in (3, 6, 9, 12)}
     first, last = Q("select min(snapshot), max(snapshot) from T where defect='corrupt_byte'")[0]
     assert (first, last) == ("1988-09", "1989-12")
+
+
+def test_pay_scale_break_rows_are_in_range_and_period():
+    assert Q("select min(snapshot), max(snapshot), min(try_cast(raw_value as int)), max(try_cast(raw_value as int)) from T where defect='pay_scale_break'")[0] == ("1986-12", "1988-03", 1, 979)
+
+def test_pay_over_300k_rows():
+    lo, hi, mn = Q("select min(snapshot), max(snapshot), min(try_cast(raw_value as int)) from T where defect='pay_over_300k_low_grade'")[0]
+    assert (lo, hi) == ("1986-12", "1987-06") and mn >= 300000
+
+def test_pay_099999_only_flags_1973_76_and_value():
+    assert Q("select min(snapshot), max(snapshot), count(distinct raw_value) from T where defect='pay_099999'")[0] == ("1973-09", "1976-12", 1)
+
+def test_name_byte_9b_period():
+    assert Q("select min(snapshot), max(snapshot) from T where defect='name_byte_9b'")[0] == ("1977-06", "1981-09")
