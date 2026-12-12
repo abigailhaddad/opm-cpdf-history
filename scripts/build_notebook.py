@@ -225,7 +225,7 @@ md("""
 **Be careful:**
 - Before December 1988 the files only say `A` (an accession) or `S` (a separation), with no type. The chart starts in 1989.
 - Group by the **effective date**, not the file: a file also holds earlier actions that were reported late.
-- The same action can appear in more than one file (section 9 counts how many). This chart uses non-DoD files; change `DYN` for DoD.
+- The same action can appear in more than one file (section 10 counts how many). This chart uses non-DoD files; change `DYN` for DoD.
 """)
 code("""
 DYN = 'dynamic_nondod'
@@ -254,6 +254,7 @@ md("""
 - `SA` and `SB` are **transfers out**: people who moved to another agency, not people who left federal service.
   The big one-year spikes in the chart are in the mass-transfer band. Drop `SA`/`SB` to see departures only.
 - Late-reported actions arrive in later files, so the last year or two can read low.
+- The files hold fewer separations than OPM's current Federal Workforce Data (2012-2014: 3.9% fewer, almost all in `SK`/`SI`/`SL`; README), so counts of those three codes are lower bounds.
 - Same date and same-file-versus-across-file cautions as section 7.
 """)
 code("""
@@ -278,7 +279,74 @@ dep.to_frame().T
 """)
 
 md("""
-## 9. Can I trust it? What should I check?
+## 9. How fast did people move up the General Schedule?
+
+`pseudo_id` is a stable hash of the person's name, so the same person can be followed across the September snapshots of
+non-DoD files (DoD names are masked, and the ids are not usable the same way, so this section is non-DoD only). Two
+rules keep it honest: an id that appears more than once in a snapshot is dropped from that snapshot (it is not one person),
+and only General Schedule rows with a two-digit grade 01 to 15 count. A person who is not in the GS in both years is not in the
+year-to-year table at all, so this is promotion among people who stayed in the GS, not a measure of who left.
+
+Check the link first: for non-DoD people present once in both the 1990 and 1991 files, does the unmasked name agree?
+""")
+code("""
+q(f\"\"\"
+select count(*) as people_in_both, avg((a.name = b.name)::int) as same_name
+from (select * from read_parquet('{HUB}/data/status_nondod/1990-09.parquet')
+      where name not like 'NAME %' and not regexp_matches(name, '^[*# ]+$')
+      qualify count(*) over (partition by pseudo_id) = 1) a
+join (select * from read_parquet('{HUB}/data/status_nondod/1991-09.parquet')
+      qualify count(*) over (partition by pseudo_id) = 1) b using (pseudo_id)\"\"\")
+""")
+md("""
+**Share of GS employees whose grade rose, fell or stayed the same from one September to the next** (non-DoD; one pair of years
+per row, chosen to be a few decades apart, so each row reads two files):
+""")
+code("""
+def one(y):   # one row per id: ids that appear more than once in that September file are dropped
+    return f"(select pseudo_id, pay_plan, grade from read_parquet('{HUB}/data/status_nondod/{y}-09.parquet') qualify count(*) over (partition by pseudo_id) = 1)"
+def gs(y):
+    return f"(select pseudo_id, cast(grade as int) as g from {one(y)} where pay_plan = 'GS' and regexp_full_match(grade, '(0[1-9]|1[0-5])'))"
+
+rows = []
+for y in (1975, 1985, 1995, 2003):
+    r = q(f\"\"\"
+    with t as (select a.g as g0, b.g as g1,
+        case when a.g <= 4 then '1-4' when a.g <= 7 then '5-7' when a.g <= 10 then '8-10' when a.g <= 12 then '11-12' else '13-15' end as starting_grades
+        from {gs(y)} a join {gs(y + 1)} b using (pseudo_id))
+    select {y} as year, starting_grades, count(*) as people, round(100 * avg((g1 > g0)::int), 1) as pct_up,
+           round(100 * avg((g1 = g0)::int), 1) as pct_same, round(100 * avg((g1 < g0)::int), 1) as pct_down
+    from t group by 2 order by 2\"\"\")
+    rows.append(r)
+promo = pd.concat(rows)
+promo.pivot(index='starting_grades', columns='year', values='pct_up')
+""")
+md("""
+Entry cohorts: GS employees at grade 7 or below in September of year Y who were **not in any pay plan** in the September file
+of Y-1 (so new, or returning after a gap of more than a year). What share are in the GS at grade 11 or above ten years later?
+The denominator is the whole cohort, so people who left count against it. People in a different pay plan, or not readable,
+in year Y+10 also count as "not at 11 or above".
+""")
+code("""
+coh_rows = []
+for y in (1975, 1985, 1995, 2003):
+    coh_rows.append(q(f\"\"\"
+    with coh as (select a.pseudo_id from {gs(y)} a
+                 where a.g <= 7 and a.pseudo_id not in (select pseudo_id from read_parquet('{HUB}/data/status_nondod/{y - 1}-09.parquet')))
+    select {y} as cohort_year, count(*) as cohort_size,
+           count(*) filter (where h.g >= 11) as gs11_or_higher_after_10y,
+           round(100.0 * count(*) filter (where h.g >= 11) / count(*), 1) as pct
+    from coh left join {gs(y + 10)} h using (pseudo_id)\"\"\"))
+pd.concat(coh_rows)
+""")
+md("""
+Cautions: a person absent in Y-1 may be a rehire, not a first job. Pay-band systems (e.g. DoD's NSPS from 2006) are outside
+the GS grades, so a move into one reads as leaving. Grade is the grade in the September file, so a promotion and a demotion
+inside one year cancel.
+""")
+
+md("""
+## 10. Can I trust it? What should I check?
 
 Every file was checked against its source checksum, and rows were compared field by field against the original bytes
 (see the README and `proof/`). What the data cannot tell you is below; each item has a quick check you can run.
