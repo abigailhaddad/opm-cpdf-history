@@ -29,3 +29,14 @@ def test_2005_2011_status_and_dynamics_vs_fwd():
     assert g.loc['separation'].fwd_rows == 1712323 and g.loc['separation'].dataset_rows == 1649945
     c = pd.read_csv('proof/separations_by_code_vs_fwd_2005_2011.csv').set_index('category_code')
     assert c['diff'].sum() == -62378 and c.loc['SL', 'diff'] == -61655
+
+def test_known_breaks_proofs():
+    f = pd.read_csv('proof/id_continuity_fbi_2006.csv')
+    fbi = f[f.grp == 'DJ02 (FBI)'].set_index(['from_snapshot', 'to_snapshot'])
+    assert fbi.loc[('2006-06', '2006-09'), 'ids_also_in_to'] == 0 and fbi.loc[('2006-06', '2006-12'), 'ids_also_in_to'] == 0
+    assert (fbi.ids_also_in_to / fbi.rows_in_from).drop([('2006-06', '2006-09'), ('2006-06', '2006-12')]).min() > 0.97
+    rest = f[f.grp == 'other DJ']
+    assert (rest.ids_also_in_to / rest.rows_in_from).min() > 0.95
+    o = pd.read_csv('proof/tsa_occupation_2005_2006.csv').set_index('snapshot')
+    assert o.loc['2005-12', 'series_0019'] > 40 * o.loc['2005-12', 'series_1802']
+    assert o.loc['2006-03', 'series_1802'] > 40 * o.loc['2006-03', 'series_0019']
