@@ -1,7 +1,7 @@
-# OPM Central Personnel Data File, 1973–2014 (parsed)
+# OPM Central Personnel Data File, 1973–2017 (parsed)
 
 Quarterly snapshots of the federal civilian workforce and the personnel actions behind them, parsed from the
-fixed-width extracts that OPM released to BuzzFeed News under FOIA.
+extracts that OPM released to BuzzFeed News under FOIA: fixed-width files for 1973–2014 and delimited text files for 2014–2017.
 
 - **Data:** [`abigailhaddad/opm-cpdf-1973-2014`](https://huggingface.co/datasets/abigailhaddad/opm-cpdf-1973-2014) on Hugging Face (parquet, one file per source file).
 - **Source:** [archive.org/details/opm-federal-employment-data](https://archive.org/details/opm-federal-employment-data), the BuzzFeed News upload ([write-up](https://www.buzzfeed.com/jsvine/sharing-hundreds-of-millions-of-federal-payroll-records)). The record layouts come from OPM's FOIA response letters in that item's `docs/` folder.
@@ -9,7 +9,7 @@ fixed-width extracts that OPM released to BuzzFeed News under FOIA.
 - **Code table:** `codes/sct.parquet` is OPM's Standard Code Table (`SCTFILE.TXT`) in long form, for decoding agencies, pay plans, grades, occupations and so on.
 - **Known defects:** `manifest/known_defects.parquet` has one row per flagged source row (family, snapshot, row_num, field, raw value, defect, note). Rows in the data are not altered; rebuild with `scripts/build_defects.py`.
 - **Per-file stats:** `manifest/stats.jsonl` (rows, source md5, short rows, per-field pattern mismatches).
-- **Proof:** `proof/status_spotcheck.json` lists random rows with the source URL, byte range and original line (names blanked).
+- **Proof:** `proof/status_spotcheck.json` (1973–2014) and `proof/late_spotcheck.json` (2014–2017) list rows with the source URL, byte range and original line (names blanked).
 
 ## What is in it
 
@@ -22,6 +22,30 @@ DoD and non-DoD are separate releases (OPM referred the DoD request to DoD). Eve
 from the source; nothing is recoded, trimmed or typed. Added columns: `source_file`, `row_num`, `snapshot`
 (`YYYY-MM`, from the **file name**), `short_row`. `layouts.yaml` is the single source of truth for column
 positions and the value patterns each column is tested against.
+
+## The 2014-09 to 2017-03 files (a different format)
+
+The last two FOIA releases are not fixed-width. They are pipe- or semicolon-delimited text with the labels spelled out
+(`GS-GENERAL SCHEDULE`, `AR-DEPARTMENT OF THE ARMY`), and **they have no `pseudo_id`**: a person cannot be followed across
+snapshots except by name, and DoD names are masked. They are in the same Hugging Face dataset under four more families,
+parsed by `cpdf/late.py` and `scripts/run_late.py`:
+
+| family | files | what a row is |
+|---|---|---|
+| `late_status_nondod`, `late_status_dod` | one per quarter-end, 2014-09 to 2017-03 | one employee record |
+| `late_dynamic_nondod`, `late_dynamic_dod` | one per fiscal quarter and action type, FY2014Q4 to FY2016Q4 | one accession or one separation (`action_type`) |
+
+- Columns are the 19 fields of OPM's record-format spreadsheets (`last_name`, `first_name`, `file_date` or `effective_date`, `agency`,
+  `subagency`, `acc_sep`, `state`, `age_range`, `ysd_range`, `education_level`, `pay_plan`, `grade`, `los_level`, `occupation`, `patco`,
+  `adj_basic_pay`, `supervisory_status` (status only), `toa`, `work_schedule`, `nsftp`) plus `source_file`, `row_num`, `snapshot`, `field_count`.
+  Values are raw strings. Their form changes inside the period: in the 2014-09 to 2016-09 files `agency`, `subagency` and `occupation` carry code plus label (`AR-DEPARTMENT OF THE ARMY`) and the other coded fields carry the bare code (`GS`, `13`, `15`); in the 2016-12 and 2017-03 files every coded field carries code plus label (`GS-GENERAL SCHEDULE`). Strip or split before comparing across the two.
+- Dynamics snapshots are named `FY2015Q2_accessions` or `FY2015Q2_separations`. The FY2016Q4 files stop at the end of August 2016.
+- The two DoD files for 2016-12 and 2017-03 are named `17-F-1232-Doc1.txt` and `Doc2.txt` in the archive; the month comes from the `file_date` column.
+- `codes/translations_2014_2016/` holds OPM's own translation tables for these files, unchanged. DoD and non-DoD copies are byte-identical.
+- **Row counts against OPM's own count sheets** (`manifest/late_expected_counts.json`, `scripts/verify_late.py`): every status file and every accession file matches exactly.
+  **Every separation file has fewer rows than the sheet states** (DoD and non-DoD, all nine quarters). Raw line counts equal parsed rows and every file passes its md5 check, so the difference is in the released files. We do not know the cause.
+- `proof/late_spotcheck.json` lists rows from every file next to the raw source line (names blanked); `scripts/proof_late.py` compared the uploaded parquet with the archive bytes field by field for every row of the dynamics files and for the first and last lines of every status file.
+- Non-DoD names in these years are real, as in the earlier releases. DoD names are `NAME WITHHELD BY OPM` or `NAME WITHHELD BY AGENCY`.
 
 ## How it was parsed
 
@@ -48,7 +72,9 @@ positions and the value patterns each column is tested against.
   Several codes are absent from OPM's own code table, so some values cannot be translated (the manifest lists them). Agency codes change shape over time.
 - **Dynamics files hold late reports.** A file contains actions effective in its quarter plus earlier ones reported late. Three 1988 files are small late-report files, not full quarters.
   Do not read a drop in row counts across those files as a drop in actions.
-- **Corrupt source rows exist** (misaligned fields, stray bytes). They are flagged in the manifest, not repaired.
+- **Corrupt source rows exist** (misaligned fields, stray bytes). They are flagged in `manifest/known_defects.parquet`, not repaired. In 173 non-DoD rows the pay plan and grade fields hold a copy of the agency code, so the real pay plan and grade are lost. The agency in those rows is the real one.
+- **`pseudo_id` (1973-2014 only)** linked the same person across snapshots in every sample we tested (names matched in every testable pair), but it repeats within a snapshot for a small share of rows and is absent from the later files.
+- **DoD pay bands.** In 2006–2009 many DoD employees were on pay-band plans (`YA`, `YC`, `YD`), so DoD grade series have a gap there.
 - **Short rows.** Some 1982–87 dynamics rows are right-trimmed in the source; they are right-padded before slicing and marked `short_row`.
 
 ## Reproduce
@@ -59,3 +85,12 @@ python3 scripts/make_fixtures.py        # real slices, names blanked
 pytest
 python3 scripts/run_family.py           # downloads, verifies md5, parses, uploads (resumable)
 ```
+
+## License
+
+- **Code** (`cpdf/`, `scripts/`, `tests/`): MIT, see `LICENSE`.
+- **The records** are U.S. government personnel data that OPM released under FOIA; the archive.org item is marked
+  [Public Domain Mark 1.0](http://creativecommons.org/publicdomain/mark/1.0/). We claim no rights in them.
+- **What we added** (the parquet layout, manifests, defects table, layouts and documentation) is dedicated to the public domain under
+  [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- The data contain the names of non-DoD employees as OPM released them. Names for DoD and for sensitive occupations are masked in the source.

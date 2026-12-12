@@ -1,0 +1,4584 @@
+[
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2014Q4_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2014Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2014Q4.txt",
+  "rows_on_hub": 20728,
+  "rows_compared": 20728,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20140922|NV-DEPARTMENT OF THE NAVY|NV22-BUREAU OF NAVAL PERSONNEL|AC|##|50-54|0 - 4 years|17|GS|07|Less than 1 year|1702-EDUCATION AND TRAINING TECHNICIAN|T|42631.00|15|F|1",
+    "parquet": {
+     "effective_date": "20140922",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV22-BUREAU OF NAVAL PERSONNEL",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "50-54",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "1702-EDUCATION AND TRAINING TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "42631.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20140727|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|AA|##|35-39|Unspecified|04|WG|08|1 - 2 years|8268-AIRCRAFT PNEUDRAULIC SYSTEMS MECHANIC|B|45893.13|15|F|1",
+    "parquet": {
+     "effective_date": "20140727",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "acc_sep": "AA",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "08",
+     "los_level": "1 - 2 years",
+     "occupation": "8268-AIRCRAFT PNEUDRAULIC SYSTEMS MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "45893.13",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20140728|DD-DEPARTMENT OF DEFENSE|DD35-DEFENSE FINANCE AND ACCOUNTING SERVICE|AC|##|55-59|30 - 34 years|13|GS|11|Less than 1 year|0510-ACCOUNTING|P|57982.00|15|F|1",
+    "parquet": {
+     "effective_date": "20140728",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD35-DEFENSE FINANCE AND ACCOUNTING SERVICE",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "55-59",
+     "ysd_range": "30 - 34 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "Less than 1 year",
+     "occupation": "0510-ACCOUNTING",
+     "patco": "P",
+     "adj_basic_pay": "57982.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q1_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2015Q1.txt",
+  "rows_on_hub": 19651,
+  "rows_compared": 19651,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20141020|NV-DEPARTMENT OF THE NAVY|NV27-U.S. MARINE CORPS|AD|##|40-44|0 - 4 years|14|GS|07|Less than 1 year|0203-HUMAN RESOURCES ASSISTANCE|T|39179.00|38|F|1",
+    "parquet": {
+     "effective_date": "20141020",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV27-U.S. MARINE CORPS",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "0 - 4 years",
+     "education_level": "14",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "0203-HUMAN RESOURCES ASSISTANCE",
+     "patco": "T",
+     "adj_basic_pay": "39179.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20141130|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|AA|##|45-49|5 - 9 years|13|GS|08|1 - 2 years|0683-DENTAL LABORATORY AID AND TECHNICIAN|T|56406.00|15|F|1",
+    "parquet": {
+     "effective_date": "20141130",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "acc_sep": "AA",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "1 - 2 years",
+     "occupation": "0683-DENTAL LABORATORY AID AND TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "56406.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20141215|AF-DEPARTMENT OF THE AIR FORCE|AF1L-AIR MOBILITY COMMAND|AC|##|40-44|Unspecified|04|WG|07|Less than 1 year|5701-MISC TRANSPORTATION/MOBILE EQUIPMENT OPER|B|49274.07|15|F|1",
+    "parquet": {
+     "effective_date": "20141215",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF1L-AIR MOBILITY COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "5701-MISC TRANSPORTATION/MOBILE EQUIPMENT OPER",
+     "patco": "B",
+     "adj_basic_pay": "49274.07",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q2_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2015Q2.txt",
+  "rows_on_hub": 19244,
+  "rows_compared": 19244,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150209|NV-DEPARTMENT OF THE NAVY|NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF|AC|##|25-29|0 - 4 years|13|GS|07|Less than 1 year|0840-NUCLEAR ENGINEERING|P|56231.00|15|F|1",
+    "parquet": {
+     "effective_date": "20150209",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "0840-NUCLEAR ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "56231.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150127|AF-DEPARTMENT OF THE AIR FORCE|AFNG-AIR NATIONAL GUARD UNITS (TITLE 32)|AD|##|Less than 20|Unspecified|04|WG|05|Less than 1 year|4818-AIRCRAFT SURVIVAL FLIGHT EQUIPMENT REPAIR|B|32724.16|48|F|2",
+    "parquet": {
+     "effective_date": "20150127",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AFNG-AIR NATIONAL GUARD UNITS (TITLE 32)",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "Less than 20",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "4818-AIRCRAFT SURVIVAL FLIGHT EQUIPMENT REPAIR",
+     "patco": "B",
+     "adj_basic_pay": "32724.16",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20150210|DD-DEPARTMENT OF DEFENSE|DD34-DEFENSE COMMISSARY AGENCY|AC|##|60-64|Unspecified|04|WG|07|Less than 1 year|7407-MEATCUTTING|B|40195.62|15|P|2",
+    "parquet": {
+     "effective_date": "20150210",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD34-DEFENSE COMMISSARY AGENCY",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "60-64",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "7407-MEATCUTTING",
+     "patco": "B",
+     "adj_basic_pay": "40195.62",
+     "toa": "15",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q3_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2015Q3.txt",
+  "rows_on_hub": 27358,
+  "rows_compared": 27358,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150405|AR-DEPARTMENT OF THE ARMY|ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)|AD|##|25-29|Unspecified|04|WG|08|Less than 1 year|5801-MISC TRANSPORTATION/MOBILE EQUIPMT MAINTNE|B|41364.34|48|F|2",
+    "parquet": {
+     "effective_date": "20150405",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "08",
+     "los_level": "Less than 1 year",
+     "occupation": "5801-MISC TRANSPORTATION/MOBILE EQUIPMT MAINTNE",
+     "patco": "B",
+     "adj_basic_pay": "41364.34",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150615|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|AC|##|35-39|10 - 14 years|13|GS|12|Less than 1 year|0401-GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES|P|70192.00|15|F|1",
+    "parquet": {
+     "effective_date": "20150615",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "10 - 14 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "Less than 1 year",
+     "occupation": "0401-GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+     "patco": "P",
+     "adj_basic_pay": "70192.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 26289,
+    "source_line": "||20150617|AR-DEPARTMENT OF THE ARMY|ARX6-U.S. ARMY AVIATION AND MISSILE COMMAND|AD|##|20-24|Unspecified|11|GS|02|Less than 1 year|0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE|O|23690.00|45|F|2",
+    "parquet": {
+     "effective_date": "20150617",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARX6-U.S. ARMY AVIATION AND MISSILE COMMAND",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "11",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "23690.00",
+     "toa": "45",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q4_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2015Q4.txt",
+  "rows_on_hub": 24007,
+  "rows_compared": 24007,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150920|AF-DEPARTMENT OF THE AIR FORCE|AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND|AC|##|30-34|Unspecified|04|GS|09|Less than 1 year|0698-ENVIRONMENTAL HEALTH TECHNICIAN|T|48403.00|15|F|1",
+    "parquet": {
+     "effective_date": "20150920",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "Less than 1 year",
+     "occupation": "0698-ENVIRONMENTAL HEALTH TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "48403.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150817|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|AC|##|45-49|Unspecified|09|WG|10|Less than 1 year|5301-MISC INDUSTRIAL EQUIPMENT MAINTENANCE|B|49628.86|15|F|1",
+    "parquet": {
+     "effective_date": "20150817",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "WG",
+     "grade": "10",
+     "los_level": "Less than 1 year",
+     "occupation": "5301-MISC INDUSTRIAL EQUIPMENT MAINTENANCE",
+     "patco": "B",
+     "adj_basic_pay": "49628.86",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20150809|AF-DEPARTMENT OF THE AIR FORCE|AF1M-AIR FORCE MATERIEL COMMAND|AA|##|55-59|Unspecified|04|NK|02|10 - 14 years|0318-SECRETARY|C|53416.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150809",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF1M-AIR FORCE MATERIEL COMMAND",
+     "acc_sep": "AA",
+     "state": "##",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "NK",
+     "grade": "02",
+     "los_level": "10 - 14 years",
+     "occupation": "0318-SECRETARY",
+     "patco": "C",
+     "adj_basic_pay": "53416.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q1_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2016Q1.txt",
+  "rows_on_hub": 22650,
+  "rows_compared": 22650,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20151005|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|AC|##|35-39|Unspecified|04|GS|05|Less than 1 year|0530-CASH PROCESSING|C|31944.00|15|F|1",
+    "parquet": {
+     "effective_date": "20151005",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0530-CASH PROCESSING",
+     "patco": "C",
+     "adj_basic_pay": "31944.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20151130|AF-DEPARTMENT OF THE AIR FORCE|AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND|AC|##|30-34|Unspecified|04|WG|10|Less than 1 year|8852-AIRCRAFT MECHANIC|B|63027.40|15|F|1",
+    "parquet": {
+     "effective_date": "20151130",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "10",
+     "los_level": "Less than 1 year",
+     "occupation": "8852-AIRCRAFT MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "63027.40",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20151228|NV-DEPARTMENT OF THE NAVY|NV52-COMMANDER, NAVY INSTALLATIONS|AC|##|30-34|Unspecified|07|GS|05|Less than 1 year|0081-FIRE PROTECTION AND PREVENTION|O|34922.00|15|F|1",
+    "parquet": {
+     "effective_date": "20151228",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV52-COMMANDER, NAVY INSTALLATIONS",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0081-FIRE PROTECTION AND PREVENTION",
+     "patco": "O",
+     "adj_basic_pay": "34922.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q2_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2016Q2.txt",
+  "rows_on_hub": 19836,
+  "rows_compared": 19836,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160111|DD-DEPARTMENT OF DEFENSE|DD21-WASHINGTON HEADQUARTERS SERVICES|AC|##|45-49|Unspecified|04|WG|11|Less than 1 year|5407-ELECTRICAL POWER CONTROLLING|B|67243.14|15|F|1",
+    "parquet": {
+     "effective_date": "20160111",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD21-WASHINGTON HEADQUARTERS SERVICES",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "11",
+     "los_level": "Less than 1 year",
+     "occupation": "5407-ELECTRICAL POWER CONTROLLING",
+     "patco": "B",
+     "adj_basic_pay": "67243.14",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160320|AF-DEPARTMENT OF THE AIR FORCE|AF1M-AIR FORCE MATERIEL COMMAND|AC|##|40-44|Unspecified|04|GS|12|5 - 9 years|0346-LOGISTICS MANAGEMENT|A|89949.00|15|F|1",
+    "parquet": {
+     "effective_date": "20160320",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF1M-AIR FORCE MATERIEL COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "0346-LOGISTICS MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "89949.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20160222|AR-DEPARTMENT OF THE ARMY|ARXD-U. S. ARMY CONTRACTING COMMAND|AD|##|45-49|0 - 4 years|13|GS|07|5 - 9 years|1102-CONTRACTING|P|40740.00|35|F|1",
+    "parquet": {
+     "effective_date": "20160222",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARXD-U. S. ARMY CONTRACTING COMMAND",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "5 - 9 years",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "40740.00",
+     "toa": "35",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q3_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2016Q3.txt",
+  "rows_on_hub": 27628,
+  "rows_compared": 27628,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160403|AF-DEPARTMENT OF THE AIR FORCE|AFZG-U.S. SPECIAL OPERATIONS COMMAND (ANG, TITLE 32)|AD|##|20-24|Unspecified|04|GS|05|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|32352.00|48|F|2",
+    "parquet": {
+     "effective_date": "20160403",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AFZG-U.S. SPECIAL OPERATIONS COMMAND (ANG, TITLE 32)",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "32352.00",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160627|DD-DEPARTMENT OF DEFENSE|DD34-DEFENSE COMMISSARY AGENCY|AC|##|35-39|Unspecified|04|GS|03|Less than 1 year|2091-SALES STORE CLERICAL|C|25731.00|15|P|2",
+    "parquet": {
+     "effective_date": "20160627",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD34-DEFENSE COMMISSARY AGENCY",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "Less than 1 year",
+     "occupation": "2091-SALES STORE CLERICAL",
+     "patco": "C",
+     "adj_basic_pay": "25731.00",
+     "toa": "15",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 26289,
+    "source_line": "||20160404|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|AC|##|25-29|Unspecified|04|WY|05|Less than 1 year|5426-LOCK AND DAM OPERATING|B|41886.09|15|G|2",
+    "parquet": {
+     "effective_date": "20160404",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WY",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "5426-LOCK AND DAM OPERATING",
+     "patco": "B",
+     "adj_basic_pay": "41886.09",
+     "toa": "15",
+     "work_schedule": "G",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q4_accessions",
+  "source": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/accessions/Accessions%20DoD%20FY2016Q4.txt",
+  "rows_on_hub": 15238,
+  "rows_compared": 15238,
+  "samples": [
+   {
+    "row_num": 2202,
+    "source_line": "||20160808|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|AC|##|35-39|Unspecified|12|WG|08|Less than 1 year|3869-METAL FORMING MACHINE OPERATING|B|50588.88|15|F|1",
+    "parquet": {
+     "effective_date": "20160808",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "12",
+     "pay_plan": "WG",
+     "grade": "08",
+     "los_level": "Less than 1 year",
+     "occupation": "3869-METAL FORMING MACHINE OPERATING",
+     "patco": "B",
+     "adj_basic_pay": "50588.88",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 9326,
+    "source_line": "||20160822|AF-DEPARTMENT OF THE AIR FORCE|AF17-AF INSTALLATION AND MISSION SUPPORT|AC|##|35-39|0 - 4 years|13|GS|12|Less than 1 year|1102-CONTRACTING|P|71012.00|15|F|1",
+    "parquet": {
+     "effective_date": "20160822",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF17-AF INSTALLATION AND MISSION SUPPORT",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "Less than 1 year",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "71012.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 13885,
+    "source_line": "||20160725|NV-DEPARTMENT OF THE NAVY|NV27-U.S. MARINE CORPS|AD|##|Less than 20|Unspecified|04|GS|03|Less than 1 year|0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE|O|28078.00|45|G|2",
+    "parquet": {
+     "effective_date": "20160725",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV27-U.S. MARINE CORPS",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "Less than 20",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "Less than 1 year",
+     "occupation": "0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "28078.00",
+     "toa": "45",
+     "work_schedule": "G",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2014Q4_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2014Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2014Q4.txt",
+  "rows_on_hub": 22966,
+  "rows_compared": 22966,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20140731|DD-DEPARTMENT OF DEFENSE|DD60-DEFENSE HEALTH AGENCY|SD|##|60-64|Unspecified|04|GS|12|5 - 9 years|0610-NURSE|P|88224.00|10|F|1",
+    "parquet": {
+     "effective_date": "20140731",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD60-DEFENSE HEALTH AGENCY",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "60-64",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "88224.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20140920|AR-DEPARTMENT OF THE ARMY|ARFC-U.S. ARMY FORCES COMMAND|SA|##|30-34|5 - 9 years|15|GS|13|3 - 4 years|0905-GENERAL ATTORNEY|P|104679.00|40|F|2",
+    "parquet": {
+     "effective_date": "20140920",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARFC-U.S. ARMY FORCES COMMAND",
+     "acc_sep": "SA",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "15",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "3 - 4 years",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "104679.00",
+     "toa": "40",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20140717|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|SJ|##|40-44|15 - 19 years|17|GS|12|1 - 2 years|0801-GENERAL ENGINEERING|P|71813.00|20|F|2",
+    "parquet": {
+     "effective_date": "20140717",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "acc_sep": "SJ",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "1 - 2 years",
+     "occupation": "0801-GENERAL ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "71813.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q1_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2015Q1.txt",
+  "rows_on_hub": 17380,
+  "rows_compared": 17380,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20141003|NV-DEPARTMENT OF THE NAVY|NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF|SD|##|55-59|Unspecified|04|GS|12|30 - 34 years|2210-INFORMATION TECHNOLOGY MANAGEMENT|A|85711.00|10|F|1",
+    "parquet": {
+     "effective_date": "20141003",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "30 - 34 years",
+     "occupation": "2210-INFORMATION TECHNOLOGY MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "85711.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20141231|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|SD|##|55-59|Unspecified|04|WD|06|35 or more|8852-AIRCRAFT MECHANIC|B|82373.89|10|F|1",
+    "parquet": {
+     "effective_date": "20141231",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WD",
+     "grade": "06",
+     "los_level": "35 or more",
+     "occupation": "8852-AIRCRAFT MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "82373.89",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 8359,
+    "source_line": "||20141210|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|SC|##|40-44|0 - 4 years|17|GS|09|3 - 4 years|0185-SOCIAL WORK|P|52715.00|10|F|1",
+    "parquet": {
+     "effective_date": "20141210",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "3 - 4 years",
+     "occupation": "0185-SOCIAL WORK",
+     "patco": "P",
+     "adj_basic_pay": "52715.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q2_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2015Q2.txt",
+  "rows_on_hub": 17275,
+  "rows_compared": 17275,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150103|NV-DEPARTMENT OF THE NAVY|NV24-NAVAL SEA SYSTEMS COMMAND|SD|##|55-59|25 - 29 years|17|NT|06|20 - 24 years|0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM|A|157100.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150103",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV24-NAVAL SEA SYSTEMS COMMAND",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "55-59",
+     "ysd_range": "25 - 29 years",
+     "education_level": "17",
+     "pay_plan": "NT",
+     "grade": "06",
+     "los_level": "20 - 24 years",
+     "occupation": "0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+     "patco": "A",
+     "adj_basic_pay": "157100.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20150307|NV-DEPARTMENT OF THE NAVY|NV76-NAVAL EDUCATION AND TRAINING COMMAND|SA|##|30-34|0 - 4 years|13|GS|07|Less than 1 year|1102-CONTRACTING|P|43057.00|35|F|1",
+    "parquet": {
+     "effective_date": "20150307",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV76-NAVAL EDUCATION AND TRAINING COMMAND",
+     "acc_sep": "SA",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "Less than 1 year",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "43057.00",
+     "toa": "35",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 8359,
+    "source_line": "||20150326|AR-DEPARTMENT OF THE ARMY|ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)|SC|##|25-29|Unspecified|04|WG|10|3 - 4 years|5801-MISC TRANSPORTATION/MOBILE EQUIPMT MAINTNE|B|53427.20|38|F|1",
+    "parquet": {
+     "effective_date": "20150326",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "10",
+     "los_level": "3 - 4 years",
+     "occupation": "5801-MISC TRANSPORTATION/MOBILE EQUIPMT MAINTNE",
+     "patco": "B",
+     "adj_basic_pay": "53427.20",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q3_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2015Q3.txt",
+  "rows_on_hub": 19663,
+  "rows_compared": 19663,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150629|DD-DEPARTMENT OF DEFENSE|DD25-DEFENSE LEGAL SERVICES AGENCY|SC|##|40-44|15 - 19 years|15|GS|12|5 - 9 years|0950-PARALEGAL SPECIALIST|A|86564.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150629",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD25-DEFENSE LEGAL SERVICES AGENCY",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "15",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "0950-PARALEGAL SPECIALIST",
+     "patco": "A",
+     "adj_basic_pay": "86564.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150530|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|SA|##|40-44|0 - 4 years|13|GS|09|5 - 9 years|0644-MEDICAL TECHNOLOGIST|P|51629.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150530",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "acc_sep": "SA",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "5 - 9 years",
+     "occupation": "0644-MEDICAL TECHNOLOGIST",
+     "patco": "P",
+     "adj_basic_pay": "51629.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20150418|NV-DEPARTMENT OF THE NAVY|NV24-NAVAL SEA SYSTEMS COMMAND|SC|##|45-49|25 - 29 years|13|ND|04|25 - 29 years|1520-MATHEMATICS|P|118069.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150418",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV24-NAVAL SEA SYSTEMS COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "25 - 29 years",
+     "education_level": "13",
+     "pay_plan": "ND",
+     "grade": "04",
+     "los_level": "25 - 29 years",
+     "occupation": "1520-MATHEMATICS",
+     "patco": "P",
+     "adj_basic_pay": "118069.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q4_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2015Q4.txt",
+  "rows_on_hub": 23962,
+  "rows_compared": 23962,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150709|AF-DEPARTMENT OF THE AIR FORCE|AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND|SC|##|40-44|5 - 9 years|10|WG|12|15 - 19 years|2610-ELECTRONIC INTEGRATED SYSTEMS MECHANIC|B|67785.76|10|F|1",
+    "parquet": {
+     "effective_date": "20150709",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "5 - 9 years",
+     "education_level": "10",
+     "pay_plan": "WG",
+     "grade": "12",
+     "los_level": "15 - 19 years",
+     "occupation": "2610-ELECTRONIC INTEGRATED SYSTEMS MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "67785.76",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150911|NV-DEPARTMENT OF THE NAVY|NV18-NAVAL MEDICAL COMMAND|SC|##|25-29|0 - 4 years|10|GS|02|Less than 1 year|0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE|O|25358.00|45|P|2",
+    "parquet": {
+     "effective_date": "20150911",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV18-NAVAL MEDICAL COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "10",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "25358.00",
+     "toa": "45",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20150904|AR-DEPARTMENT OF THE ARMY|ARX8-U.S. ARMY COMMUNICATIONS ELECTRONICS COMMAND|SC|##|40-44|10 - 14 years|13|GS|11|5 - 9 years|2010-INVENTORY MANAGEMENT|A|70095.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150904",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARX8-U.S. ARMY COMMUNICATIONS ELECTRONICS COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "10 - 14 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "5 - 9 years",
+     "occupation": "2010-INVENTORY MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "70095.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q1_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2016Q1.txt",
+  "rows_on_hub": 18717,
+  "rows_compared": 18717,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20151101|DD-DEPARTMENT OF DEFENSE|DD34-DEFENSE COMMISSARY AGENCY|SC|##|20-24|Unspecified|04|GS|03|3 - 4 years|2091-SALES STORE CLERICAL|C|30444.00|10|P|2",
+    "parquet": {
+     "effective_date": "20151101",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD34-DEFENSE COMMISSARY AGENCY",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "3 - 4 years",
+     "occupation": "2091-SALES STORE CLERICAL",
+     "patco": "C",
+     "adj_basic_pay": "30444.00",
+     "toa": "10",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20151106|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|SC|##|20-24|Unspecified|07|GS|02|Less than 1 year|0621-NURSING ASSISTANT|T|28585.00|15|F|1",
+    "parquet": {
+     "effective_date": "20151106",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0621-NURSING ASSISTANT",
+     "patco": "T",
+     "adj_basic_pay": "28585.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20151231|DD-DEPARTMENT OF DEFENSE|DD07-DEFENSE LOGISTICS AGENCY|SD|##|65 or more|10 - 14 years|17|GS|15|30 - 34 years|0343-MANAGEMENT AND PROGRAM ANALYSIS|A|162558.00|10|F|1",
+    "parquet": {
+     "effective_date": "20151231",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD07-DEFENSE LOGISTICS AGENCY",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "65 or more",
+     "ysd_range": "10 - 14 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "15",
+     "los_level": "30 - 34 years",
+     "occupation": "0343-MANAGEMENT AND PROGRAM ANALYSIS",
+     "patco": "A",
+     "adj_basic_pay": "162558.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q2_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2016Q2.txt",
+  "rows_on_hub": 17404,
+  "rows_compared": 17404,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160103|AR-DEPARTMENT OF THE ARMY|ARXR-U.S. ARMY RESEARCH, DEVELOPMENT AND ENGINEERING COMMAND|SD|##|60-64|Unspecified|04|DE|03|35 or more|0802-ENGINEERING TECHNICAL|T|118069.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160103",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARXR-U.S. ARMY RESEARCH, DEVELOPMENT AND ENGINEERING COMMAND",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "60-64",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "DE",
+     "grade": "03",
+     "los_level": "35 or more",
+     "occupation": "0802-ENGINEERING TECHNICAL",
+     "patco": "T",
+     "adj_basic_pay": "118069.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20160331|DD-DEPARTMENT OF DEFENSE|DD60-DEFENSE HEALTH AGENCY|SD|##|65 or more|45 - 49 years|13|GS|12|10 - 14 years|0662-OPTOMETRIST|P|119794.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160331",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD60-DEFENSE HEALTH AGENCY",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "65 or more",
+     "ysd_range": "45 - 49 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "10 - 14 years",
+     "occupation": "0662-OPTOMETRIST",
+     "patco": "P",
+     "adj_basic_pay": "119794.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 8359,
+    "source_line": "||20160109|NV-DEPARTMENT OF THE NAVY|NV52-COMMANDER, NAVY INSTALLATIONS|SA|##|40-44|15 - 19 years|13|GS|13|3 - 4 years|0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM|A|96878.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160109",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV52-COMMANDER, NAVY INSTALLATIONS",
+     "acc_sep": "SA",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "3 - 4 years",
+     "occupation": "0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+     "patco": "A",
+     "adj_basic_pay": "96878.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q3_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2016Q3.txt",
+  "rows_on_hub": 19637,
+  "rows_compared": 19637,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160429|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|SC|##|35-39|15 - 19 years|13|GS|14|5 - 9 years|0340-PROGRAM MANAGEMENT|A|116146.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160429",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "5 - 9 years",
+     "occupation": "0340-PROGRAM MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "116146.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160430|NV-DEPARTMENT OF THE NAVY|NV52-COMMANDER, NAVY INSTALLATIONS|SA|##|35-39|Unspecified|08|GS|05|3 - 4 years|0083-POLICE|O|39147.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160430",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV52-COMMANDER, NAVY INSTALLATIONS",
+     "acc_sep": "SA",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "08",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "3 - 4 years",
+     "occupation": "0083-POLICE",
+     "patco": "O",
+     "adj_basic_pay": "39147.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20160528|AF-DEPARTMENT OF THE AIR FORCE|AF17-AF INSTALLATION AND MISSION SUPPORT|SD|##|65 or more|20 - 24 years|13|GS|11|5 - 9 years|0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM|A|67145.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160528",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF17-AF INSTALLATION AND MISSION SUPPORT",
+     "acc_sep": "SD",
+     "state": "##",
+     "age_range": "65 or more",
+     "ysd_range": "20 - 24 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "5 - 9 years",
+     "occupation": "0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+     "patco": "A",
+     "adj_basic_pay": "67145.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q4_separations",
+  "source": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/separations/Separations%20DoD%20FY2016Q4.txt",
+  "rows_on_hub": 13003,
+  "rows_compared": 13003,
+  "samples": [
+   {
+    "row_num": 2202,
+    "source_line": "||20160729|AR-DEPARTMENT OF THE ARMY|ARAN-U.S. ARMY NATIONAL MILITARY CEMETERIES|SC|##|35-39|Unspecified|04|GS|08|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|T|48378.00|20|F|2",
+    "parquet": {
+     "effective_date": "20160729",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARAN-U.S. ARMY NATIONAL MILITARY CEMETERIES",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "T",
+     "adj_basic_pay": "48378.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 9326,
+    "source_line": "||20160821|DD-DEPARTMENT OF DEFENSE|DD34-DEFENSE COMMISSARY AGENCY|SC|##|45-49|Unspecified|04|GS|04|1 - 2 years|0530-CASH PROCESSING|C|33725.00|15|P|2",
+    "parquet": {
+     "effective_date": "20160821",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD34-DEFENSE COMMISSARY AGENCY",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "1 - 2 years",
+     "occupation": "0530-CASH PROCESSING",
+     "patco": "C",
+     "adj_basic_pay": "33725.00",
+     "toa": "15",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 12514,
+    "source_line": "||20160820|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|SC|##|20-24|Unspecified|09|GS|02|Less than 1 year|0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE|O|24962.00|45|F|2",
+    "parquet": {
+     "effective_date": "20160820",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "24962.00",
+     "toa": "45",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2014-09",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201409.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201409.txt",
+  "rows_on_hub": 720598,
+  "rows_compared": 8511,
+  "samples": [
+   {
+    "row_num": 714289,
+    "source_line": "||201409|AF-DEPARTMENT OF THE AIR FORCE|AFGS-AIR FORCE GLOBAL STRIKE COMMAND|##|25-29|5 - 9 years|13|GS|05|3 - 4 years|0203-HUMAN RESOURCES ASSISTANCE|C|34793.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AFGS-AIR FORCE GLOBAL STRIKE COMMAND",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "3 - 4 years",
+     "occupation": "0203-HUMAN RESOURCES ASSISTANCE",
+     "patco": "C",
+     "adj_basic_pay": "34793.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201409|AF-DEPARTMENT OF THE AIR FORCE|AFNG-AIR NATIONAL GUARD UNITS (TITLE 32)|##|30-34|Unspecified|04|GS|11|10 - 14 years|2152-AIR TRAFFIC CONTROL|A|76185.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AFNG-AIR NATIONAL GUARD UNITS (TITLE 32)",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "10 - 14 years",
+     "occupation": "2152-AIR TRAFFIC CONTROL",
+     "patco": "A",
+     "adj_basic_pay": "76185.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 716267,
+    "source_line": "||201409|DD-DEPARTMENT OF DEFENSE|DD63-DEFENSE CONTRACT MANAGEMENT AGENCY|##|30-34|0 - 4 years|17|GS|12|5 - 9 years|1910-QUALITY ASSURANCE|A|75909.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD63-DEFENSE CONTRACT MANAGEMENT AGENCY",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "1910-QUALITY ASSURANCE",
+     "patco": "A",
+     "adj_basic_pay": "75909.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2014-12",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201412.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201412.txt",
+  "rows_on_hub": 721523,
+  "rows_compared": 8510,
+  "samples": [
+   {
+    "row_num": 715215,
+    "source_line": "||201412|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|##|35-39|Unspecified|04|DT|03|15 - 19 years|0856-ELECTRONICS TECHNICAL|T|56539.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "DT",
+     "grade": "03",
+     "los_level": "15 - 19 years",
+     "occupation": "0856-ELECTRONICS TECHNICAL",
+     "patco": "T",
+     "adj_basic_pay": "56539.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201412|NV-DEPARTMENT OF THE NAVY|NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF|##|30-34|Unspecified|10|WG|10|10 - 14 years|5210-RIGGING|B|56244.65|8|10|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "10",
+     "pay_plan": "WG",
+     "grade": "10",
+     "los_level": "10 - 14 years",
+     "occupation": "5210-RIGGING",
+     "patco": "B",
+     "adj_basic_pay": "56244.65",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 717193,
+    "source_line": "||201412|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|##|25-29|Unspecified|08|GS|05|Less than 1 year|0326-OFFICE AUTOMATION CLERICAL AND ASSISTANCE|T|31628.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "08",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0326-OFFICE AUTOMATION CLERICAL AND ASSISTANCE",
+     "patco": "T",
+     "adj_basic_pay": "31628.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-03",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201503.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201503.txt",
+  "rows_on_hub": 721333,
+  "rows_compared": 8509,
+  "samples": [
+   {
+    "row_num": 715026,
+    "source_line": "||201503|AR-DEPARTMENT OF THE ARMY|ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)|##|20-24|Unspecified|04|WG|08|Less than 1 year|8852-AIRCRAFT MECHANIC|B|39945.18|8|48|F|2",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARNG-ARMY NATIONAL GUARD UNITS (TITLE 32)",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "08",
+     "los_level": "Less than 1 year",
+     "occupation": "8852-AIRCRAFT MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "39945.18",
+     "supervisory_status": "8",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201503|NV-DEPARTMENT OF THE NAVY|NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF|##|30-34|Unspecified|04|WL|11|5 - 9 years|2604-ELECTRONICS MECHANIC|B|57893.38|6|10|F|1",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WL",
+     "grade": "11",
+     "los_level": "5 - 9 years",
+     "occupation": "2604-ELECTRONICS MECHANIC",
+     "patco": "B",
+     "adj_basic_pay": "57893.38",
+     "supervisory_status": "6",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 717004,
+    "source_line": "||201503|NV-DEPARTMENT OF THE NAVY|NV19-NAVAL AIR SYSTEMS COMMAND|##|30-34|5 - 9 years|17|DP|04|5 - 9 years|0850-ELECTRICAL ENGINEERING|P|84540.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV19-NAVAL AIR SYSTEMS COMMAND",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "17",
+     "pay_plan": "DP",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "0850-ELECTRICAL ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "84540.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-06",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201506.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201506.txt",
+  "rows_on_hub": 723520,
+  "rows_compared": 8471,
+  "samples": [
+   {
+    "row_num": 717251,
+    "source_line": "||201506|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|##|35-39|Unspecified|09|GS|08|3 - 4 years|0675-MEDICAL RECORDS TECHNICIAN|T|45284.00|2|10|F|1",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "3 - 4 years",
+     "occupation": "0675-MEDICAL RECORDS TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "45284.00",
+     "supervisory_status": "2",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201506|AF-DEPARTMENT OF THE AIR FORCE|AF0J-AIR EDUCATION AND TRAINING COMMAND|##|30-34|5 - 9 years|13|GS|06|5 - 9 years|0203-HUMAN RESOURCES ASSISTANCE|T|39171.00|6|10|F|1",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0J-AIR EDUCATION AND TRAINING COMMAND",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "06",
+     "los_level": "5 - 9 years",
+     "occupation": "0203-HUMAN RESOURCES ASSISTANCE",
+     "patco": "T",
+     "adj_basic_pay": "39171.00",
+     "supervisory_status": "6",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 719229,
+    "source_line": "||201506|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|##|50-54|Unspecified|04|GS|10|3 - 4 years|0610-NURSE|P|66239.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "state": "##",
+     "age_range": "50-54",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "10",
+     "los_level": "3 - 4 years",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "66239.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-09",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201509.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201509.txt",
+  "rows_on_hub": 729060,
+  "rows_compared": 8506,
+  "samples": [
+   {
+    "row_num": 722756,
+    "source_line": "||201509|AR-DEPARTMENT OF THE ARMY|ARBA-U.S. ARMY INSTALLATION MANAGEMENT COMMAND|##|45-49|25 - 29 years|10|GS|05|25 - 29 years|0203-HUMAN RESOURCES ASSISTANCE|C|49166.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARBA-U.S. ARMY INSTALLATION MANAGEMENT COMMAND",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "25 - 29 years",
+     "education_level": "10",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "25 - 29 years",
+     "occupation": "0203-HUMAN RESOURCES ASSISTANCE",
+     "patco": "C",
+     "adj_basic_pay": "49166.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201509|AF-DEPARTMENT OF THE AIR FORCE|AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND|##|35-39|0 - 4 years|17|GS|13|3 - 4 years|2181-AIRCRAFT OPERATION|T|104554.00|5|10|F|1",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0M-HEADQUARTERS, AIR FORCE RESERVE COMMAND",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "3 - 4 years",
+     "occupation": "2181-AIRCRAFT OPERATION",
+     "patco": "T",
+     "adj_basic_pay": "104554.00",
+     "supervisory_status": "5",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 724734,
+    "source_line": "||201509|DD-DEPARTMENT OF DEFENSE|DD16-DEPARTMENT OF DEFENSE EDUCATION ACTIVITY|##|35-39|Unspecified|04|TP|AA|Less than 1 year|1701-GENERAL EDUCATION AND TRAINING|P|19475.00|8|40|J|2",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD16-DEPARTMENT OF DEFENSE EDUCATION ACTIVITY",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "TP",
+     "grade": "AA",
+     "los_level": "Less than 1 year",
+     "occupation": "1701-GENERAL EDUCATION AND TRAINING",
+     "patco": "P",
+     "adj_basic_pay": "19475.00",
+     "supervisory_status": "8",
+     "toa": "40",
+     "work_schedule": "J",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-12",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201512.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201512.txt",
+  "rows_on_hub": 733264,
+  "rows_compared": 8510,
+  "samples": [
+   {
+    "row_num": 726956,
+    "source_line": "||201512|AR-DEPARTMENT OF THE ARMY|ARXD-U. S. ARMY CONTRACTING COMMAND|##|30-34|0 - 4 years|13|GS|09|1 - 2 years|1102-CONTRACTING|P|52613.00|8|35|F|1",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARXD-U. S. ARMY CONTRACTING COMMAND",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "1 - 2 years",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "52613.00",
+     "supervisory_status": "8",
+     "toa": "35",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201512|NV-DEPARTMENT OF THE NAVY|NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF|##|35-39|5 - 9 years|13|GS|12|10 - 14 years|0801-GENERAL ENGINEERING|P|81851.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV60-U.S. ATLANTIC FLEET, COMMANDER IN CHIEF",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "10 - 14 years",
+     "occupation": "0801-GENERAL ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "81851.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 728934,
+    "source_line": "||201512|DD-DEPARTMENT OF DEFENSE|DD35-DEFENSE FINANCE AND ACCOUNTING SERVICE|##|30-34|Unspecified|04|GS|05|Less than 1 year|0962-CONTACT REPRESENTATIVE|T|31944.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD35-DEFENSE FINANCE AND ACCOUNTING SERVICE",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0962-CONTACT REPRESENTATIVE",
+     "patco": "T",
+     "adj_basic_pay": "31944.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-03",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201603.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201603.txt",
+  "rows_on_hub": 731162,
+  "rows_compared": 8505,
+  "samples": [
+   {
+    "row_num": 724859,
+    "source_line": "||201603|AF-DEPARTMENT OF THE AIR FORCE|AF0J-AIR EDUCATION AND TRAINING COMMAND|##|40-44|0 - 4 years|13|GS|08|10 - 14 years|0081-FIRE PROTECTION AND PREVENTION|O|51722.00|6|10|F|1",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0J-AIR EDUCATION AND TRAINING COMMAND",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "10 - 14 years",
+     "occupation": "0081-FIRE PROTECTION AND PREVENTION",
+     "patco": "O",
+     "adj_basic_pay": "51722.00",
+     "supervisory_status": "6",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201603|DD-DEPARTMENT OF DEFENSE|DD10-DEFENSE CONTRACT AUDIT AGENCY|##|40-44|10 - 14 years|13|GS|13|10 - 14 years|0511-AUDITING|P|98590.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD10-DEFENSE CONTRACT AUDIT AGENCY",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "10 - 14 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "10 - 14 years",
+     "occupation": "0511-AUDITING",
+     "patco": "P",
+     "adj_basic_pay": "98590.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 726837,
+    "source_line": "||201603|AR-DEPARTMENT OF THE ARMY|ARSB-FIELD OPERATING OFFICES OF THE OFFICE OF THE SECRETARY OF THE ARMY|##|35-39|Unspecified|04|GS|09|1 - 2 years|1102-CONTRACTING|P|53435.00|8|35|F|1",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARSB-FIELD OPERATING OFFICES OF THE OFFICE OF THE SECRETARY OF THE ARMY",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "1 - 2 years",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "53435.00",
+     "supervisory_status": "8",
+     "toa": "35",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-06",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201606.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201606.txt",
+  "rows_on_hub": 733405,
+  "rows_compared": 8464,
+  "samples": [
+   {
+    "row_num": 727143,
+    "source_line": "||201606|AF-DEPARTMENT OF THE AIR FORCE|AF0J-AIR EDUCATION AND TRAINING COMMAND|##|Less than 20|Unspecified|04|GS|02|Less than 1 year|0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE|O|23582.00|8|45|F|2",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF0J-AIR EDUCATION AND TRAINING COMMAND",
+     "state": "##",
+     "age_range": "Less than 20",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0399-ADMINISTRATION AND OFFICE SUPPORT STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "23582.00",
+     "supervisory_status": "8",
+     "toa": "45",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201606|AR-DEPARTMENT OF THE ARMY|ARCE-U.S. ARMY CORPS OF ENGINEERS|##|35-39|10 - 14 years|21|GS|15|10 - 14 years|0905-GENERAL ATTORNEY|P|153702.00|2|30|F|1",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARCE-U.S. ARMY CORPS OF ENGINEERS",
+     "state": "##",
+     "age_range": "35-39",
+     "ysd_range": "10 - 14 years",
+     "education_level": "21",
+     "pay_plan": "GS",
+     "grade": "15",
+     "los_level": "10 - 14 years",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "153702.00",
+     "supervisory_status": "2",
+     "toa": "30",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 729121,
+    "source_line": "||201606|DD-DEPARTMENT OF DEFENSE|DD60-DEFENSE HEALTH AGENCY|##|45-49|0 - 4 years|17|GS|11|1 - 2 years|0644-MEDICAL TECHNOLOGIST|P|66805.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD60-DEFENSE HEALTH AGENCY",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "1 - 2 years",
+     "occupation": "0644-MEDICAL TECHNOLOGIST",
+     "patco": "P",
+     "adj_basic_pay": "66805.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-09",
+  "source": "data/2014-09-to-2016-09/dod/status/DoD_201609.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/dod/status/DoD_201609.txt",
+  "rows_on_hub": 737855,
+  "rows_compared": 8505,
+  "samples": [
+   {
+    "row_num": 731552,
+    "source_line": "||201609|AR-DEPARTMENT OF THE ARMY|ARMC-U.S. ARMY MEDICAL COMMAND|##|30-34|Unspecified|07|GS|08|3 - 4 years|0675-MEDICAL RECORDS TECHNICIAN|T|47289.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARMC-U.S. ARMY MEDICAL COMMAND",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "3 - 4 years",
+     "occupation": "0675-MEDICAL RECORDS TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "47289.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201609|AF-DEPARTMENT OF THE AIR FORCE|AF07-AIR FORCE OFFICE OF SPECIAL INVESTIGATIONS|##|30-34|5 - 9 years|17|GS|12|3 - 4 years|1811-CRIMINAL INVESTIGATION|A|77490.00|8|30|F|1",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AF07-AIR FORCE OFFICE OF SPECIAL INVESTIGATIONS",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "3 - 4 years",
+     "occupation": "1811-CRIMINAL INVESTIGATION",
+     "patco": "A",
+     "adj_basic_pay": "77490.00",
+     "supervisory_status": "8",
+     "toa": "30",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 733530,
+    "source_line": "||201609|DD-DEPARTMENT OF DEFENSE|DD34-DEFENSE COMMISSARY AGENCY|##|45-49|Unspecified|09|WG|04|5 - 9 years|6914-STORE WORKING|B|44536.58|8|10|P|2",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD34-DEFENSE COMMISSARY AGENCY",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "WG",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "6914-STORE WORKING",
+     "patco": "B",
+     "adj_basic_pay": "44536.58",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2014Q4_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2014Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2014Q4.txt",
+  "rows_on_hub": 37286,
+  "rows_compared": 37286,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20140921|HD-U.S. HOLOCAUST MEMORIAL MUSEUM|HD00-U.S. HOLOCAUST MEMORIAL MUSEUM|AA|11|45-49|Unspecified|04|WS|10|15 - 19 years|4742-UTILITY SYSTEMS REPAIRING-OPERATING|B|69538.84|10|F|1",
+    "parquet": {
+     "effective_date": "20140921",
+     "agency": "HD-U.S. HOLOCAUST MEMORIAL MUSEUM",
+     "subagency": "HD00-U.S. HOLOCAUST MEMORIAL MUSEUM",
+     "acc_sep": "AA",
+     "state": "11",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WS",
+     "grade": "10",
+     "los_level": "15 - 19 years",
+     "occupation": "4742-UTILITY SYSTEMS REPAIRING-OPERATING",
+     "patco": "B",
+     "adj_basic_pay": "69538.84",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20140908|CM-DEPARTMENT OF COMMERCE|CM55-INTERNATIONAL TRADE ADMINISTRATION|AC|11|40-44|15 - 19 years|17|GS|14|Less than 1 year|1101-GENERAL BUSINESS AND INDUSTRY|A|123970.00|10|F|1",
+    "parquet": {
+     "effective_date": "20140908",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM55-INTERNATIONAL TRADE ADMINISTRATION",
+     "acc_sep": "AC",
+     "state": "11",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "Less than 1 year",
+     "occupation": "1101-GENERAL BUSINESS AND INDUSTRY",
+     "patco": "A",
+     "adj_basic_pay": "123970.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20140921|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|17|45-49|0 - 4 years|17|GS|11|Less than 1 year|0601-GENERAL HEALTH SCIENCE|P|63538.00|38|F|1",
+    "parquet": {
+     "effective_date": "20140921",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "17",
+     "age_range": "45-49",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "Less than 1 year",
+     "occupation": "0601-GENERAL HEALTH SCIENCE",
+     "patco": "P",
+     "adj_basic_pay": "63538.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q1_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2015Q1.txt",
+  "rows_on_hub": 30962,
+  "rows_compared": 30962,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20141020|HS-DEPARTMENT OF HOMELAND SECURITY|HSBD-CUSTOMS AND BORDER PROTECTION|AD|11|30-34|5 - 9 years|13|GS|13|Less than 1 year|0905-GENERAL ATTORNEY|P|89924.00|30|F|1",
+    "parquet": {
+     "effective_date": "20141020",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBD-CUSTOMS AND BORDER PROTECTION",
+     "acc_sep": "AD",
+     "state": "11",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "Less than 1 year",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "89924.00",
+     "toa": "30",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20141102|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|##|45-49|25 - 29 years|10|GS|05|3 - 4 years|0679-MEDICAL SUPPORT ASSISTANCE|C|32683.00|38|F|1",
+    "parquet": {
+     "effective_date": "20141102",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "25 - 29 years",
+     "education_level": "10",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "3 - 4 years",
+     "occupation": "0679-MEDICAL SUPPORT ASSISTANCE",
+     "patco": "C",
+     "adj_basic_pay": "32683.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 27769,
+    "source_line": "||20141102|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|47|25-29|0 - 4 years|21|GS|12|Less than 1 year|0660-PHARMACIST|P|113631.00|48|I|2",
+    "parquet": {
+     "effective_date": "20141102",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "47",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "21",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "Less than 1 year",
+     "occupation": "0660-PHARMACIST",
+     "patco": "P",
+     "adj_basic_pay": "113631.00",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q2_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2015Q2.txt",
+  "rows_on_hub": 32975,
+  "rows_compared": 32975,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20150102|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|##|45-49|Unspecified|04|GS|06|Less than 1 year|0083-POLICE|O|35256.00|30|F|1",
+    "parquet": {
+     "effective_date": "20150102",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "06",
+     "los_level": "Less than 1 year",
+     "occupation": "0083-POLICE",
+     "patco": "O",
+     "adj_basic_pay": "35256.00",
+     "toa": "30",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20150125|TD-DEPARTMENT OF TRANSPORTATION|TD03-FEDERAL AVIATION ADMINISTRATION|AD|34|35-39|10 - 14 years|17|FG|13|Less than 1 year|2210-INFORMATION TECHNOLOGY MANAGEMENT|A|106855.00|38|F|1",
+    "parquet": {
+     "effective_date": "20150125",
+     "agency": "TD-DEPARTMENT OF TRANSPORTATION",
+     "subagency": "TD03-FEDERAL AVIATION ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "34",
+     "age_range": "35-39",
+     "ysd_range": "10 - 14 years",
+     "education_level": "17",
+     "pay_plan": "FG",
+     "grade": "13",
+     "los_level": "Less than 1 year",
+     "occupation": "2210-INFORMATION TECHNOLOGY MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "106855.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20150308|CM-DEPARTMENT OF COMMERCE|CM63-BUREAU OF THE CENSUS|AD|28|45-49|Unspecified|04|GG|04|5 - 9 years|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|28553.00|40|I|2",
+    "parquet": {
+     "effective_date": "20150308",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM63-BUREAU OF THE CENSUS",
+     "acc_sep": "AD",
+     "state": "28",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GG",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "28553.00",
+     "toa": "40",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q3_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2015Q3.txt",
+  "rows_on_hub": 59340,
+  "rows_compared": 59340,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20150405|AG-DEPARTMENT OF AGRICULTURE|AG03-AGRICULTURAL RESEARCH SERVICE|AD|42|20-24|Unspecified|09|GS|03|Less than 1 year|0802-ENGINEERING TECHNICAL|T|27134.00|40|F|2",
+    "parquet": {
+     "effective_date": "20150405",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG03-AGRICULTURAL RESEARCH SERVICE",
+     "acc_sep": "AD",
+     "state": "42",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "Less than 1 year",
+     "occupation": "0802-ENGINEERING TECHNICAL",
+     "patco": "T",
+     "adj_basic_pay": "27134.00",
+     "toa": "40",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20150517|AG-DEPARTMENT OF AGRICULTURE|AG11-FOREST SERVICE|AC|30|30-34|Unspecified|04|GS|04|5 - 9 years|0462-FORESTRY TECHNICIAN|T|28553.00|20|F|2",
+    "parquet": {
+     "effective_date": "20150517",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG11-FOREST SERVICE",
+     "acc_sep": "AC",
+     "state": "30",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "0462-FORESTRY TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "28553.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 55538,
+    "source_line": "||20150601|HS-DEPARTMENT OF HOMELAND SECURITY|HSBD-CUSTOMS AND BORDER PROTECTION|AC|##|30-34|Unspecified|04|GL|05|Less than 1 year|1896-BORDER PATROL ENFORCEMENT SERIES|O|39400.00|15|F|1",
+    "parquet": {
+     "effective_date": "20150601",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBD-CUSTOMS AND BORDER PROTECTION",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GL",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "1896-BORDER PATROL ENFORCEMENT SERIES",
+     "patco": "O",
+     "adj_basic_pay": "39400.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q4_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2015Q4.txt",
+  "rows_on_hub": 37317,
+  "rows_compared": 37317,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20150701|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|17|25-29|0 - 4 years|15|AD|01|Less than 1 year|0680-DENTAL OFFICER|P|52563.00|48|P|2",
+    "parquet": {
+     "effective_date": "20150701",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "17",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "15",
+     "pay_plan": "AD",
+     "grade": "01",
+     "los_level": "Less than 1 year",
+     "occupation": "0680-DENTAL OFFICER",
+     "patco": "P",
+     "adj_basic_pay": "52563.00",
+     "toa": "48",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20150701|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|36|30-34|0 - 4 years|15|AD|01|Less than 1 year|0602-MEDICAL OFFICER|P|59237.00|48|P|2",
+    "parquet": {
+     "effective_date": "20150701",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "36",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "15",
+     "pay_plan": "AD",
+     "grade": "01",
+     "los_level": "Less than 1 year",
+     "occupation": "0602-MEDICAL OFFICER",
+     "patco": "P",
+     "adj_basic_pay": "59237.00",
+     "toa": "48",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20150920|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|36|45-49|15 - 19 years|10|GS|05|Less than 1 year|0679-MEDICAL SUPPORT ASSISTANCE|C|32733.00|38|F|1",
+    "parquet": {
+     "effective_date": "20150920",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "36",
+     "age_range": "45-49",
+     "ysd_range": "15 - 19 years",
+     "education_level": "10",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0679-MEDICAL SUPPORT ASSISTANCE",
+     "patco": "C",
+     "adj_basic_pay": "32733.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q1_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2016Q1.txt",
+  "rows_on_hub": 33667,
+  "rows_compared": 33667,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20151101|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|51|25-29|0 - 4 years|06|GS|05|Less than 1 year|0621-NURSING ASSISTANT|T|33677.00|48|F|2",
+    "parquet": {
+     "effective_date": "20151101",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "51",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "06",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0621-NURSING ASSISTANT",
+     "patco": "T",
+     "adj_basic_pay": "33677.00",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20151122|IN-DEPARTMENT OF THE INTERIOR|IN10-NATIONAL PARK SERVICE|AC|08|55-59|15 - 19 years|13|GS|05|20 - 24 years|0025-PARK RANGER|A|31944.00|20|F|2",
+    "parquet": {
+     "effective_date": "20151122",
+     "agency": "IN-DEPARTMENT OF THE INTERIOR",
+     "subagency": "IN10-NATIONAL PARK SERVICE",
+     "acc_sep": "AC",
+     "state": "08",
+     "age_range": "55-59",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "20 - 24 years",
+     "occupation": "0025-PARK RANGER",
+     "patco": "A",
+     "adj_basic_pay": "31944.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20151018|HS-DEPARTMENT OF HOMELAND SECURITY|HSAC-U.S. COAST GUARD|AC|##|40-44|20 - 24 years|13|GS|12|Less than 1 year|0132-INTELLIGENCE|A|99722.00|15|F|1",
+    "parquet": {
+     "effective_date": "20151018",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSAC-U.S. COAST GUARD",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "20 - 24 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "Less than 1 year",
+     "occupation": "0132-INTELLIGENCE",
+     "patco": "A",
+     "adj_basic_pay": "99722.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q2_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2016Q2.txt",
+  "rows_on_hub": 33805,
+  "rows_compared": 33805,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20160110|TD-DEPARTMENT OF TRANSPORTATION|TD09-FEDERAL TRANSIT ADMINISTRATION|AC|11|35-39|10 - 14 years|17|GS|12|Less than 1 year|2101-TRANSPORTATION SPECIALIST|A|100736.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160110",
+     "agency": "TD-DEPARTMENT OF TRANSPORTATION",
+     "subagency": "TD09-FEDERAL TRANSIT ADMINISTRATION",
+     "acc_sep": "AC",
+     "state": "11",
+     "age_range": "35-39",
+     "ysd_range": "10 - 14 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "Less than 1 year",
+     "occupation": "2101-TRANSPORTATION SPECIALIST",
+     "patco": "A",
+     "adj_basic_pay": "100736.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20160307|BO-OFFICE OF MANAGEMENT AND BUDGET|BO00-OFFICE OF MANAGEMENT AND BUDGET|AD|11|25-29|Unspecified|08|EF|00|Less than 1 year|0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM|A|133442.78|48|I|2",
+    "parquet": {
+     "effective_date": "20160307",
+     "agency": "BO-OFFICE OF MANAGEMENT AND BUDGET",
+     "subagency": "BO00-OFFICE OF MANAGEMENT AND BUDGET",
+     "acc_sep": "AD",
+     "state": "11",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "08",
+     "pay_plan": "EF",
+     "grade": "00",
+     "los_level": "Less than 1 year",
+     "occupation": "0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+     "patco": "A",
+     "adj_basic_pay": "133442.78",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20160307|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|AC|##|50-54|Unspecified|04|GS|05|Less than 1 year|0962-CONTACT REPRESENTATIVE|T|32318.00|15|G|2",
+    "parquet": {
+     "effective_date": "20160307",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "acc_sep": "AC",
+     "state": "##",
+     "age_range": "50-54",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0962-CONTACT REPRESENTATIVE",
+     "patco": "T",
+     "adj_basic_pay": "32318.00",
+     "toa": "15",
+     "work_schedule": "G",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q3_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2016Q3.txt",
+  "rows_on_hub": 60951,
+  "rows_compared": 60951,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20160612|SM-SMITHSONIAN INSTITUTION|SM01-NATIONAL GALLERY OF ART|AA|11|55-59|Unspecified|04|GS|05|1 - 2 years|0085-SECURITY GUARD|O|37616.00|15|F|1",
+    "parquet": {
+     "effective_date": "20160612",
+     "agency": "SM-SMITHSONIAN INSTITUTION",
+     "subagency": "SM01-NATIONAL GALLERY OF ART",
+     "acc_sep": "AA",
+     "state": "11",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "1 - 2 years",
+     "occupation": "0085-SECURITY GUARD",
+     "patco": "O",
+     "adj_basic_pay": "37616.00",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20160529|AG-DEPARTMENT OF AGRICULTURE|AG11-FOREST SERVICE|AC|30|25-29|0 - 4 years|13|GS|03|Less than 1 year|0462-FORESTRY TECHNICIAN|T|25731.00|20|I|2",
+    "parquet": {
+     "effective_date": "20160529",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG11-FOREST SERVICE",
+     "acc_sep": "AC",
+     "state": "30",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "Less than 1 year",
+     "occupation": "0462-FORESTRY TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "25731.00",
+     "toa": "20",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 55538,
+    "source_line": "||20160515|AG-DEPARTMENT OF AGRICULTURE|AG11-FOREST SERVICE|AC|06|25-29|Unspecified|08|GS|04|Less than 1 year|0462-FORESTRY TECHNICIAN|T|32839.00|20|F|2",
+    "parquet": {
+     "effective_date": "20160515",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG11-FOREST SERVICE",
+     "acc_sep": "AC",
+     "state": "06",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "08",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "Less than 1 year",
+     "occupation": "0462-FORESTRY TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "32839.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q4_accessions",
+  "source": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/accessions/Accessions%20Non_DoD%20FY2016Q4.txt",
+  "rows_on_hub": 25619,
+  "rows_compared": 25619,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160710|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|42|30-34|0 - 4 years|13|VN|02|Less than 1 year|0610-NURSE|P|95246.00|38|F|1",
+    "parquet": {
+     "effective_date": "20160710",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "42",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "VN",
+     "grade": "02",
+     "los_level": "Less than 1 year",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "95246.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160724|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|AD|29|20-24|0 - 4 years|13|AD|00|Less than 1 year|0185-SOCIAL WORK|P|24043.00|48|I|2",
+    "parquet": {
+     "effective_date": "20160724",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "AD",
+     "state": "29",
+     "age_range": "20-24",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "AD",
+     "grade": "00",
+     "los_level": "Less than 1 year",
+     "occupation": "0185-SOCIAL WORK",
+     "patco": "P",
+     "adj_basic_pay": "24043.00",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 25028,
+    "source_line": "||20160822|NN-NATIONAL AERONAUTICS AND SPACE ADMINISTRATION|NN72-LYNDON B. JOHNSON SPACE CENTER|AD|48|25-29|Unspecified|14|GS|06|Less than 1 year|0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE|O|40675.00|35|F|1",
+    "parquet": {
+     "effective_date": "20160822",
+     "agency": "NN-NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+     "subagency": "NN72-LYNDON B. JOHNSON SPACE CENTER",
+     "acc_sep": "AD",
+     "state": "48",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "14",
+     "pay_plan": "GS",
+     "grade": "06",
+     "los_level": "Less than 1 year",
+     "occupation": "0899-ENGINEERING AND ARCHITECTURE STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "40675.00",
+     "toa": "35",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2014Q4_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2014Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2014Q4.txt",
+  "rows_on_hub": 40069,
+  "rows_compared": 40069,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20140925|SZ-SOCIAL SECURITY ADMINISTRATION|SZ00-SOCIAL SECURITY ADMINISTRATION|SC|51|65 or more|40 - 44 years|15|GS|15|35 or more|0905-GENERAL ATTORNEY|P|157100.00|40|I|2",
+    "parquet": {
+     "effective_date": "20140925",
+     "agency": "SZ-SOCIAL SECURITY ADMINISTRATION",
+     "subagency": "SZ00-SOCIAL SECURITY ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "51",
+     "age_range": "65 or more",
+     "ysd_range": "40 - 44 years",
+     "education_level": "15",
+     "pay_plan": "GS",
+     "grade": "15",
+     "los_level": "35 or more",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "157100.00",
+     "toa": "40",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20140808|NQ-NATIONAL ARCHIVES AND RECORDS ADMINISTRATION|NQ00-NATIONAL ARCHIVES AND RECORDS ADMINISTRATION|SC|24|30-34|Unspecified|14|GS|05|1 - 2 years|1499-LIBRARY AND ARCHIVES STUDENT TRAINEE|O|34415.00|45|P|2",
+    "parquet": {
+     "effective_date": "20140808",
+     "agency": "NQ-NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+     "subagency": "NQ00-NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "24",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "14",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "1 - 2 years",
+     "occupation": "1499-LIBRARY AND ARCHIVES STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "34415.00",
+     "toa": "45",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20140726|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|SC|##|30-34|Unspecified|07|GS|06|3 - 4 years|0083-POLICE|O|44260.00|10|F|1",
+    "parquet": {
+     "effective_date": "20140726",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "06",
+     "los_level": "3 - 4 years",
+     "occupation": "0083-POLICE",
+     "patco": "O",
+     "adj_basic_pay": "44260.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q1_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2015Q1.txt",
+  "rows_on_hub": 38640,
+  "rows_compared": 38640,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20141128|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|SC|##|20-24|Unspecified|08|SV|D|Less than 1 year|1802-COMPLIANCE INSPECTION AND SUPPORT|C|30894.00|38|P|2",
+    "parquet": {
+     "effective_date": "20141128",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "08",
+     "pay_plan": "SV",
+     "grade": "D",
+     "los_level": "Less than 1 year",
+     "occupation": "1802-COMPLIANCE INSPECTION AND SUPPORT",
+     "patco": "C",
+     "adj_basic_pay": "30894.00",
+     "toa": "38",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20141124|AG-DEPARTMENT OF AGRICULTURE|AG11-FOREST SERVICE|SJ|06|25-29|Unspecified|04|GS|04|3 - 4 years|0462-FORESTRY TECHNICIAN|T|32188.00|20|F|2",
+    "parquet": {
+     "effective_date": "20141124",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG11-FOREST SERVICE",
+     "acc_sep": "SJ",
+     "state": "06",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "3 - 4 years",
+     "occupation": "0462-FORESTRY TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "32188.00",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20141227|IN-DEPARTMENT OF THE INTERIOR|IN10-NATIONAL PARK SERVICE|SD|36|65 or more|Unspecified|09|GS|11|10 - 14 years|0341-ADMINISTRATIVE OFFICER|A|84990.00|10|F|1",
+    "parquet": {
+     "effective_date": "20141227",
+     "agency": "IN-DEPARTMENT OF THE INTERIOR",
+     "subagency": "IN10-NATIONAL PARK SERVICE",
+     "acc_sep": "SD",
+     "state": "36",
+     "age_range": "65 or more",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "10 - 14 years",
+     "occupation": "0341-ADMINISTRATIVE OFFICER",
+     "patco": "A",
+     "adj_basic_pay": "84990.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q2_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2015Q2.txt",
+  "rows_on_hub": 30261,
+  "rows_compared": 30261,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20150110|VA-DEPARTMENT OF VETERANS AFFAIRS|VALA-VETERANS BENEFITS ADMINISTRATION|SA|42|35-39|5 - 9 years|17|GS|11|3 - 4 years|0996-VETERANS CLAIMS EXAMINING|A|65981.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150110",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VALA-VETERANS BENEFITS ADMINISTRATION",
+     "acc_sep": "SA",
+     "state": "42",
+     "age_range": "35-39",
+     "ysd_range": "5 - 9 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "3 - 4 years",
+     "occupation": "0996-VETERANS CLAIMS EXAMINING",
+     "patco": "A",
+     "adj_basic_pay": "65981.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20150228|GS-GENERAL SERVICES ADMINISTRATION|GS03-PUBLIC BUILDINGS SERVICE|SD|13|55-59|Unspecified|09|GS|09|20 - 24 years|1101-GENERAL BUSINESS AND INDUSTRY|T|57320.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150228",
+     "agency": "GS-GENERAL SERVICES ADMINISTRATION",
+     "subagency": "GS03-PUBLIC BUILDINGS SERVICE",
+     "acc_sep": "SD",
+     "state": "13",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "20 - 24 years",
+     "occupation": "1101-GENERAL BUSINESS AND INDUSTRY",
+     "patco": "T",
+     "adj_basic_pay": "57320.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 27769,
+    "source_line": "||20150130|EP-ENVIRONMENTAL PROTECTION AGENCY|EP00-ENVIRONMENTAL PROTECTION AGENCY|SD|51|65 or more|35 - 39 years|21|GS|14|35 or more|1320-CHEMISTRY|P|139523.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150130",
+     "agency": "EP-ENVIRONMENTAL PROTECTION AGENCY",
+     "subagency": "EP00-ENVIRONMENTAL PROTECTION AGENCY",
+     "acc_sep": "SD",
+     "state": "51",
+     "age_range": "65 or more",
+     "ysd_range": "35 - 39 years",
+     "education_level": "21",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "35 or more",
+     "occupation": "1320-CHEMISTRY",
+     "patco": "P",
+     "adj_basic_pay": "139523.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q3_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2015Q3.txt",
+  "rows_on_hub": 33563,
+  "rows_compared": 33563,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20150403|VA-DEPARTMENT OF VETERANS AFFAIRS|VAAE-GENERAL COUNSEL|SD|11|55-59|30 - 34 years|13|GS|14|30 - 34 years|0560-BUDGET ANALYSIS|A|128790.00|10|F|1",
+    "parquet": {
+     "effective_date": "20150403",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VAAE-GENERAL COUNSEL",
+     "acc_sep": "SD",
+     "state": "11",
+     "age_range": "55-59",
+     "ysd_range": "30 - 34 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "30 - 34 years",
+     "occupation": "0560-BUDGET ANALYSIS",
+     "patco": "A",
+     "adj_basic_pay": "128790.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20150626|TD-DEPARTMENT OF TRANSPORTATION|TD03-FEDERAL AVIATION ADMINISTRATION|SJ|11|25-29|Unspecified|04|FG|01|Less than 1 year|2152-AIR TRAFFIC CONTROL|A|22560.00|48|F|2",
+    "parquet": {
+     "effective_date": "20150626",
+     "agency": "TD-DEPARTMENT OF TRANSPORTATION",
+     "subagency": "TD03-FEDERAL AVIATION ADMINISTRATION",
+     "acc_sep": "SJ",
+     "state": "11",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "FG",
+     "grade": "01",
+     "los_level": "Less than 1 year",
+     "occupation": "2152-AIR TRAFFIC CONTROL",
+     "patco": "A",
+     "adj_basic_pay": "22560.00",
+     "toa": "48",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20150419|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|SC|55|60-64|25 - 29 years|10|WG|02|1 - 2 years|3566-CUSTODIAL WORKING|B|32285.89|38|F|1",
+    "parquet": {
+     "effective_date": "20150419",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "55",
+     "age_range": "60-64",
+     "ysd_range": "25 - 29 years",
+     "education_level": "10",
+     "pay_plan": "WG",
+     "grade": "02",
+     "los_level": "1 - 2 years",
+     "occupation": "3566-CUSTODIAL WORKING",
+     "patco": "B",
+     "adj_basic_pay": "32285.89",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q4_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2015Q4.txt",
+  "rows_on_hub": 40477,
+  "rows_compared": 40477,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20150919|CM-DEPARTMENT OF COMMERCE|CM63-BUREAU OF THE CENSUS|SJ|12|65 or more|20 - 24 years|21|GG|04|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|30211.00|40|I|2",
+    "parquet": {
+     "effective_date": "20150919",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM63-BUREAU OF THE CENSUS",
+     "acc_sep": "SJ",
+     "state": "12",
+     "age_range": "65 or more",
+     "ysd_range": "20 - 24 years",
+     "education_level": "21",
+     "pay_plan": "GG",
+     "grade": "04",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "30211.00",
+     "toa": "40",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20150828|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|SC|##|45-49|15 - 19 years|14|SV|G|3 - 4 years|1802-COMPLIANCE INSPECTION AND SUPPORT|T|50846.00|38|F|1",
+    "parquet": {
+     "effective_date": "20150828",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "45-49",
+     "ysd_range": "15 - 19 years",
+     "education_level": "14",
+     "pay_plan": "SV",
+     "grade": "G",
+     "los_level": "3 - 4 years",
+     "occupation": "1802-COMPLIANCE INSPECTION AND SUPPORT",
+     "patco": "T",
+     "adj_basic_pay": "50846.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20150905|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|SC|48|50-54|10 - 14 years|17|VN|03|5 - 9 years|0610-NURSE|P|130894.00|38|F|1",
+    "parquet": {
+     "effective_date": "20150905",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "48",
+     "age_range": "50-54",
+     "ysd_range": "10 - 14 years",
+     "education_level": "17",
+     "pay_plan": "VN",
+     "grade": "03",
+     "los_level": "5 - 9 years",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "130894.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q1_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2016Q1.txt",
+  "rows_on_hub": 40634,
+  "rows_compared": 40634,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20151027|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|SF|54|60-64|Unspecified|07|GS|08|1 - 2 years|0649-MEDICAL INSTRUMENT TECHNICIAN|T|55634.00|38|F|1",
+    "parquet": {
+     "effective_date": "20151027",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "SF",
+     "state": "54",
+     "age_range": "60-64",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "08",
+     "los_level": "1 - 2 years",
+     "occupation": "0649-MEDICAL INSTRUMENT TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "55634.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 37304,
+    "source_line": "||20151106|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|SC|##|30-34|Unspecified|04|SV|E|10 - 14 years|1802-COMPLIANCE INSPECTION AND SUPPORT|T|40490.00|38|F|1",
+    "parquet": {
+     "effective_date": "20151106",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "SV",
+     "grade": "E",
+     "los_level": "10 - 14 years",
+     "occupation": "1802-COMPLIANCE INSPECTION AND SUPPORT",
+     "patco": "T",
+     "adj_basic_pay": "40490.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20151203|NN-NATIONAL AERONAUTICS AND SPACE ADMINISTRATION|NN51-GODDARD SPACE FLIGHT CENTER|SC|24|35-39|5 - 9 years|22|GS|13|5 - 9 years|0861-AEROSPACE ENGINEERING|P|99905.00|10|F|1",
+    "parquet": {
+     "effective_date": "20151203",
+     "agency": "NN-NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+     "subagency": "NN51-GODDARD SPACE FLIGHT CENTER",
+     "acc_sep": "SC",
+     "state": "24",
+     "age_range": "35-39",
+     "ysd_range": "5 - 9 years",
+     "education_level": "22",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "5 - 9 years",
+     "occupation": "0861-AEROSPACE ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "99905.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q2_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2016Q2.txt",
+  "rows_on_hub": 28745,
+  "rows_compared": 28745,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160331|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|SD|51|55-59|30 - 34 years|13| | |30 - 34 years|-No Data Reported| |0.00|10| |2",
+    "parquet": {
+     "effective_date": "20160331",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "acc_sep": "SD",
+     "state": "51",
+     "age_range": "55-59",
+     "ysd_range": "30 - 34 years",
+     "education_level": "13",
+     "pay_plan": " ",
+     "grade": " ",
+     "los_level": "30 - 34 years",
+     "occupation": "-No Data Reported",
+     "patco": " ",
+     "adj_basic_pay": "0.00",
+     "toa": "10",
+     "work_schedule": " ",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160323|IN-DEPARTMENT OF THE INTERIOR|IN15-U.S. FISH AND WILDLIFE SERVICE|SK|27|50-54|Unspecified|09|GS|14|10 - 14 years|1102-CONTRACTING|P|109379.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160323",
+     "agency": "IN-DEPARTMENT OF THE INTERIOR",
+     "subagency": "IN15-U.S. FISH AND WILDLIFE SERVICE",
+     "acc_sep": "SK",
+     "state": "27",
+     "age_range": "50-54",
+     "ysd_range": "Unspecified",
+     "education_level": "09",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "10 - 14 years",
+     "occupation": "1102-CONTRACTING",
+     "patco": "P",
+     "adj_basic_pay": "109379.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 27769,
+    "source_line": "||20160207|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|SJ|06|20-24|Unspecified|12|AD|00|Less than 1 year|0699-MEDICAL AND HEALTH STUDENT TRAINEE|O|69836.00|48|I|2",
+    "parquet": {
+     "effective_date": "20160207",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "acc_sep": "SJ",
+     "state": "06",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "12",
+     "pay_plan": "AD",
+     "grade": "00",
+     "los_level": "Less than 1 year",
+     "occupation": "0699-MEDICAL AND HEALTH STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "69836.00",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q3_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q3.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2016Q3.txt",
+  "rows_on_hub": 32921,
+  "rows_compared": 32921,
+  "samples": [
+   {
+    "row_num": 8806,
+    "source_line": "||20160503|DJ-DEPARTMENT OF JUSTICE|DJ02-FEDERAL BUREAU OF INVESTIGATION|SC|##|20-24|Unspecified| |GS|03|1 - 2 years|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|25731.00|48|I|2",
+    "parquet": {
+     "effective_date": "20160503",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ02-FEDERAL BUREAU OF INVESTIGATION",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": " ",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "1 - 2 years",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "25731.00",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 4136,
+    "source_line": "||20160421|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|SC|13|30-34|Unspecified|04|GS|12|5 - 9 years|2210-INFORMATION TECHNOLOGY MANAGEMENT|A|76736.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160421",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "acc_sep": "SC",
+     "state": "13",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "2210-INFORMATION TECHNOLOGY MANAGEMENT",
+     "patco": "A",
+     "adj_basic_pay": "76736.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 16717,
+    "source_line": "||20160531|HE-DEPARTMENT OF HEALTH AND HUMAN SERVICES|HE10-OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES|SD|06|60-64|30 - 34 years|15|AL|03|30 - 34 years|0935-ADMINISTRATIVE LAW JUDGE|P|170400.00|10|F|1",
+    "parquet": {
+     "effective_date": "20160531",
+     "agency": "HE-DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     "subagency": "HE10-OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+     "acc_sep": "SD",
+     "state": "06",
+     "age_range": "60-64",
+     "ysd_range": "30 - 34 years",
+     "education_level": "15",
+     "pay_plan": "AL",
+     "grade": "03",
+     "los_level": "30 - 34 years",
+     "occupation": "0935-ADMINISTRATIVE LAW JUDGE",
+     "patco": "P",
+     "adj_basic_pay": "170400.00",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q4_separations",
+  "source": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q4.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/separations/Separations%20Non_DoD%20FY2016Q4.txt",
+  "rows_on_hub": 21715,
+  "rows_compared": 21715,
+  "samples": [
+   {
+    "row_num": 4403,
+    "source_line": "||20160709|HS-DEPARTMENT OF HOMELAND SECURITY|HSCA-NATIONAL PROTECTION AND PROGRAMS DIRECTORATE|SC|51|45-49|15 - 19 years|13|ES|00|10 - 14 years|0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM|A|166245.00|50|F|1",
+    "parquet": {
+     "effective_date": "20160709",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSCA-NATIONAL PROTECTION AND PROGRAMS DIRECTORATE",
+     "acc_sep": "SC",
+     "state": "51",
+     "age_range": "45-49",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13",
+     "pay_plan": "ES",
+     "grade": "00",
+     "los_level": "10 - 14 years",
+     "occupation": "0301-MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+     "patco": "A",
+     "adj_basic_pay": "166245.00",
+     "toa": "50",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 18652,
+    "source_line": "||20160826|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|SC|41|55-59|Unspecified|04|GS|05|Less than 1 year|0962-CONTACT REPRESENTATIVE|T|34109.00|15|G|2",
+    "parquet": {
+     "effective_date": "20160826",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "acc_sep": "SC",
+     "state": "41",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0962-CONTACT REPRESENTATIVE",
+     "patco": "T",
+     "adj_basic_pay": "34109.00",
+     "toa": "15",
+     "work_schedule": "G",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 2068,
+    "source_line": "||20160705|DJ-DEPARTMENT OF JUSTICE|DJ09-EXECUTIVE OFFICE FOR U.S. ATTORNEYS AND THE OFFICES OF THE U.S. ATTORNEYS|SC|##|40-44|20 - 24 years|15|AD|33|10 - 14 years|0905-GENERAL ATTORNEY|P|160000.00|38|F|1",
+    "parquet": {
+     "effective_date": "20160705",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ09-EXECUTIVE OFFICE FOR U.S. ATTORNEYS AND THE OFFICES OF THE U.S. ATTORNEYS",
+     "acc_sep": "SC",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "20 - 24 years",
+     "education_level": "15",
+     "pay_plan": "AD",
+     "grade": "33",
+     "los_level": "10 - 14 years",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "160000.00",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2014-09",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201409.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201409.txt",
+  "rows_on_hub": 1325109,
+  "rows_compared": 9213,
+  "samples": [
+   {
+    "row_num": 1318098,
+    "source_line": "||201409|DJ-DEPARTMENT OF JUSTICE|DJ03-BUREAU OF PRISONS/FEDERAL PRISON SYSTEM|##|25-29|Unspecified|04|GL|05|Less than 1 year|0007-CORRECTIONAL OFFICER|O|39012.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ03-BUREAU OF PRISONS/FEDERAL PRISON SYSTEM",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GL",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0007-CORRECTIONAL OFFICER",
+     "patco": "O",
+     "adj_basic_pay": "39012.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201409|SM-SMITHSONIAN INSTITUTION|SM03-SMITHSONIAN INSTITUTION (EXCEPT UNITS ADMINISTERED UNDER SEPARATE BOARDS OF TRUSTEES)|36|35-39|5 - 9 years|13|GS|09|5 - 9 years|1001-GENERAL ARTS AND INFORMATION|T|54035.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "SM-SMITHSONIAN INSTITUTION",
+     "subagency": "SM03-SMITHSONIAN INSTITUTION (EXCEPT UNITS ADMINISTERED UNDER SEPARATE BOARDS OF TRUSTEES)",
+     "state": "36",
+     "age_range": "35-39",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "09",
+     "los_level": "5 - 9 years",
+     "occupation": "1001-GENERAL ARTS AND INFORMATION",
+     "patco": "T",
+     "adj_basic_pay": "54035.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1320076,
+    "source_line": "||201409|DJ-DEPARTMENT OF JUSTICE|DJ02-FEDERAL BUREAU OF INVESTIGATION|##|20-24|Unspecified|04|GS|05|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|31628.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201409",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ02-FEDERAL BUREAU OF INVESTIGATION",
+     "state": "##",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "05",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "31628.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2014-12",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201412.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201412.txt",
+  "rows_on_hub": 1316482,
+  "rows_compared": 9193,
+  "samples": [
+   {
+    "row_num": 1309491,
+    "source_line": "||201412|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|48|25-29|0 - 4 years|13|GS|10|1 - 2 years|0638-RECREATION/CREATIVE ARTS THERAPIST|P|55785.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "48",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "10",
+     "los_level": "1 - 2 years",
+     "occupation": "0638-RECREATION/CREATIVE ARTS THERAPIST",
+     "patco": "P",
+     "adj_basic_pay": "55785.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201412|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|25|25-29|5 - 9 years|06|AD|01|5 - 9 years|0610-NURSE|P|62894.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "25",
+     "age_range": "25-29",
+     "ysd_range": "5 - 9 years",
+     "education_level": "06",
+     "pay_plan": "AD",
+     "grade": "01",
+     "los_level": "5 - 9 years",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "62894.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1311469,
+    "source_line": "||201412|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|48|40-44|15 - 19 years|06|VN|01|Less than 1 year|0610-NURSE|P|72799.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201412",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "48",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "06",
+     "pay_plan": "VN",
+     "grade": "01",
+     "los_level": "Less than 1 year",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "72799.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-03",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201503.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201503.txt",
+  "rows_on_hub": 1321195,
+  "rows_compared": 9198,
+  "samples": [
+   {
+    "row_num": 1314199,
+    "source_line": "||201503|CM-DEPARTMENT OF COMMERCE|CM63-BUREAU OF THE CENSUS|24|25-29|5 - 9 years|13|GS|13|3 - 4 years|0560-BUDGET ANALYSIS|A|90823.00|4|10|F|1",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM63-BUREAU OF THE CENSUS",
+     "state": "24",
+     "age_range": "25-29",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "13",
+     "los_level": "3 - 4 years",
+     "occupation": "0560-BUDGET ANALYSIS",
+     "patco": "A",
+     "adj_basic_pay": "90823.00",
+     "supervisory_status": "4",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201503|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|25|25-29|5 - 9 years|06|AD|01|5 - 9 years|0610-NURSE|P|63523.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "25",
+     "age_range": "25-29",
+     "ysd_range": "5 - 9 years",
+     "education_level": "06",
+     "pay_plan": "AD",
+     "grade": "01",
+     "los_level": "5 - 9 years",
+     "occupation": "0610-NURSE",
+     "patco": "P",
+     "adj_basic_pay": "63523.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1316177,
+    "source_line": "||201503|DJ-DEPARTMENT OF JUSTICE|DJ02-FEDERAL BUREAU OF INVESTIGATION|##|40-44|Unspecified|*|GS|06|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|T|35609.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201503",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ02-FEDERAL BUREAU OF INVESTIGATION",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "Unspecified",
+     "education_level": "*",
+     "pay_plan": "GS",
+     "grade": "06",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "T",
+     "adj_basic_pay": "35609.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-06",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201506.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201506.txt",
+  "rows_on_hub": 1346744,
+  "rows_compared": 9274,
+  "samples": [
+   {
+    "row_num": 1339672,
+    "source_line": "||201506|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|48|20-24|Unspecified|04|GS|03|Less than 1 year|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|25434.00|8|20|F|2",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "state": "48",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "03",
+     "los_level": "Less than 1 year",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "25434.00",
+     "supervisory_status": "8",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201506|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|##|25-29|Unspecified|07|SV|H|5 - 9 years|1801-GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES|A|65173.00|2|38|F|1",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "SV",
+     "grade": "H",
+     "los_level": "5 - 9 years",
+     "occupation": "1801-GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+     "patco": "A",
+     "adj_basic_pay": "65173.00",
+     "supervisory_status": "2",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1341650,
+    "source_line": "||201506|IN-DEPARTMENT OF THE INTERIOR|IN10-NATIONAL PARK SERVICE|48|20-24|Unspecified|04|GS|04|3 - 4 years|1099-INFORMATION AND ARTS STUDENT TRAINEE|O|31409.00|8|32|P|2",
+    "parquet": {
+     "file_date": "201506",
+     "agency": "IN-DEPARTMENT OF THE INTERIOR",
+     "subagency": "IN10-NATIONAL PARK SERVICE",
+     "state": "48",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "3 - 4 years",
+     "occupation": "1099-INFORMATION AND ARTS STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "31409.00",
+     "supervisory_status": "8",
+     "toa": "32",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-09",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201509.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201509.txt",
+  "rows_on_hub": 1342656,
+  "rows_compared": 9274,
+  "samples": [
+   {
+    "row_num": 1335584,
+    "source_line": "||201509|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|##|40-44|15 - 19 years|13|SV|E|3 - 4 years|1802-COMPLIANCE INSPECTION AND SUPPORT|T|40598.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "state": "##",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13",
+     "pay_plan": "SV",
+     "grade": "E",
+     "los_level": "3 - 4 years",
+     "occupation": "1802-COMPLIANCE INSPECTION AND SUPPORT",
+     "patco": "T",
+     "adj_basic_pay": "40598.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201509|AG-DEPARTMENT OF AGRICULTURE|AG03-AGRICULTURAL RESEARCH SERVICE|06|35-39|10 - 14 years|13|GS|07|10 - 14 years|0404-BIOLOGICAL SCIENCE TECHNICIAN|T|53090.00|8|20|F|2",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG03-AGRICULTURAL RESEARCH SERVICE",
+     "state": "06",
+     "age_range": "35-39",
+     "ysd_range": "10 - 14 years",
+     "education_level": "13",
+     "pay_plan": "GS",
+     "grade": "07",
+     "los_level": "10 - 14 years",
+     "occupation": "0404-BIOLOGICAL SCIENCE TECHNICIAN",
+     "patco": "T",
+     "adj_basic_pay": "53090.00",
+     "supervisory_status": "8",
+     "toa": "20",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1337562,
+    "source_line": "||201509|NU-NUCLEAR REGULATORY COMMISSION|NU00-NUCLEAR REGULATORY COMMISSION|##|30-34|5 - 9 years|13|GG|13|5 - 9 years|0801-GENERAL ENGINEERING|P|108813.00|8|38|F|1",
+    "parquet": {
+     "file_date": "201509",
+     "agency": "NU-NUCLEAR REGULATORY COMMISSION",
+     "subagency": "NU00-NUCLEAR REGULATORY COMMISSION",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13",
+     "pay_plan": "GG",
+     "grade": "13",
+     "los_level": "5 - 9 years",
+     "occupation": "0801-GENERAL ENGINEERING",
+     "patco": "P",
+     "adj_basic_pay": "108813.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-12",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201512.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201512.txt",
+  "rows_on_hub": 1332602,
+  "rows_compared": 9231,
+  "samples": [
+   {
+    "row_num": 1325573,
+    "source_line": "||201512|TD-DEPARTMENT OF TRANSPORTATION|TD13-MARITIME ADMINISTRATION|48|25-29|Unspecified|04|WG|10|5 - 9 years|5782-SHIP OPERATING|B|54241.13|8|10|F|1",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "TD-DEPARTMENT OF TRANSPORTATION",
+     "subagency": "TD13-MARITIME ADMINISTRATION",
+     "state": "48",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "WG",
+     "grade": "10",
+     "los_level": "5 - 9 years",
+     "occupation": "5782-SHIP OPERATING",
+     "patco": "B",
+     "adj_basic_pay": "54241.13",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201512|HS-DEPARTMENT OF HOMELAND SECURITY|HSBB-IMMIGRATION AND CUSTOMS ENFORCEMENT|##|25-29|Unspecified|04|GS|14|3 - 4 years|0132-INTELLIGENCE|A|107325.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBB-IMMIGRATION AND CUSTOMS ENFORCEMENT",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "14",
+     "los_level": "3 - 4 years",
+     "occupation": "0132-INTELLIGENCE",
+     "patco": "A",
+     "adj_basic_pay": "107325.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1327551,
+    "source_line": "||201512|SB-SMALL BUSINESS ADMINISTRATION|SB00-SMALL BUSINESS ADMINISTRATION|48|30-34|0 - 4 years|15|GS|11|1 - 2 years|0905-GENERAL ATTORNEY|P|63965.00|8|40|F|2",
+    "parquet": {
+     "file_date": "201512",
+     "agency": "SB-SMALL BUSINESS ADMINISTRATION",
+     "subagency": "SB00-SMALL BUSINESS ADMINISTRATION",
+     "state": "48",
+     "age_range": "30-34",
+     "ysd_range": "0 - 4 years",
+     "education_level": "15",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "1 - 2 years",
+     "occupation": "0905-GENERAL ATTORNEY",
+     "patco": "P",
+     "adj_basic_pay": "63965.00",
+     "supervisory_status": "8",
+     "toa": "40",
+     "work_schedule": "F",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-03",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201603.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201603.txt",
+  "rows_on_hub": 1336481,
+  "rows_compared": 9235,
+  "samples": [
+   {
+    "row_num": 1329448,
+    "source_line": "||201603|AG-DEPARTMENT OF AGRICULTURE|AG34-ANIMAL AND PLANT HEALTH INSPECTION SERVICE|48|30-34|5 - 9 years|15|GS|11|3 - 4 years|0701-VETERINARY MEDICAL SCIENCE|P|75149.00|4|15|F|1",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG34-ANIMAL AND PLANT HEALTH INSPECTION SERVICE",
+     "state": "48",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "15",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "3 - 4 years",
+     "occupation": "0701-VETERINARY MEDICAL SCIENCE",
+     "patco": "P",
+     "adj_basic_pay": "75149.00",
+     "supervisory_status": "4",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201603|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|50|30-34|Unspecified|03|WG|03|3 - 4 years|7408-FOOD SERVICE WORKING|B|32870.25|8|10|F|1",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "50",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "03",
+     "pay_plan": "WG",
+     "grade": "03",
+     "los_level": "3 - 4 years",
+     "occupation": "7408-FOOD SERVICE WORKING",
+     "patco": "B",
+     "adj_basic_pay": "32870.25",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1331426,
+    "source_line": "||201603|AG-DEPARTMENT OF AGRICULTURE|AG02-AGRICULTURAL MARKETING SERVICE|48|20-24|Unspecified|04|GS|02|1 - 2 years|1981-AGRICULTURAL COMMODITY AID|T|23582.00|8|40|J|2",
+    "parquet": {
+     "file_date": "201603",
+     "agency": "AG-DEPARTMENT OF AGRICULTURE",
+     "subagency": "AG02-AGRICULTURAL MARKETING SERVICE",
+     "state": "48",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "02",
+     "los_level": "1 - 2 years",
+     "occupation": "1981-AGRICULTURAL COMMODITY AID",
+     "patco": "T",
+     "adj_basic_pay": "23582.00",
+     "supervisory_status": "8",
+     "toa": "40",
+     "work_schedule": "J",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-06",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201606.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201606.txt",
+  "rows_on_hub": 1361713,
+  "rows_compared": 9322,
+  "samples": [
+   {
+    "row_num": 1354593,
+    "source_line": "||201606|CM-DEPARTMENT OF COMMERCE|CM56-PATENT AND TRADEMARK OFFICE|51|45-49|10 - 14 years|17|GS|11|1 - 2 years|1224-PATENT EXAMINING|P|81619.00|8|15|F|1",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM56-PATENT AND TRADEMARK OFFICE",
+     "state": "51",
+     "age_range": "45-49",
+     "ysd_range": "10 - 14 years",
+     "education_level": "17",
+     "pay_plan": "GS",
+     "grade": "11",
+     "los_level": "1 - 2 years",
+     "occupation": "1224-PATENT EXAMINING",
+     "patco": "P",
+     "adj_basic_pay": "81619.00",
+     "supervisory_status": "8",
+     "toa": "15",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201606|CM-DEPARTMENT OF COMMERCE|CM63-U.S. CENSUS BUREAU|33|30-34|Unspecified|04|GS|04|1 - 2 years|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|31624.00|8|30|I|2",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "CM-DEPARTMENT OF COMMERCE",
+     "subagency": "CM63-U.S. CENSUS BUREAU",
+     "state": "33",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "1 - 2 years",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "31624.00",
+     "supervisory_status": "8",
+     "toa": "30",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1356571,
+    "source_line": "||201606|HS-DEPARTMENT OF HOMELAND SECURITY|HSBC-TRANSPORTATION SECURITY ADMINISTRATION|##|25-29|0 - 4 years|13|SV|D|Less than 1 year|1802-COMPLIANCE INSPECTION AND SUPPORT|C|31567.00|8|38|P|2",
+    "parquet": {
+     "file_date": "201606",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBC-TRANSPORTATION SECURITY ADMINISTRATION",
+     "state": "##",
+     "age_range": "25-29",
+     "ysd_range": "0 - 4 years",
+     "education_level": "13",
+     "pay_plan": "SV",
+     "grade": "D",
+     "los_level": "Less than 1 year",
+     "occupation": "1802-COMPLIANCE INSPECTION AND SUPPORT",
+     "patco": "C",
+     "adj_basic_pay": "31567.00",
+     "supervisory_status": "8",
+     "toa": "38",
+     "work_schedule": "P",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-09",
+  "source": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201609.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2014-09-to-2016-09/non-dod/status/Non_DoD_201609.txt",
+  "rows_on_hub": 1358403,
+  "rows_compared": 9303,
+  "samples": [
+   {
+    "row_num": 1351302,
+    "source_line": "||201609|VA-DEPARTMENT OF VETERANS AFFAIRS|VATA-VETERANS HEALTH ADMINISTRATION|48|20-24|Unspecified|11|AD|00|1 - 2 years|0699-MEDICAL AND HEALTH STUDENT TRAINEE|O|30181.00|8|48|I|2",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "48",
+     "age_range": "20-24",
+     "ysd_range": "Unspecified",
+     "education_level": "11",
+     "pay_plan": "AD",
+     "grade": "00",
+     "los_level": "1 - 2 years",
+     "occupation": "0699-MEDICAL AND HEALTH STUDENT TRAINEE",
+     "patco": "O",
+     "adj_basic_pay": "30181.00",
+     "supervisory_status": "8",
+     "toa": "48",
+     "work_schedule": "I",
+     "nsftp": "2"
+    }
+   },
+   {
+    "row_num": 1034,
+    "source_line": "||201609|HS-DEPARTMENT OF HOMELAND SECURITY|HSBD-CUSTOMS AND BORDER PROTECTION|##|30-34|Unspecified|04|GS|12|5 - 9 years|1896-BORDER PATROL ENFORCEMENT SERIES|O|83517.00|8|10|F|1",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "HS-DEPARTMENT OF HOMELAND SECURITY",
+     "subagency": "HSBD-CUSTOMS AND BORDER PROTECTION",
+     "state": "##",
+     "age_range": "30-34",
+     "ysd_range": "Unspecified",
+     "education_level": "04",
+     "pay_plan": "GS",
+     "grade": "12",
+     "los_level": "5 - 9 years",
+     "occupation": "1896-BORDER PATROL ENFORCEMENT SERIES",
+     "patco": "O",
+     "adj_basic_pay": "83517.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "F",
+     "nsftp": "1"
+    }
+   },
+   {
+    "row_num": 1353280,
+    "source_line": "||201609|TR-DEPARTMENT OF THE TREASURY|TR93-INTERNAL REVENUE SERVICE|49|25-29|Unspecified|07|GS|04|5 - 9 years|0303-MISCELLANEOUS CLERK AND ASSISTANT|C|32737.00|8|10|G|2",
+    "parquet": {
+     "file_date": "201609",
+     "agency": "TR-DEPARTMENT OF THE TREASURY",
+     "subagency": "TR93-INTERNAL REVENUE SERVICE",
+     "state": "49",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "07",
+     "pay_plan": "GS",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "0303-MISCELLANEOUS CLERK AND ASSISTANT",
+     "patco": "C",
+     "adj_basic_pay": "32737.00",
+     "supervisory_status": "8",
+     "toa": "10",
+     "work_schedule": "G",
+     "nsftp": "2"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-12",
+  "source": "data/2016-12-to-2017-03/dod/status/17-F-1232-Doc1.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2016-12-to-2017-03/dod/status/17-F-1232-Doc1.txt",
+  "rows_on_hub": 740633,
+  "rows_compared": 6330,
+  "samples": [
+   {
+    "row_num": 1101,
+    "source_line": ";;201612;NV-DEPARTMENT OF THE NAVY;NV52-COMMANDER, NAVY INSTALLATIONS;REDACTED;55-59;Unspecified;09-TWO YEARS COLLEGE;GS-GENERAL SCHEDULE;07;5 - 9 years;0083;O;55956.00;8-ALL OTHER POSITIONS;10-CAREER (COMPETITIVE SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV52-COMMANDER, NAVY INSTALLATIONS",
+     "state": "REDACTED",
+     "age_range": "55-59",
+     "ysd_range": "Unspecified",
+     "education_level": "09-TWO YEARS COLLEGE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "07",
+     "los_level": "5 - 9 years",
+     "occupation": "0083",
+     "patco": "O",
+     "adj_basic_pay": "55956.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "10-CAREER (COMPETITIVE SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 738966,
+    "source_line": ";;201612;DD-DEPARTMENT OF DEFENSE;DD16-DEPARTMENT OF DEFENSE EDUCATION ACTIVITY;REDACTED;40-44;10 - 14 years;18-POST-MASTER'S;AD-ADMINISTRATIVELY DETERMINED RATES, NOT ELSEWHERE SPECIFIED;16;5 - 9 years;1710;P;80474.72;8-ALL OTHER POSITIONS;38-OTHER (EXCEPTED SERVICE PERMANENT);G-FULL-TIME SEASONAL;2-NON-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "DD-DEPARTMENT OF DEFENSE",
+     "subagency": "DD16-DEPARTMENT OF DEFENSE EDUCATION ACTIVITY",
+     "state": "REDACTED",
+     "age_range": "40-44",
+     "ysd_range": "10 - 14 years",
+     "education_level": "18-POST-MASTER'S",
+     "pay_plan": "AD-ADMINISTRATIVELY DETERMINED RATES, NOT ELSEWHERE SPECIFIED",
+     "grade": "16",
+     "los_level": "5 - 9 years",
+     "occupation": "1710",
+     "patco": "P",
+     "adj_basic_pay": "80474.72",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "38-OTHER (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "G-FULL-TIME SEASONAL",
+     "nsftp": "2-NON-NSFTP"
+    }
+   },
+   {
+    "row_num": 740560,
+    "source_line": ";;201612;AR-DEPARTMENT OF THE ARMY;ARAE-U.S. ARMY ACQUISITION SUPPORT CENTER;REDACTED;35-39;0 - 4 years;17-MASTER'S DEGREE;NH-BUSINESS MANAGEMENT AND TECHNICAL MANAGEMENT PROFESSIONAL;04;5 - 9 years;2210;A;108555.00;2-SUPERVISOR OR MANAGER;10-CAREER (COMPETITIVE SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "AR-DEPARTMENT OF THE ARMY",
+     "subagency": "ARAE-U.S. ARMY ACQUISITION SUPPORT CENTER",
+     "state": "REDACTED",
+     "age_range": "35-39",
+     "ysd_range": "0 - 4 years",
+     "education_level": "17-MASTER'S DEGREE",
+     "pay_plan": "NH-BUSINESS MANAGEMENT AND TECHNICAL MANAGEMENT PROFESSIONAL",
+     "grade": "04",
+     "los_level": "5 - 9 years",
+     "occupation": "2210",
+     "patco": "A",
+     "adj_basic_pay": "108555.00",
+     "supervisory_status": "2-SUPERVISOR OR MANAGER",
+     "toa": "10-CAREER (COMPETITIVE SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2017-03",
+  "source": "data/2016-12-to-2017-03/dod/status/17-F-1232-Doc2.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2016-12-to-2017-03/dod/status/17-F-1232-Doc2.txt",
+  "rows_on_hub": 732388,
+  "rows_compared": 6202,
+  "samples": [
+   {
+    "row_num": 1101,
+    "source_line": ";;201703;NV-DEPARTMENT OF THE NAVY;NV12-DEPARTMENT OF THE NAVY/ASSISTANT FOR ADMINISTRATION (DON/AA);REDACTED;45-49;10 - 14 years;13-BACHELOR'S DEGREE;GS-GENERAL SCHEDULE;09;5 - 9 years;0201;A;49765.00;8-ALL OTHER POSITIONS;15-CAREER-CONDITIONAL (COMPETITIVE SERVICE PEMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV12-DEPARTMENT OF THE NAVY/ASSISTANT FOR ADMINISTRATION (DON/AA)",
+     "state": "REDACTED",
+     "age_range": "45-49",
+     "ysd_range": "10 - 14 years",
+     "education_level": "13-BACHELOR'S DEGREE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "09",
+     "los_level": "5 - 9 years",
+     "occupation": "0201",
+     "patco": "A",
+     "adj_basic_pay": "49765.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "15-CAREER-CONDITIONAL (COMPETITIVE SERVICE PEMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 730849,
+    "source_line": ";;201703;AF-DEPARTMENT OF THE AIR FORCE;AFNG-AIR NATIONAL GUARD UNITS (TITLE 32);REDACTED;35-39;Unspecified;04-HIGH SCHOOL GRADUATE OR CERTIFICATE OF EQUIVALENCY;WG-NONSUPERVISORY PAY SCHEDULES - FEDERAL WAGE SYSTEM;11;1 - 2 years;2892;B;56578.57;8-ALL OTHER POSITIONS;38-OTHER (EXCEPTED SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "AF-DEPARTMENT OF THE AIR FORCE",
+     "subagency": "AFNG-AIR NATIONAL GUARD UNITS (TITLE 32)",
+     "state": "REDACTED",
+     "age_range": "35-39",
+     "ysd_range": "Unspecified",
+     "education_level": "04-HIGH SCHOOL GRADUATE OR CERTIFICATE OF EQUIVALENCY",
+     "pay_plan": "WG-NONSUPERVISORY PAY SCHEDULES - FEDERAL WAGE SYSTEM",
+     "grade": "11",
+     "los_level": "1 - 2 years",
+     "occupation": "2892",
+     "patco": "B",
+     "adj_basic_pay": "56578.57",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "38-OTHER (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 517,
+    "source_line": ";;201703;NV-DEPARTMENT OF THE NAVY;NV12-DEPARTMENT OF THE NAVY/ASSISTANT FOR ADMINISTRATION (DON/AA);REDACTED;45-49;Unspecified;04-HIGH SCHOOL GRADUATE OR CERTIFICATE OF EQUIVALENCY;GS-GENERAL SCHEDULE;07;5 - 9 years;0303;T;50935.00;8-ALL OTHER POSITIONS;30-SCHEDULE A (EXCEPTED SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "NV-DEPARTMENT OF THE NAVY",
+     "subagency": "NV12-DEPARTMENT OF THE NAVY/ASSISTANT FOR ADMINISTRATION (DON/AA)",
+     "state": "REDACTED",
+     "age_range": "45-49",
+     "ysd_range": "Unspecified",
+     "education_level": "04-HIGH SCHOOL GRADUATE OR CERTIFICATE OF EQUIVALENCY",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "07",
+     "los_level": "5 - 9 years",
+     "occupation": "0303",
+     "patco": "T",
+     "adj_basic_pay": "50935.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "30-SCHEDULE A (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-12",
+  "source": "data/2016-12-to-2017-03/non-dod/status/Non-DoD FOIA 2017-04762 201612.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2016-12-to-2017-03/non-dod/status/Non-DoD%20FOIA%202017-04762%20201612.txt",
+  "rows_on_hub": 1353235,
+  "rows_compared": 6581,
+  "samples": [
+   {
+    "row_num": 1101,
+    "source_line": ";;201612;DJ-DEPARTMENT OF JUSTICE;DJ06-DRUG ENFORCEMENT ADMINISTRATION;REDACTED;40-44;15 - 19 years;13-BACHELOR'S DEGREE;GS-GENERAL SCHEDULE;13;5 - 9 years;1811;A;103588.00;8-ALL OTHER POSITIONS;10-CAREER (COMPETITIVE SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ06-DRUG ENFORCEMENT ADMINISTRATION",
+     "state": "REDACTED",
+     "age_range": "40-44",
+     "ysd_range": "15 - 19 years",
+     "education_level": "13-BACHELOR'S DEGREE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "13",
+     "los_level": "5 - 9 years",
+     "occupation": "1811",
+     "patco": "A",
+     "adj_basic_pay": "103588.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "10-CAREER (COMPETITIVE SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 1351317,
+    "source_line": ";;201612;HE-DEPARTMENT OF HEALTH AND HUMAN SERVICES;HE36-FOOD AND DRUG ADMINISTRATION;34-NEW JERSEY;30-34;5 - 9 years;13-BACHELOR'S DEGREE;GS-GENERAL SCHEDULE;14;5 - 9 years;0696;P;112744.00;2-SUPERVISOR OR MANAGER;10-CAREER (COMPETITIVE SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "HE-DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     "subagency": "HE36-FOOD AND DRUG ADMINISTRATION",
+     "state": "34-NEW JERSEY",
+     "age_range": "30-34",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13-BACHELOR'S DEGREE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "14",
+     "los_level": "5 - 9 years",
+     "occupation": "0696",
+     "patco": "P",
+     "adj_basic_pay": "112744.00",
+     "supervisory_status": "2-SUPERVISOR OR MANAGER",
+     "toa": "10-CAREER (COMPETITIVE SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 1353227,
+    "source_line": ";;201612;SZ-SOCIAL SECURITY ADMINISTRATION;SZ00-SOCIAL SECURITY ADMINISTRATION;04-ARIZONA;50-54;5 - 9 years;13-BACHELOR'S DEGREE;GS-GENERAL SCHEDULE;08;1 - 2 years;0335;T;45409.00;8-ALL OTHER POSITIONS;15-CAREER-CONDITIONAL (COMPETITIVE SERVICE PEMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201612",
+     "agency": "SZ-SOCIAL SECURITY ADMINISTRATION",
+     "subagency": "SZ00-SOCIAL SECURITY ADMINISTRATION",
+     "state": "04-ARIZONA",
+     "age_range": "50-54",
+     "ysd_range": "5 - 9 years",
+     "education_level": "13-BACHELOR'S DEGREE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "08",
+     "los_level": "1 - 2 years",
+     "occupation": "0335",
+     "patco": "T",
+     "adj_basic_pay": "45409.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "15-CAREER-CONDITIONAL (COMPETITIVE SERVICE PEMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   }
+  ]
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2017-03",
+  "source": "data/2016-12-to-2017-03/non-dod/status/Non-DoD FOIA 2017-04762 201703.txt",
+  "url": "https://archive.org/download/opm-federal-employment-data/data/2016-12-to-2017-03/non-dod/status/Non-DoD%20FOIA%202017-04762%20201703.txt",
+  "rows_on_hub": 1355327,
+  "rows_compared": 6419,
+  "samples": [
+   {
+    "row_num": 1101,
+    "source_line": ";;201703;TD-DEPARTMENT OF TRANSPORTATION;TD03-FEDERAL AVIATION ADMINISTRATION;01-ALABAMA;50-54;Unspecified;10-ASSOCIATE DEGREE;FV-FEDERAL AVIATION ADMINISTRATION CORE COMPENSATION PLAN;I;30 - 34 years;2101;A;121620.00;8-ALL OTHER POSITIONS;38-OTHER (EXCEPTED SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "TD-DEPARTMENT OF TRANSPORTATION",
+     "subagency": "TD03-FEDERAL AVIATION ADMINISTRATION",
+     "state": "01-ALABAMA",
+     "age_range": "50-54",
+     "ysd_range": "Unspecified",
+     "education_level": "10-ASSOCIATE DEGREE",
+     "pay_plan": "FV-FEDERAL AVIATION ADMINISTRATION CORE COMPENSATION PLAN",
+     "grade": "I",
+     "los_level": "30 - 34 years",
+     "occupation": "2101",
+     "patco": "A",
+     "adj_basic_pay": "121620.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "38-OTHER (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 1353571,
+    "source_line": ";;201703;DJ-DEPARTMENT OF JUSTICE;DJ10-OFFICE OF THE INSPECTOR GENERAL;17-ILLINOIS;25-29;Unspecified;11-THREE YEARS COLLEGE;GS-GENERAL SCHEDULE;04;Less than 1 year;0399;O;32365.00;8-ALL OTHER POSITIONS;35-SCHEDULE D (EXCEPTED SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "DJ-DEPARTMENT OF JUSTICE",
+     "subagency": "DJ10-OFFICE OF THE INSPECTOR GENERAL",
+     "state": "17-ILLINOIS",
+     "age_range": "25-29",
+     "ysd_range": "Unspecified",
+     "education_level": "11-THREE YEARS COLLEGE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "04",
+     "los_level": "Less than 1 year",
+     "occupation": "0399",
+     "patco": "O",
+     "adj_basic_pay": "32365.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "35-SCHEDULE D (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   },
+   {
+    "row_num": 1355165,
+    "source_line": ";;201703;VA-DEPARTMENT OF VETERANS AFFAIRS;VATA-VETERANS HEALTH ADMINISTRATION;45-SOUTH CAROLINA;65 or more;Unspecified;03-SOME HIGH SCHOOL - DID NOT COMPLETE;GS-GENERAL SCHEDULE;05;15 - 19 years;0661;T;42702.00;8-ALL OTHER POSITIONS;38-OTHER (EXCEPTED SERVICE PERMANENT);F-FULL-TIME;1-NSFTP",
+    "parquet": {
+     "file_date": "201703",
+     "agency": "VA-DEPARTMENT OF VETERANS AFFAIRS",
+     "subagency": "VATA-VETERANS HEALTH ADMINISTRATION",
+     "state": "45-SOUTH CAROLINA",
+     "age_range": "65 or more",
+     "ysd_range": "Unspecified",
+     "education_level": "03-SOME HIGH SCHOOL - DID NOT COMPLETE",
+     "pay_plan": "GS-GENERAL SCHEDULE",
+     "grade": "05",
+     "los_level": "15 - 19 years",
+     "occupation": "0661",
+     "patco": "T",
+     "adj_basic_pay": "42702.00",
+     "supervisory_status": "8-ALL OTHER POSITIONS",
+     "toa": "38-OTHER (EXCEPTED SERVICE PERMANENT)",
+     "work_schedule": "F-FULL-TIME",
+     "nsftp": "1-NSFTP"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,432 @@
+[
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2014Q4.txt",
+  "size": 4585165,
+  "md5": "cedc9f54339f37afb7a71864ab748aa9"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q1.txt",
+  "size": 4351516,
+  "md5": "dc65936d1b1cfffd4a94ec993f47da38"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q2.txt",
+  "size": 4246897,
+  "md5": "c63aa308efe568bdf3e5b1bd024097c2"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q3.txt",
+  "size": 6104020,
+  "md5": "b25785fb0aa314ad03661fbd1ddeee75"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2015Q4.txt",
+  "size": 5310437,
+  "md5": "90bfd3dcac008305c68d7c014a96e116"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q1.txt",
+  "size": 4997845,
+  "md5": "085873f7144235fb8a56359be3ca11e3"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q2.txt",
+  "size": 4373014,
+  "md5": "dbfe0332b1ca9679bbf07507ddf33406"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q3.txt",
+  "size": 6161931,
+  "md5": "95fecb6e154f18c75eaf1f982564f552"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/accessions/Accessions DoD FY2016Q4.txt",
+  "size": 3365318,
+  "md5": "1eee6d2b874011fda88b14c09c71557d"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/documentation/17F0534_DoD_Dynamics_File_Counts-Final.xls",
+  "size": 27136,
+  "md5": "e41ca247b71fa999bf549292e5db8431"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/documentation/17F0534_DoD_Status_File_Counts-Final.xls",
+  "size": 25088,
+  "md5": "fd009eb64fc44a6dba25f71db8ddc0a9"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/documentation/17F0534_Jeremy_Singer-Vine_Data_Record_Format.xls",
+  "size": 26624,
+  "md5": "99932077d4a8adddf52b828e41b1c6b8"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2014Q4.txt",
+  "size": 5081347,
+  "md5": "47199f933a9b90dd5435c4a6c988aff4"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q1.txt",
+  "size": 3805976,
+  "md5": "d763c12f870b5263093826008aadd4ce"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q2.txt",
+  "size": 3794915,
+  "md5": "0c7a4917a1691deb737dc27166e73ae6"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q3.txt",
+  "size": 4331039,
+  "md5": "7d4a50db3fe4240a5640bb16bed4da77"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2015Q4.txt",
+  "size": 5332861,
+  "md5": "e80ceede44edd552ea98faa77ec6eca7"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q1.txt",
+  "size": 4107167,
+  "md5": "e8d45342c4e5718f1b735cd6da52d923"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q2.txt",
+  "size": 3826096,
+  "md5": "5ca756d1797d1531a080d4769dccbfda"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q3.txt",
+  "size": 4332857,
+  "md5": "51dc1022ee591ca8f299f88c12d97425"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/separations/Separations DoD FY2016Q4.txt",
+  "size": 2901328,
+  "md5": "ea6f7c540f311926c55944efd796e67c"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201409.txt",
+  "size": 155493298,
+  "md5": "ed1ffc0959d72701326698d8baa05f94"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201412.txt",
+  "size": 155757864,
+  "md5": "b1b2c0881f62068dfbaf74b1e26cdfa7"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201503.txt",
+  "size": 155742046,
+  "md5": "c460ffc9afee3e76bb96405b18697f87"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201506.txt",
+  "size": 156217027,
+  "md5": "ab0fc6983ae4f985438c16f054e731a6"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201509.txt",
+  "size": 157395328,
+  "md5": "606bc936f65fc1534eb3c8c97364510b"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201512.txt",
+  "size": 158301489,
+  "md5": "ec388b3609934159a62b8218a089c133"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201603.txt",
+  "size": 157865765,
+  "md5": "d996e83edb31d25a66635dee91067562"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201606.txt",
+  "size": 158321662,
+  "md5": "8ee8e9299d0f3692601b038091479614"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/status/DoD_201609.txt",
+  "size": 159112220,
+  "md5": "a5cae086948a3ca0f557a81aec948b9c"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/AccSep Translation.txt",
+  "size": 1146,
+  "md5": "995aa0b38d2e9944add7d5423b6aecde"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/Education Translation.txt",
+  "size": 2574,
+  "md5": "532801eaf112cc3debb0ab37c20f5226"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/NSFTP Translation.txt",
+  "size": 197,
+  "md5": "9df7c3c714902c9a609e3ab9d5c5c9d4"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/PATCO Translation.txt",
+  "size": 320,
+  "md5": "dfa05a9acd9f9f69e2885f7b3e91eb5e"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/Pay Plan Translation.txt",
+  "size": 51036,
+  "md5": "154176299c3c76dd81081a112b3e0342"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/State Translations.txt",
+  "size": 14680,
+  "md5": "f2da309d187ea71d9f60e936a159609f"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/Supervisory Status Translation.txt",
+  "size": 383,
+  "md5": "0293538be5bf32e0517a6c31f2c2df98"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/TOA Translation.txt",
+  "size": 1121,
+  "md5": "094e2e9284af45d6fbd4aed66ce17d64"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/dod/translations/Work Schedule Translation.txt",
+  "size": 1312,
+  "md5": "50068de0d3bff63b947ef65a3a6de589"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2014Q4.txt",
+  "size": 7343374,
+  "md5": "e0ef2b346bf6090a45a065cbbb268a98"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q1.txt",
+  "size": 6125846,
+  "md5": "fba85995f7e0e0d1b141ca92b22fc289"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q2.txt",
+  "size": 6489692,
+  "md5": "1ae322960380c8fee96e138214323947"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q3.txt",
+  "size": 11260082,
+  "md5": "2fef88b2e9fa5e4b93ac2c196b701d87"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2015Q4.txt",
+  "size": 7329449,
+  "md5": "c1d3069790b847f80ae8de0ef44cadfd"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q1.txt",
+  "size": 6721047,
+  "md5": "c726f280c67f667bab37d7c5cc2c5442"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q2.txt",
+  "size": 6735704,
+  "md5": "9915d13583cf5dd4fbfb77d632f5e566"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q3.txt",
+  "size": 11670964,
+  "md5": "dbc55a6e41830eb48e4f9fa47e98a6b5"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/accessions/Accessions Non_DoD FY2016Q4.txt",
+  "size": 5086829,
+  "md5": "4b10428b73071cc8fe668e48a7684bf6"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/documentation/Jeremy Singer-Vine Data Record Format.xls",
+  "size": 26624,
+  "md5": "99753ed4e387f9e01980e7ab19440d2d"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/documentation/Non-DoD Dynamics File Counts - Final.xls",
+  "size": 26624,
+  "md5": "8fa5edcb0014e1b73d8d531fd12a5592"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/documentation/Non-DoD Status File Counts - Final.xls",
+  "size": 25088,
+  "md5": "baec4ad3d24ee8a55abb3ce21eb8af31"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2014Q4.txt",
+  "size": 7728230,
+  "md5": "aff3d7851b343371efb326287ec01844"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q1.txt",
+  "size": 7327885,
+  "md5": "98a47e7f854ce90a2add7bd9a5cc0e19"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q2.txt",
+  "size": 5961325,
+  "md5": "28c6fc8430e9b8592f4f39e0a5155b00"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q3.txt",
+  "size": 6576915,
+  "md5": "8b89cfc36584652c2193633e2d5af4eb"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2015Q4.txt",
+  "size": 7786072,
+  "md5": "2de2e8cabb506319a0f72f7fc214ba0a"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q1.txt",
+  "size": 7698524,
+  "md5": "e10e99797f7ff8a1cd8385697fc5bed4"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q2.txt",
+  "size": 5612182,
+  "md5": "1eaf0de7d43e3e935c50ae4d9aa8c031"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q3.txt",
+  "size": 6433695,
+  "md5": "d8c38c3f1b19f2d0a87420b3c27e0fc7"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/separations/Separations Non_DoD FY2016Q4.txt",
+  "size": 4229918,
+  "md5": "2a440c585f99ab8e54d9de66456ea1ce"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201409.txt",
+  "size": 257744966,
+  "md5": "8c63907aa146ef9dbbe29fbcacb6b2ce"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201412.txt",
+  "size": 256534546,
+  "md5": "8e941543a3b31d802e81c17e32e9e089"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201503.txt",
+  "size": 257471582,
+  "md5": "63d0111f090722b19278c05de880b578"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201506.txt",
+  "size": 261998234,
+  "md5": "2da41b4dd2fd47a12077b7ff8cdf0820"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201509.txt",
+  "size": 261038288,
+  "md5": "97f0e06f366dd415f9844e0884182c1a"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201512.txt",
+  "size": 259681166,
+  "md5": "f17a37ffc88ddef354e333aa88b47852"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201603.txt",
+  "size": 260561598,
+  "md5": "5ea7a9e5dc76c0803d5463e040ec3464"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201606.txt",
+  "size": 264993092,
+  "md5": "4ffbe0f4b64ded1d7de7e74adf5b8331"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/status/Non_DoD_201609.txt",
+  "size": 264365659,
+  "md5": "3dffdcf700096ba23a4387e671af809c"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/AccSep Translation.txt",
+  "size": 1146,
+  "md5": "995aa0b38d2e9944add7d5423b6aecde"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/Education Translation.txt",
+  "size": 2574,
+  "md5": "532801eaf112cc3debb0ab37c20f5226"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/NSFTP Translation.txt",
+  "size": 197,
+  "md5": "9df7c3c714902c9a609e3ab9d5c5c9d4"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/PATCO Translation.txt",
+  "size": 320,
+  "md5": "dfa05a9acd9f9f69e2885f7b3e91eb5e"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/Pay Plan Translation.txt",
+  "size": 51036,
+  "md5": "154176299c3c76dd81081a112b3e0342"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/State Translations.txt",
+  "size": 14680,
+  "md5": "f2da309d187ea71d9f60e936a159609f"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/Supervisory Status Translation.txt",
+  "size": 383,
+  "md5": "0293538be5bf32e0517a6c31f2c2df98"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/TOA Translation.txt",
+  "size": 1121,
+  "md5": "094e2e9284af45d6fbd4aed66ce17d64"
+ },
+ {
+  "name": "data/2014-09-to-2016-09/non-dod/translations/Work Schedule Translation.txt",
+  "size": 1312,
+  "md5": "50068de0d3bff63b947ef65a3a6de589"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/dod/documentation/17-F-1232-Doc3.xls",
+  "size": 27648,
+  "md5": "29304748a41e51f5d1edfa183439d105"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/dod/documentation/17-F-1232-Doc4.xls",
+  "size": 26624,
+  "md5": "3febbf5fe57d2f9450275f1b7fad5447"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/dod/status/17-F-1232-Doc1.txt",
+  "size": 241456726,
+  "md5": "a8f7e7c8d7692e4d1f0be081b48f3420"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/dod/status/17-F-1232-Doc2.txt",
+  "size": 238809475,
+  "md5": "ab6f6ad4405689630994b162f0ded72d"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/non-dod/documentation/FOIA-2017-04762-Data-Record-Format-Final.xls",
+  "size": 27136,
+  "md5": "d1d2aab28fb3429cc168eb1b1d1376d0"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/non-dod/documentation/FOIA-2017-04762-Non-DoD-Data-File-Counts.xls",
+  "size": 28160,
+  "md5": "41e92745eba7ada3f9e61359f164a042"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/non-dod/status/Non-DoD FOIA 2017-04762 201612.txt",
+  "size": 418789083,
+  "md5": "20dc01a612e539fc835b016debc9394f"
+ },
+ {
+  "name": "data/2016-12-to-2017-03/non-dod/status/Non-DoD FOIA 2017-04762 201703.txt",
+  "size": 419722395,
+  "md5": "514fbd723dfa83d34aa3084ac212cfb3"
+ }
+]

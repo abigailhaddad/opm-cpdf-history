@@ -1,0 +1,386 @@
+[
+ {
+  "family": "late_status_dod",
+  "snapshot": "2014-09",
+  "expected": 720598,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2014-12",
+  "expected": 721523,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-03",
+  "expected": 721333,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-06",
+  "expected": 723520,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-09",
+  "expected": 729060,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2015-12",
+  "expected": 733264,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-03",
+  "expected": 731162,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-06",
+  "expected": 733405,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-09",
+  "expected": 737855,
+  "source": "cnt_d_st.xls"
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2014Q4_accessions",
+  "expected": 20728,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q1_accessions",
+  "expected": 19651,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q2_accessions",
+  "expected": 19244,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q3_accessions",
+  "expected": 27358,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q4_accessions",
+  "expected": 24007,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q1_accessions",
+  "expected": 22650,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q2_accessions",
+  "expected": 19836,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q3_accessions",
+  "expected": 27628,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q4_accessions",
+  "expected": 15238,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2014Q4_separations",
+  "expected": 23596,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q1_separations",
+  "expected": 18018,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q2_separations",
+  "expected": 17995,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q3_separations",
+  "expected": 20433,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2015Q4_separations",
+  "expected": 24701,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q1_separations",
+  "expected": 19488,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q2_separations",
+  "expected": 18164,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q3_separations",
+  "expected": 20425,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_dod",
+  "snapshot": "FY2016Q4_separations",
+  "expected": 13497,
+  "source": "cnt_d_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2014-09",
+  "expected": 1325109,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2014-12",
+  "expected": 1316482,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-03",
+  "expected": 1321195,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-06",
+  "expected": 1346744,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-09",
+  "expected": 1342656,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2015-12",
+  "expected": 1332602,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-03",
+  "expected": 1336481,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-06",
+  "expected": 1361713,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-09",
+  "expected": 1358403,
+  "source": "cnt_n_st.xls"
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2014Q4_accessions",
+  "expected": 37286,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q1_accessions",
+  "expected": 30962,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q2_accessions",
+  "expected": 32975,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q3_accessions",
+  "expected": 59340,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q4_accessions",
+  "expected": 37317,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q1_accessions",
+  "expected": 33667,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q2_accessions",
+  "expected": 33805,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q3_accessions",
+  "expected": 60951,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q4_accessions",
+  "expected": 25619,
+  "source": "cnt_n_dy.xls",
+  "note": "count sheet says through 08/2016"
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2014Q4_separations",
+  "expected": 41622,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q1_separations",
+  "expected": 40042,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q2_separations",
+  "expected": 31796,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q3_separations",
+  "expected": 35286,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2015Q4_separations",
+  "expected": 42088,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q1_separations",
+  "expected": 42102,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q2_separations",
+  "expected": 30292,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q3_separations",
+  "expected": 34662,
+  "source": "cnt_n_dy.xls",
+  "note": null
+ },
+ {
+  "family": "late_dynamic_nondod",
+  "snapshot": "FY2016Q4_separations",
+  "expected": 22768,
+  "source": "cnt_n_dy.xls",
+  "note": "count sheet says through 08/2016"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2016-12",
+  "expected": 740633,
+  "source": "17-F-1232-Doc4.xls"
+ },
+ {
+  "family": "late_status_dod",
+  "snapshot": "2017-03",
+  "expected": 732388,
+  "source": "17-F-1232-Doc4.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2016-12",
+  "expected": 1353235,
+  "source": "FOIA-2017-04762-Non-DoD-Data-File-Counts.xls"
+ },
+ {
+  "family": "late_status_nondod",
+  "snapshot": "2017-03",
+  "expected": 1355327,
+  "source": "FOIA-2017-04762-Non-DoD-Data-File-Counts.xls"
+ }
+]
