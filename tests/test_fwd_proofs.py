@@ -16,3 +16,16 @@ def test_2012_2014_status_matches_and_separations_short():
     assert g.loc['separation'].fwd_rows - g.loc['separation'].dataset_rows == 20509
     c = pd.read_csv('proof/separations_by_code_vs_fwd_2012_2014.csv').set_index('fwd_category_code')
     assert c['diff'].sum() == -20509 and c.loc['SL', 'diff'] == -20265
+
+def test_2005_2011_status_and_dynamics_vs_fwd():
+    s = pd.read_csv('proof/status_vs_fwd_2005_2011.csv')
+    assert len(s) == 28 and (s['diff'] == (s.dataset_rows - s.fwd_rows)).all()
+    assert (s[s.snap >= 200912]['diff'] == 0).all() and len(s[s.snap >= 200912]) == 9
+    old = s[s.snap < 200912]
+    assert len(old) == 19 and old['diff'].min() == 6 and old['diff'].max() == 21   # dataset has more rows than FWD before 2009-12
+    d = pd.read_csv('proof/dynamics_vs_fwd_2005_2011.csv')
+    g = d.groupby('kind')[['fwd_rows', 'dataset_rows']].sum()
+    assert g.loc['accession'].fwd_rows == 1953569 and g.loc['accession'].dataset_rows == 1955906
+    assert g.loc['separation'].fwd_rows == 1712323 and g.loc['separation'].dataset_rows == 1649945
+    c = pd.read_csv('proof/separations_by_code_vs_fwd_2005_2011.csv').set_index('category_code')
+    assert c['diff'].sum() == -62378 and c.loc['SL', 'diff'] == -61655
