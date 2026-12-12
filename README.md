@@ -41,7 +41,7 @@ positions and the value patterns each column is tested against.
 - **Names.** Names are masked by OPM for sensitive occupations and agencies, and the IRS. All DoD rows are masked (`NAME WITHHELD BY AGENCY` or `NAME UNKNOWN`).
   Other non-DoD rows carry the name as released.
 - **`file_date`** is the date written in the record. Every December status file says the 13th, not the 31st. Use `snapshot`.
-- **Duty station** is masked (`#########`) in nearly every DoD row and partly masked in many others.
+- **Duty station** is fully masked (`#########` or `*********`) in essentially every DoD row. In non-DoD rows it is a real nine-character code (state, city, county; decode it with the `VX` table in `codes/sct.parquet`) in roughly 70–86% of rows, depending on the year, and fully masked in the rest.
 - **Missing pay** is coded differently by era: blanks, `000000`, `******`, `######`.
 - **Vocabulary changes by era.** The accession/separation indicator is a single letter (`A`/`S`) through September 1988 and a two-letter code after.
   Several codes are absent from OPM's own code table, so some values cannot be translated (the manifest lists them). Agency codes change shape over time.

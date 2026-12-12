@@ -304,8 +304,9 @@ select snapshot,
 from read_parquet('{HUB}/data/status_nondod/*-09.parquet') group by 1 order by 1\"\"\").iloc[::5]
 """)
 md("""
-**e. Duty station is masked.** Nearly every DoD row, and many non-DoD rows, show `#########` or a partly masked code,
-so this data will not support geography.
+**e. Duty station is masked for DoD.** Essentially every DoD row shows `#########` (or `*********`), so DoD cannot be placed
+geographically. In non-DoD rows the nine-character code (state, city, county) is real in roughly 70–86% of rows,
+depending on the year, and fully masked in the rest. Check the share for the years you use before mapping anything.
 
 **f. Codes missing from OPM's code table.** Some values in the data have no translation (for example some non-numeric grades).
 They are kept as raw codes. `manifest/stats.jsonl` lists, per file, the values that did not fit the expected pattern.
